@@ -25,6 +25,7 @@
 
 # Metroskrew
 /tools/metroskrew/
+/tools/node-runtime/
 
 # Legacy mwrap compiler
 /tools/cw/mwrap

@@ -29,6 +29,7 @@ MESON_DIR := $(SUBPROJ_DIR)/meson-$(MESON_VER)
 MESON ?= $(MESON_DIR)/meson.py
 NINJA ?= ninja
 GIT ?= git
+NODE ?= $(shell command -v node 2>/dev/null || echo tools/node-runtime/bin/node)
 
 BUILD ?= build
 
@@ -102,6 +103,7 @@ check: rom
 
 rom: $(BUILD)/build.ninja
 	$(NINJA) -C $(BUILD) pokeplatinum.us.nds
+	$(NODE) tools/platpatches/apply-fairy.js $(BUILD)/pokeplatinum.us.nds
 
 format: $(BUILD)/build.ninja
 	$(NINJA) -C $(BUILD) clang-format
