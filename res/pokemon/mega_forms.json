@@ -1,0 +1,1872 @@
+{
+  "forms": [
+    {
+      "key": "lucariomega",
+      "species": 448,
+      "name": "Lucario-Mega",
+      "ability": "Adaptability",
+      "eligible": true,
+      "species_name": "Lucario",
+      "types": [
+        "Fighting",
+        "Steel"
+      ],
+      "stats": {
+        "hp": 70,
+        "atk": 145,
+        "def": 88,
+        "spa": 140,
+        "spd": 70,
+        "spe": 112
+      },
+      "weight": 575,
+      "stone": "Lucarionite",
+      "item_key": "lucarionite",
+      "ability_key": "ABILITY_ADAPTABILITY",
+      "species_key": "SPECIES_LUCARIO",
+      "asset": "mega_lucario",
+      "form": 1,
+      "item_id": 113,
+      "sprite_index": 494,
+      "directory": "lucario/forms/mega"
+    },
+    {
+      "key": "manectricmega",
+      "species": 310,
+      "name": "Manectric-Mega",
+      "ability": "Intimidate",
+      "eligible": true,
+      "species_name": "Manectric",
+      "types": [
+        "Electric"
+      ],
+      "stats": {
+        "hp": 70,
+        "atk": 75,
+        "def": 80,
+        "spa": 135,
+        "spd": 80,
+        "spe": 135
+      },
+      "weight": 440,
+      "stone": "Manectite",
+      "item_key": "manectite",
+      "ability_key": "ABILITY_INTIMIDATE",
+      "species_key": "SPECIES_MANECTRIC",
+      "asset": "mega_manectric",
+      "form": 1,
+      "item_id": 115,
+      "sprite_index": 495,
+      "directory": "manectric/forms/mega"
+    },
+    {
+      "key": "charizardmegax",
+      "species": 6,
+      "name": "Charizard-Mega-X",
+      "ability": "Tough Claws",
+      "eligible": true,
+      "species_name": "Charizard",
+      "types": [
+        "Fire",
+        "Dragon"
+      ],
+      "stats": {
+        "hp": 78,
+        "atk": 130,
+        "def": 111,
+        "spa": 130,
+        "spd": 85,
+        "spe": 100
+      },
+      "weight": 1105,
+      "stone": "Charizardite X",
+      "item_key": "charizardite_x",
+      "ability_key": "ABILITY_TOUGH_CLAWS",
+      "species_key": "SPECIES_CHARIZARD",
+      "asset": "mega_charizard_x",
+      "form": 1,
+      "item_id": 116,
+      "sprite_index": 496,
+      "directory": "charizard/forms/mega_x"
+    },
+    {
+      "key": "charizardmegay",
+      "species": 6,
+      "name": "Charizard-Mega-Y",
+      "ability": "Drought",
+      "eligible": true,
+      "species_name": "Charizard",
+      "types": [
+        "Fire",
+        "Flying"
+      ],
+      "stats": {
+        "hp": 78,
+        "atk": 104,
+        "def": 78,
+        "spa": 159,
+        "spd": 115,
+        "spe": 100
+      },
+      "weight": 1005,
+      "stone": "Charizardite Y",
+      "item_key": "charizardite_y",
+      "ability_key": "ABILITY_DROUGHT",
+      "species_key": "SPECIES_CHARIZARD",
+      "asset": "mega_charizard_y",
+      "form": 2,
+      "item_id": 117,
+      "sprite_index": 497,
+      "directory": "charizard/forms/mega_y"
+    },
+    {
+      "key": "venusaurmega",
+      "species": 3,
+      "name": "Venusaur-Mega",
+      "ability": "Thick Fat",
+      "eligible": true,
+      "species_name": "Venusaur",
+      "types": [
+        "Grass",
+        "Poison"
+      ],
+      "stats": {
+        "hp": 80,
+        "atk": 100,
+        "def": 123,
+        "spa": 122,
+        "spd": 120,
+        "spe": 80
+      },
+      "weight": 1555,
+      "stone": "Venusaurite",
+      "item_key": "venusaurite",
+      "ability_key": "ABILITY_THICK_FAT",
+      "species_key": "SPECIES_VENUSAUR",
+      "asset": "mega_venusaur",
+      "form": 1,
+      "item_id": 118,
+      "sprite_index": 498,
+      "directory": "venusaur/forms/mega"
+    },
+    {
+      "key": "beedrillmega",
+      "species": 15,
+      "name": "Beedrill-Mega",
+      "ability": "Adaptability",
+      "eligible": true,
+      "species_name": "Beedrill",
+      "types": [
+        "Bug",
+        "Poison"
+      ],
+      "stats": {
+        "hp": 65,
+        "atk": 150,
+        "def": 40,
+        "spa": 15,
+        "spd": 80,
+        "spe": 145
+      },
+      "weight": 405,
+      "stone": "Beedrillite",
+      "item_key": "beedrillite",
+      "ability_key": "ABILITY_ADAPTABILITY",
+      "species_key": "SPECIES_BEEDRILL",
+      "asset": "mega_beedrill",
+      "form": 1,
+      "item_id": 119,
+      "sprite_index": 499,
+      "directory": "beedrill/forms/mega"
+    },
+    {
+      "key": "pidgeotmega",
+      "species": 18,
+      "name": "Pidgeot-Mega",
+      "ability": "No Guard",
+      "eligible": true,
+      "species_name": "Pidgeot",
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "stats": {
+        "hp": 83,
+        "atk": 80,
+        "def": 80,
+        "spa": 135,
+        "spd": 80,
+        "spe": 121
+      },
+      "weight": 505,
+      "stone": "Pidgeotite",
+      "item_key": "pidgeotite",
+      "ability_key": "ABILITY_NO_GUARD",
+      "species_key": "SPECIES_PIDGEOT",
+      "asset": "mega_pidgeot",
+      "form": 1,
+      "item_id": 120,
+      "sprite_index": 500,
+      "directory": "pidgeot/forms/mega"
+    },
+    {
+      "key": "raichumegay",
+      "species": 26,
+      "name": "Raichu-Mega-Y",
+      "ability": "No Guard",
+      "eligible": true,
+      "species_name": "Raichu",
+      "types": [
+        "Electric"
+      ],
+      "stats": {
+        "hp": 60,
+        "atk": 100,
+        "def": 55,
+        "spa": 160,
+        "spd": 80,
+        "spe": 130
+      },
+      "weight": 260,
+      "stone": "Raichunite Y",
+      "item_key": "raichunite_y",
+      "ability_key": "ABILITY_NO_GUARD",
+      "species_key": "SPECIES_RAICHU",
+      "asset": "mega_raichu_y",
+      "form": 2,
+      "item_id": 121,
+      "sprite_index": 501,
+      "directory": "raichu/forms/mega_y"
+    },
+    {
+      "key": "alakazammega",
+      "species": 65,
+      "name": "Alakazam-Mega",
+      "ability": "Trace",
+      "eligible": true,
+      "species_name": "Alakazam",
+      "types": [
+        "Psychic"
+      ],
+      "stats": {
+        "hp": 55,
+        "atk": 50,
+        "def": 65,
+        "spa": 175,
+        "spd": 105,
+        "spe": 150
+      },
+      "weight": 480,
+      "stone": "Alakazite",
+      "item_key": "alakazite",
+      "ability_key": "ABILITY_TRACE",
+      "species_key": "SPECIES_ALAKAZAM",
+      "asset": "mega_alakazam",
+      "form": 1,
+      "item_id": 122,
+      "sprite_index": 502,
+      "directory": "alakazam/forms/mega"
+    },
+    {
+      "key": "slowbromega",
+      "species": 80,
+      "name": "Slowbro-Mega",
+      "ability": "Shell Armor",
+      "eligible": true,
+      "species_name": "Slowbro",
+      "types": [
+        "Water",
+        "Psychic"
+      ],
+      "stats": {
+        "hp": 95,
+        "atk": 75,
+        "def": 180,
+        "spa": 130,
+        "spd": 80,
+        "spe": 30
+      },
+      "weight": 1200,
+      "stone": "Slowbronite",
+      "item_key": "slowbronite",
+      "ability_key": "ABILITY_SHELL_ARMOR",
+      "species_key": "SPECIES_SLOWBRO",
+      "asset": "mega_slowbro",
+      "form": 1,
+      "item_id": 123,
+      "sprite_index": 503,
+      "directory": "slowbro/forms/mega"
+    },
+    {
+      "key": "gengarmega",
+      "species": 94,
+      "name": "Gengar-Mega",
+      "ability": "Shadow Tag",
+      "eligible": true,
+      "species_name": "Gengar",
+      "types": [
+        "Ghost",
+        "Poison"
+      ],
+      "stats": {
+        "hp": 60,
+        "atk": 65,
+        "def": 80,
+        "spa": 170,
+        "spd": 95,
+        "spe": 130
+      },
+      "weight": 405,
+      "stone": "Gengarite",
+      "item_key": "gengarite",
+      "ability_key": "ABILITY_SHADOW_TAG",
+      "species_key": "SPECIES_GENGAR",
+      "asset": "mega_gengar",
+      "form": 1,
+      "item_id": 124,
+      "sprite_index": 504,
+      "directory": "gengar/forms/mega"
+    },
+    {
+      "key": "starmiemega",
+      "species": 121,
+      "name": "Starmie-Mega",
+      "ability": "Huge Power",
+      "eligible": true,
+      "species_name": "Starmie",
+      "types": [
+        "Water",
+        "Psychic"
+      ],
+      "stats": {
+        "hp": 60,
+        "atk": 100,
+        "def": 105,
+        "spa": 130,
+        "spd": 105,
+        "spe": 120
+      },
+      "weight": 800,
+      "stone": "Starminite",
+      "item_key": "starminite",
+      "ability_key": "ABILITY_HUGE_POWER",
+      "species_key": "SPECIES_STARMIE",
+      "asset": "mega_starmie",
+      "form": 1,
+      "item_id": 125,
+      "sprite_index": 505,
+      "directory": "starmie/forms/mega"
+    },
+    {
+      "key": "gyaradosmega",
+      "species": 130,
+      "name": "Gyarados-Mega",
+      "ability": "Mold Breaker",
+      "eligible": true,
+      "species_name": "Gyarados",
+      "types": [
+        "Water",
+        "Dark"
+      ],
+      "stats": {
+        "hp": 95,
+        "atk": 155,
+        "def": 109,
+        "spa": 70,
+        "spd": 130,
+        "spe": 81
+      },
+      "weight": 3050,
+      "stone": "Gyaradosite",
+      "item_key": "gyaradosite",
+      "ability_key": "ABILITY_MOLD_BREAKER",
+      "species_key": "SPECIES_GYARADOS",
+      "asset": "mega_gyarados",
+      "form": 1,
+      "item_id": 126,
+      "sprite_index": 506,
+      "directory": "gyarados/forms/mega"
+    },
+    {
+      "key": "aerodactylmega",
+      "species": 142,
+      "name": "Aerodactyl-Mega",
+      "ability": "Tough Claws",
+      "eligible": true,
+      "species_name": "Aerodactyl",
+      "types": [
+        "Rock",
+        "Flying"
+      ],
+      "stats": {
+        "hp": 80,
+        "atk": 135,
+        "def": 85,
+        "spa": 70,
+        "spd": 95,
+        "spe": 150
+      },
+      "weight": 790,
+      "stone": "Aerodactylite",
+      "item_key": "aerodactylite",
+      "ability_key": "ABILITY_TOUGH_CLAWS",
+      "species_key": "SPECIES_AERODACTYL",
+      "asset": "mega_aerodactyl",
+      "form": 1,
+      "item_id": 127,
+      "sprite_index": 507,
+      "directory": "aerodactyl/forms/mega"
+    },
+    {
+      "key": "mewtwomegax",
+      "species": 150,
+      "name": "Mewtwo-Mega-X",
+      "ability": "Steadfast",
+      "eligible": true,
+      "species_name": "Mewtwo",
+      "types": [
+        "Psychic",
+        "Fighting"
+      ],
+      "stats": {
+        "hp": 106,
+        "atk": 190,
+        "def": 100,
+        "spa": 154,
+        "spd": 100,
+        "spe": 130
+      },
+      "weight": 1270,
+      "stone": "Mewtwonite X",
+      "item_key": "mewtwonite_x",
+      "ability_key": "ABILITY_STEADFAST",
+      "species_key": "SPECIES_MEWTWO",
+      "asset": "mega_mewtwo_x",
+      "form": 1,
+      "item_id": 128,
+      "sprite_index": 508,
+      "directory": "mewtwo/forms/mega_x"
+    },
+    {
+      "key": "mewtwomegay",
+      "species": 150,
+      "name": "Mewtwo-Mega-Y",
+      "ability": "Insomnia",
+      "eligible": true,
+      "species_name": "Mewtwo",
+      "types": [
+        "Psychic"
+      ],
+      "stats": {
+        "hp": 106,
+        "atk": 150,
+        "def": 70,
+        "spa": 194,
+        "spd": 120,
+        "spe": 140
+      },
+      "weight": 330,
+      "stone": "Mewtwonite Y",
+      "item_key": "mewtwonite_y",
+      "ability_key": "ABILITY_INSOMNIA",
+      "species_key": "SPECIES_MEWTWO",
+      "asset": "mega_mewtwo_y",
+      "form": 2,
+      "item_id": 129,
+      "sprite_index": 509,
+      "directory": "mewtwo/forms/mega_y"
+    },
+    {
+      "key": "ampharosmega",
+      "species": 181,
+      "name": "Ampharos-Mega",
+      "ability": "Mold Breaker",
+      "eligible": true,
+      "species_name": "Ampharos",
+      "types": [
+        "Electric",
+        "Dragon"
+      ],
+      "stats": {
+        "hp": 90,
+        "atk": 95,
+        "def": 105,
+        "spa": 165,
+        "spd": 110,
+        "spe": 45
+      },
+      "weight": 615,
+      "stone": "Ampharosite",
+      "item_key": "ampharosite",
+      "ability_key": "ABILITY_MOLD_BREAKER",
+      "species_key": "SPECIES_AMPHAROS",
+      "asset": "mega_ampharos",
+      "form": 1,
+      "item_id": 130,
+      "sprite_index": 510,
+      "directory": "ampharos/forms/mega"
+    },
+    {
+      "key": "scizormega",
+      "species": 212,
+      "name": "Scizor-Mega",
+      "ability": "Technician",
+      "eligible": true,
+      "species_name": "Scizor",
+      "types": [
+        "Bug",
+        "Steel"
+      ],
+      "stats": {
+        "hp": 70,
+        "atk": 150,
+        "def": 140,
+        "spa": 65,
+        "spd": 100,
+        "spe": 75
+      },
+      "weight": 1250,
+      "stone": "Scizorite",
+      "item_key": "scizorite",
+      "ability_key": "ABILITY_TECHNICIAN",
+      "species_key": "SPECIES_SCIZOR",
+      "asset": "mega_scizor",
+      "form": 1,
+      "item_id": 131,
+      "sprite_index": 511,
+      "directory": "scizor/forms/mega"
+    },
+    {
+      "key": "heracrossmega",
+      "species": 214,
+      "name": "Heracross-Mega",
+      "ability": "Skill Link",
+      "eligible": true,
+      "species_name": "Heracross",
+      "types": [
+        "Bug",
+        "Fighting"
+      ],
+      "stats": {
+        "hp": 80,
+        "atk": 185,
+        "def": 115,
+        "spa": 40,
+        "spd": 105,
+        "spe": 75
+      },
+      "weight": 625,
+      "stone": "Heracronite",
+      "item_key": "heracronite",
+      "ability_key": "ABILITY_SKILL_LINK",
+      "species_key": "SPECIES_HERACROSS",
+      "asset": "mega_heracross",
+      "form": 1,
+      "item_id": 132,
+      "sprite_index": 512,
+      "directory": "heracross/forms/mega"
+    },
+    {
+      "key": "houndoommega",
+      "species": 229,
+      "name": "Houndoom-Mega",
+      "ability": "Solar Power",
+      "eligible": true,
+      "species_name": "Houndoom",
+      "types": [
+        "Dark",
+        "Fire"
+      ],
+      "stats": {
+        "hp": 75,
+        "atk": 90,
+        "def": 90,
+        "spa": 140,
+        "spd": 90,
+        "spe": 115
+      },
+      "weight": 495,
+      "stone": "Houndoominite",
+      "item_key": "houndoominite",
+      "ability_key": "ABILITY_SOLAR_POWER",
+      "species_key": "SPECIES_HOUNDOOM",
+      "asset": "mega_houndoom",
+      "form": 1,
+      "item_id": 133,
+      "sprite_index": 513,
+      "directory": "houndoom/forms/mega"
+    },
+    {
+      "key": "tyranitarmega",
+      "species": 248,
+      "name": "Tyranitar-Mega",
+      "ability": "Sand Stream",
+      "eligible": true,
+      "species_name": "Tyranitar",
+      "types": [
+        "Rock",
+        "Dark"
+      ],
+      "stats": {
+        "hp": 100,
+        "atk": 164,
+        "def": 150,
+        "spa": 95,
+        "spd": 120,
+        "spe": 71
+      },
+      "weight": 2550,
+      "stone": "Tyranitarite",
+      "item_key": "tyranitarite",
+      "ability_key": "ABILITY_SAND_STREAM",
+      "species_key": "SPECIES_TYRANITAR",
+      "asset": "mega_tyranitar",
+      "form": 1,
+      "item_id": 134,
+      "sprite_index": 514,
+      "directory": "tyranitar/forms/mega"
+    },
+    {
+      "key": "sceptilemega",
+      "species": 254,
+      "name": "Sceptile-Mega",
+      "ability": "Lightning Rod",
+      "eligible": true,
+      "species_name": "Sceptile",
+      "types": [
+        "Grass",
+        "Dragon"
+      ],
+      "stats": {
+        "hp": 70,
+        "atk": 110,
+        "def": 75,
+        "spa": 145,
+        "spd": 85,
+        "spe": 145
+      },
+      "weight": 552,
+      "stone": "Sceptilite",
+      "item_key": "sceptilite",
+      "ability_key": "ABILITY_LIGHTNING_ROD",
+      "species_key": "SPECIES_SCEPTILE",
+      "asset": "mega_sceptile",
+      "form": 1,
+      "item_id": 468,
+      "sprite_index": 515,
+      "directory": "sceptile/forms/mega"
+    },
+    {
+      "key": "blazikenmega",
+      "species": 257,
+      "name": "Blaziken-Mega",
+      "ability": "Speed Boost",
+      "eligible": true,
+      "species_name": "Blaziken",
+      "types": [
+        "Fire",
+        "Fighting"
+      ],
+      "stats": {
+        "hp": 80,
+        "atk": 160,
+        "def": 80,
+        "spa": 130,
+        "spd": 80,
+        "spe": 100
+      },
+      "weight": 520,
+      "stone": "Blazikenite",
+      "item_key": "blazikenite",
+      "ability_key": "ABILITY_SPEED_BOOST",
+      "species_key": "SPECIES_BLAZIKEN",
+      "asset": "mega_blaziken",
+      "form": 1,
+      "item_id": 469,
+      "sprite_index": 516,
+      "directory": "blaziken/forms/mega"
+    },
+    {
+      "key": "swampertmega",
+      "species": 260,
+      "name": "Swampert-Mega",
+      "ability": "Swift Swim",
+      "eligible": true,
+      "species_name": "Swampert",
+      "types": [
+        "Water",
+        "Ground"
+      ],
+      "stats": {
+        "hp": 100,
+        "atk": 150,
+        "def": 110,
+        "spa": 95,
+        "spd": 110,
+        "spe": 70
+      },
+      "weight": 1020,
+      "stone": "Swampertite",
+      "item_key": "swampertite",
+      "ability_key": "ABILITY_SWIFT_SWIM",
+      "species_key": "SPECIES_SWAMPERT",
+      "asset": "mega_swampert",
+      "form": 1,
+      "item_id": 470,
+      "sprite_index": 517,
+      "directory": "swampert/forms/mega"
+    },
+    {
+      "key": "mawilemega",
+      "species": 303,
+      "name": "Mawile-Mega",
+      "ability": "Huge Power",
+      "eligible": true,
+      "species_name": "Mawile",
+      "types": [
+        "Steel",
+        "Fairy"
+      ],
+      "stats": {
+        "hp": 50,
+        "atk": 105,
+        "def": 125,
+        "spa": 55,
+        "spd": 95,
+        "spe": 50
+      },
+      "weight": 235,
+      "stone": "Mawilite",
+      "item_key": "mawilite",
+      "ability_key": "ABILITY_HUGE_POWER",
+      "species_key": "SPECIES_MAWILE",
+      "asset": "mega_mawile",
+      "form": 1,
+      "item_id": 471,
+      "sprite_index": 518,
+      "directory": "mawile/forms/mega"
+    },
+    {
+      "key": "aggronmega",
+      "species": 306,
+      "name": "Aggron-Mega",
+      "ability": "Filter",
+      "eligible": true,
+      "species_name": "Aggron",
+      "types": [
+        "Steel"
+      ],
+      "stats": {
+        "hp": 70,
+        "atk": 140,
+        "def": 230,
+        "spa": 60,
+        "spd": 80,
+        "spe": 50
+      },
+      "weight": 3950,
+      "stone": "Aggronite",
+      "item_key": "aggronite",
+      "ability_key": "ABILITY_FILTER",
+      "species_key": "SPECIES_AGGRON",
+      "asset": "mega_aggron",
+      "form": 1,
+      "item_id": 472,
+      "sprite_index": 519,
+      "directory": "aggron/forms/mega"
+    },
+    {
+      "key": "medichammega",
+      "species": 308,
+      "name": "Medicham-Mega",
+      "ability": "Pure Power",
+      "eligible": true,
+      "species_name": "Medicham",
+      "types": [
+        "Fighting",
+        "Psychic"
+      ],
+      "stats": {
+        "hp": 60,
+        "atk": 100,
+        "def": 85,
+        "spa": 80,
+        "spd": 85,
+        "spe": 100
+      },
+      "weight": 315,
+      "stone": "Medichamite",
+      "item_key": "medichamite",
+      "ability_key": "ABILITY_PURE_POWER",
+      "species_key": "SPECIES_MEDICHAM",
+      "asset": "mega_medicham",
+      "form": 1,
+      "item_id": 473,
+      "sprite_index": 520,
+      "directory": "medicham/forms/mega"
+    },
+    {
+      "key": "chimechomega",
+      "species": 358,
+      "name": "Chimecho-Mega",
+      "ability": "Levitate",
+      "eligible": true,
+      "species_name": "Chimecho",
+      "types": [
+        "Psychic",
+        "Steel"
+      ],
+      "stats": {
+        "hp": 75,
+        "atk": 50,
+        "def": 110,
+        "spa": 135,
+        "spd": 120,
+        "spe": 65
+      },
+      "weight": 80,
+      "stone": "Chimechite",
+      "item_key": "chimechite",
+      "ability_key": "ABILITY_LEVITATE",
+      "species_key": "SPECIES_CHIMECHO",
+      "asset": "mega_chimecho",
+      "form": 1,
+      "item_id": 474,
+      "sprite_index": 521,
+      "directory": "chimecho/forms/mega"
+    },
+    {
+      "key": "metagrossmega",
+      "species": 376,
+      "name": "Metagross-Mega",
+      "ability": "Tough Claws",
+      "eligible": true,
+      "species_name": "Metagross",
+      "types": [
+        "Steel",
+        "Psychic"
+      ],
+      "stats": {
+        "hp": 80,
+        "atk": 145,
+        "def": 150,
+        "spa": 105,
+        "spd": 110,
+        "spe": 110
+      },
+      "weight": 9429,
+      "stone": "Metagrossite",
+      "item_key": "metagrossite",
+      "ability_key": "ABILITY_TOUGH_CLAWS",
+      "species_key": "SPECIES_METAGROSS",
+      "asset": "mega_metagross",
+      "form": 1,
+      "item_id": 475,
+      "sprite_index": 522,
+      "directory": "metagross/forms/mega"
+    },
+    {
+      "key": "latiasmega",
+      "species": 380,
+      "name": "Latias-Mega",
+      "ability": "Levitate",
+      "eligible": true,
+      "species_name": "Latias",
+      "types": [
+        "Dragon",
+        "Psychic"
+      ],
+      "stats": {
+        "hp": 80,
+        "atk": 100,
+        "def": 120,
+        "spa": 140,
+        "spd": 150,
+        "spe": 110
+      },
+      "weight": 520,
+      "stone": "Latiasite",
+      "item_key": "latiasite",
+      "ability_key": "ABILITY_LEVITATE",
+      "species_key": "SPECIES_LATIAS",
+      "asset": "mega_latias",
+      "form": 1,
+      "item_id": 476,
+      "sprite_index": 523,
+      "directory": "latias/forms/mega"
+    },
+    {
+      "key": "latiosmega",
+      "species": 381,
+      "name": "Latios-Mega",
+      "ability": "Levitate",
+      "eligible": true,
+      "species_name": "Latios",
+      "types": [
+        "Dragon",
+        "Psychic"
+      ],
+      "stats": {
+        "hp": 80,
+        "atk": 130,
+        "def": 100,
+        "spa": 160,
+        "spd": 120,
+        "spe": 110
+      },
+      "weight": 700,
+      "stone": "Latiosite",
+      "item_key": "latiosite",
+      "ability_key": "ABILITY_LEVITATE",
+      "species_key": "SPECIES_LATIOS",
+      "asset": "mega_latios",
+      "form": 1,
+      "item_id": 477,
+      "sprite_index": 524,
+      "directory": "latios/forms/mega"
+    },
+    {
+      "key": "lopunnymega",
+      "species": 428,
+      "name": "Lopunny-Mega",
+      "ability": "Scrappy",
+      "eligible": true,
+      "species_name": "Lopunny",
+      "types": [
+        "Normal",
+        "Fighting"
+      ],
+      "stats": {
+        "hp": 65,
+        "atk": 136,
+        "def": 94,
+        "spa": 54,
+        "spd": 96,
+        "spe": 135
+      },
+      "weight": 283,
+      "stone": "Lopunnite",
+      "item_key": "lopunnite",
+      "ability_key": "ABILITY_SCRAPPY",
+      "species_key": "SPECIES_LOPUNNY",
+      "asset": "mega_lopunny",
+      "form": 1,
+      "item_id": 478,
+      "sprite_index": 525,
+      "directory": "lopunny/forms/mega"
+    },
+    {
+      "key": "garchompmegaz",
+      "species": 445,
+      "name": "Garchomp-Mega-Z",
+      "ability": "Levitate",
+      "eligible": true,
+      "species_name": "Garchomp",
+      "types": [
+        "Dragon"
+      ],
+      "stats": {
+        "hp": 108,
+        "atk": 130,
+        "def": 85,
+        "spa": 141,
+        "spd": 85,
+        "spe": 151
+      },
+      "weight": 990,
+      "stone": "Garchompite Z",
+      "item_key": "garchompite_z",
+      "ability_key": "ABILITY_LEVITATE",
+      "species_key": "SPECIES_GARCHOMP",
+      "asset": "mega_garchomp_z",
+      "form": 2,
+      "item_id": 479,
+      "sprite_index": 526,
+      "directory": "garchomp/forms/mega_z"
+    },
+    {
+      "key": "abomasnowmega",
+      "species": 460,
+      "name": "Abomasnow-Mega",
+      "ability": "Snow Warning",
+      "eligible": true,
+      "species_name": "Abomasnow",
+      "types": [
+        "Grass",
+        "Ice"
+      ],
+      "stats": {
+        "hp": 90,
+        "atk": 132,
+        "def": 105,
+        "spa": 132,
+        "spd": 105,
+        "spe": 30
+      },
+      "weight": 1850,
+      "stone": "Abomasite",
+      "item_key": "abomasite",
+      "ability_key": "ABILITY_SNOW_WARNING",
+      "species_key": "SPECIES_ABOMASNOW",
+      "asset": "mega_abomasnow",
+      "form": 1,
+      "item_id": 480,
+      "sprite_index": 527,
+      "directory": "abomasnow/forms/mega"
+    },
+    {
+      "key": "gallademega",
+      "species": 475,
+      "name": "Gallade-Mega",
+      "ability": "Inner Focus",
+      "eligible": true,
+      "species_name": "Gallade",
+      "types": [
+        "Psychic",
+        "Fighting"
+      ],
+      "stats": {
+        "hp": 68,
+        "atk": 165,
+        "def": 95,
+        "spa": 65,
+        "spd": 115,
+        "spe": 110
+      },
+      "weight": 564,
+      "stone": "Galladite",
+      "item_key": "galladite",
+      "ability_key": "ABILITY_INNER_FOCUS",
+      "species_key": "SPECIES_GALLADE",
+      "asset": "mega_gallade",
+      "form": 1,
+      "item_id": 481,
+      "sprite_index": 528,
+      "directory": "gallade/forms/mega"
+    },
+    {
+      "key": "froslassmega",
+      "species": 478,
+      "name": "Froslass-Mega",
+      "ability": "Snow Warning",
+      "eligible": true,
+      "species_name": "Froslass",
+      "types": [
+        "Ice",
+        "Ghost"
+      ],
+      "stats": {
+        "hp": 70,
+        "atk": 80,
+        "def": 70,
+        "spa": 140,
+        "spd": 100,
+        "spe": 120
+      },
+      "weight": 296,
+      "stone": "Froslassite",
+      "item_key": "froslassite",
+      "ability_key": "ABILITY_SNOW_WARNING",
+      "species_key": "SPECIES_FROSLASS",
+      "asset": "mega_froslass",
+      "form": 1,
+      "item_id": 482,
+      "sprite_index": 529,
+      "directory": "froslass/forms/mega"
+    },
+    {
+      "key": "pinsirmega",
+      "species": 127,
+      "name": "Pinsir-Mega",
+      "ability": "Aerilate",
+      "eligible": true,
+      "species_name": "Pinsir",
+      "types": [
+        "Bug",
+        "Flying"
+      ],
+      "stats": {
+        "hp": 65,
+        "atk": 155,
+        "def": 120,
+        "spa": 65,
+        "spd": 90,
+        "spe": 105
+      },
+      "weight": 590,
+      "stone": "Pinsirite",
+      "item_key": "pinsirite",
+      "ability_key": "ABILITY_AERILATE",
+      "species_key": "SPECIES_PINSIR",
+      "asset": "mega_pinsir",
+      "form": 1,
+      "item_id": 483,
+      "sprite_index": 530,
+      "directory": "pinsir/forms/mega"
+    },
+    {
+      "key": "feraligatrmega",
+      "species": 160,
+      "name": "Feraligatr-Mega",
+      "ability": "Dragonize",
+      "eligible": true,
+      "species_name": "Feraligatr",
+      "types": [
+        "Water",
+        "Dragon"
+      ],
+      "stats": {
+        "hp": 85,
+        "atk": 160,
+        "def": 125,
+        "spa": 89,
+        "spd": 93,
+        "spe": 78
+      },
+      "weight": 1088,
+      "stone": "Feraligite",
+      "item_key": "feraligite",
+      "ability_key": "ABILITY_DRAGONIZE",
+      "species_key": "SPECIES_FERALIGATR",
+      "asset": "mega_feraligatr",
+      "form": 1,
+      "item_id": 484,
+      "sprite_index": 531,
+      "directory": "feraligatr/forms/mega"
+    },
+    {
+      "key": "gardevoirmega",
+      "species": 282,
+      "name": "Gardevoir-Mega",
+      "ability": "Pixilate",
+      "eligible": true,
+      "species_name": "Gardevoir",
+      "types": [
+        "Psychic",
+        "Fairy"
+      ],
+      "stats": {
+        "hp": 68,
+        "atk": 85,
+        "def": 65,
+        "spa": 165,
+        "spd": 135,
+        "spe": 100
+      },
+      "weight": 484,
+      "stone": "Gardevoirite",
+      "item_key": "gardevoirite",
+      "ability_key": "ABILITY_PIXILATE",
+      "species_key": "SPECIES_GARDEVOIR",
+      "asset": "mega_gardevoir",
+      "form": 1,
+      "item_id": 485,
+      "sprite_index": 532,
+      "directory": "gardevoir/forms/mega"
+    },
+    {
+      "key": "altariamega",
+      "species": 334,
+      "name": "Altaria-Mega",
+      "ability": "Pixilate",
+      "eligible": true,
+      "species_name": "Altaria",
+      "types": [
+        "Dragon",
+        "Fairy"
+      ],
+      "stats": {
+        "hp": 75,
+        "atk": 110,
+        "def": 110,
+        "spa": 110,
+        "spd": 105,
+        "spe": 80
+      },
+      "weight": 206,
+      "stone": "Altarianite",
+      "item_key": "altarianite",
+      "ability_key": "ABILITY_PIXILATE",
+      "species_key": "SPECIES_ALTARIA",
+      "asset": "mega_altaria",
+      "form": 1,
+      "item_id": 486,
+      "sprite_index": 533,
+      "directory": "altaria/forms/mega"
+    },
+    {
+      "key": "glaliemega",
+      "species": 362,
+      "name": "Glalie-Mega",
+      "ability": "Refrigerate",
+      "eligible": true,
+      "species_name": "Glalie",
+      "types": [
+        "Ice"
+      ],
+      "stats": {
+        "hp": 80,
+        "atk": 120,
+        "def": 80,
+        "spa": 120,
+        "spd": 80,
+        "spe": 100
+      },
+      "weight": 3502,
+      "stone": "Glalitite",
+      "item_key": "glalitite",
+      "ability_key": "ABILITY_REFRIGERATE",
+      "species_key": "SPECIES_GLALIE",
+      "asset": "mega_glalie",
+      "form": 1,
+      "item_id": 487,
+      "sprite_index": 534,
+      "directory": "glalie/forms/mega"
+    },
+    {
+      "key": "salamencemega",
+      "species": 373,
+      "name": "Salamence-Mega",
+      "ability": "Aerilate",
+      "eligible": true,
+      "species_name": "Salamence",
+      "types": [
+        "Dragon",
+        "Flying"
+      ],
+      "stats": {
+        "hp": 95,
+        "atk": 145,
+        "def": 130,
+        "spa": 120,
+        "spd": 90,
+        "spe": 120
+      },
+      "weight": 1126,
+      "stone": "Salamencite",
+      "item_key": "salamencite",
+      "ability_key": "ABILITY_AERILATE",
+      "species_key": "SPECIES_SALAMENCE",
+      "asset": "mega_salamence",
+      "form": 1,
+      "item_id": 488,
+      "sprite_index": 535,
+      "directory": "salamence/forms/mega"
+    },
+    {
+      "key": "blastoisemega",
+      "species": 9,
+      "name": "Blastoise-Mega",
+      "ability": "Mega Launcher",
+      "eligible": true,
+      "species_name": "Blastoise",
+      "types": [
+        "Water"
+      ],
+      "stats": {
+        "hp": 79,
+        "atk": 103,
+        "def": 120,
+        "spa": 135,
+        "spd": 115,
+        "spe": 78
+      },
+      "weight": 1011,
+      "stone": "Blastoisinite",
+      "item_key": "blastoisinite",
+      "ability_key": "ABILITY_MEGA_LAUNCHER",
+      "species_key": "SPECIES_BLASTOISE",
+      "asset": "mega_blastoise",
+      "form": 1,
+      "item_id": 489,
+      "sprite_index": 536,
+      "directory": "blastoise/forms/mega"
+    },
+    {
+      "key": "dragonitemega",
+      "species": 149,
+      "name": "Dragonite-Mega",
+      "ability": "Multiscale",
+      "eligible": true,
+      "species_name": "Dragonite",
+      "types": [
+        "Dragon",
+        "Flying"
+      ],
+      "stats": {
+        "hp": 91,
+        "atk": 124,
+        "def": 115,
+        "spa": 145,
+        "spd": 125,
+        "spe": 100
+      },
+      "weight": 2900,
+      "stone": "Dragoninite",
+      "item_key": "dragoninite",
+      "ability_key": "ABILITY_MULTISCALE",
+      "species_key": "SPECIES_DRAGONITE",
+      "asset": "mega_dragonite",
+      "form": 1,
+      "item_id": 490,
+      "sprite_index": 537,
+      "directory": "dragonite/forms/mega"
+    },
+    {
+      "key": "sharpedomega",
+      "species": 319,
+      "name": "Sharpedo-Mega",
+      "ability": "Strong Jaw",
+      "eligible": true,
+      "species_name": "Sharpedo",
+      "types": [
+        "Water",
+        "Dark"
+      ],
+      "stats": {
+        "hp": 70,
+        "atk": 140,
+        "def": 70,
+        "spa": 110,
+        "spd": 65,
+        "spe": 105
+      },
+      "weight": 1303,
+      "stone": "Sharpedonite",
+      "item_key": "sharpedonite",
+      "ability_key": "ABILITY_STRONG_JAW",
+      "species_key": "SPECIES_SHARPEDO",
+      "asset": "mega_sharpedo",
+      "form": 1,
+      "item_id": 491,
+      "sprite_index": 538,
+      "directory": "sharpedo/forms/mega"
+    },
+    {
+      "key": "cameruptmega",
+      "species": 323,
+      "name": "Camerupt-Mega",
+      "ability": "Sheer Force",
+      "eligible": true,
+      "species_name": "Camerupt",
+      "types": [
+        "Fire",
+        "Ground"
+      ],
+      "stats": {
+        "hp": 70,
+        "atk": 120,
+        "def": 100,
+        "spa": 145,
+        "spd": 105,
+        "spe": 20
+      },
+      "weight": 3205,
+      "stone": "Cameruptite",
+      "item_key": "cameruptite",
+      "ability_key": "ABILITY_SHEER_FORCE",
+      "species_key": "SPECIES_CAMERUPT",
+      "asset": "mega_camerupt",
+      "form": 1,
+      "item_id": 492,
+      "sprite_index": 539,
+      "directory": "camerupt/forms/mega"
+    },
+    {
+      "key": "raichumegax",
+      "species": 26,
+      "name": "Raichu-Mega-X",
+      "ability": "Sheer Force",
+      "eligible": true,
+      "species_name": "Raichu",
+      "types": [
+        "Electric"
+      ],
+      "stats": {
+        "hp": 60,
+        "atk": 135,
+        "def": 95,
+        "spa": 90,
+        "spd": 95,
+        "spe": 110
+      },
+      "weight": 380,
+      "source_ability": "Electric Surge",
+      "ability_override_reason": "User-requested custom ability",
+      "stone": "Raichunite X",
+      "item_key": "raichunite_x",
+      "ability_key": "ABILITY_SHEER_FORCE",
+      "species_key": "SPECIES_RAICHU",
+      "asset": "mega_raichu_x",
+      "form": 1,
+      "item_id": 493,
+      "sprite_index": 540,
+      "directory": "raichu/forms/mega_x"
+    },
+    {
+      "key": "meganiummega",
+      "species": 154,
+      "name": "Meganium-Mega",
+      "ability": "Drought",
+      "eligible": true,
+      "species_name": "Meganium",
+      "types": [
+        "Grass",
+        "Fairy"
+      ],
+      "stats": {
+        "hp": 80,
+        "atk": 92,
+        "def": 115,
+        "spa": 143,
+        "spd": 115,
+        "spe": 80
+      },
+      "weight": 2010,
+      "source_ability": "Mega Sol",
+      "ability_override_reason": "User-requested custom ability",
+      "stone": "Meganiumite",
+      "item_key": "meganiumite",
+      "ability_key": "ABILITY_DROUGHT",
+      "species_key": "SPECIES_MEGANIUM",
+      "asset": "mega_meganium",
+      "form": 1,
+      "item_id": 494,
+      "sprite_index": 541,
+      "directory": "meganium/forms/mega"
+    },
+    {
+      "key": "skarmorymega",
+      "species": 227,
+      "name": "Skarmory-Mega",
+      "ability": "Multiscale",
+      "eligible": true,
+      "species_name": "Skarmory",
+      "types": [
+        "Steel",
+        "Flying"
+      ],
+      "stats": {
+        "hp": 65,
+        "atk": 140,
+        "def": 110,
+        "spa": 40,
+        "spd": 100,
+        "spe": 110
+      },
+      "weight": 404,
+      "source_ability": "Stalwart",
+      "ability_override_reason": "User-requested custom ability",
+      "stone": "Skarmorite",
+      "item_key": "skarmorite",
+      "ability_key": "ABILITY_MULTISCALE",
+      "species_key": "SPECIES_SKARMORY",
+      "asset": "mega_skarmory",
+      "form": 1,
+      "item_id": 495,
+      "sprite_index": 542,
+      "directory": "skarmory/forms/mega"
+    },
+    {
+      "key": "clefablemega",
+      "species": 36,
+      "name": "Clefable-Mega",
+      "ability": "Magic Bounce",
+      "eligible": true,
+      "species_name": "Clefable",
+      "types": [
+        "Fairy",
+        "Flying"
+      ],
+      "stats": {
+        "hp": 95,
+        "atk": 80,
+        "def": 93,
+        "spa": 135,
+        "spd": 110,
+        "spe": 70
+      },
+      "weight": 423,
+      "stone": "Clefablite",
+      "item_key": "clefablite",
+      "ability_key": "ABILITY_MAGIC_BOUNCE",
+      "species_key": "SPECIES_CLEFABLE",
+      "asset": "mega_clefable",
+      "form": 1,
+      "item_id": 496,
+      "sprite_index": 543,
+      "directory": "clefable/forms/mega"
+    },
+    {
+      "key": "steelixmega",
+      "species": 208,
+      "name": "Steelix-Mega",
+      "ability": "Sand Force",
+      "eligible": true,
+      "species_name": "Steelix",
+      "types": [
+        "Steel",
+        "Ground"
+      ],
+      "stats": {
+        "hp": 75,
+        "atk": 125,
+        "def": 230,
+        "spa": 55,
+        "spd": 95,
+        "spe": 30
+      },
+      "weight": 7400,
+      "stone": "Steelixite",
+      "item_key": "steelixite",
+      "ability_key": "ABILITY_SAND_FORCE",
+      "species_key": "SPECIES_STEELIX",
+      "asset": "mega_steelix",
+      "form": 1,
+      "item_id": 497,
+      "sprite_index": 544,
+      "directory": "steelix/forms/mega"
+    },
+    {
+      "key": "sableyemega",
+      "species": 302,
+      "name": "Sableye-Mega",
+      "ability": "Magic Bounce",
+      "eligible": true,
+      "species_name": "Sableye",
+      "types": [
+        "Dark",
+        "Ghost"
+      ],
+      "stats": {
+        "hp": 50,
+        "atk": 85,
+        "def": 125,
+        "spa": 85,
+        "spd": 115,
+        "spe": 20
+      },
+      "weight": 1610,
+      "stone": "Sablenite",
+      "item_key": "sablenite",
+      "ability_key": "ABILITY_MAGIC_BOUNCE",
+      "species_key": "SPECIES_SABLEYE",
+      "asset": "mega_sableye",
+      "form": 1,
+      "item_id": 498,
+      "sprite_index": 545,
+      "directory": "sableye/forms/mega"
+    },
+    {
+      "key": "banettemega",
+      "species": 354,
+      "name": "Banette-Mega",
+      "ability": "Prankster",
+      "eligible": true,
+      "species_name": "Banette",
+      "types": [
+        "Ghost"
+      ],
+      "stats": {
+        "hp": 64,
+        "atk": 165,
+        "def": 75,
+        "spa": 93,
+        "spd": 83,
+        "spe": 75
+      },
+      "weight": 130,
+      "stone": "Banettite",
+      "item_key": "banettite",
+      "ability_key": "ABILITY_PRANKSTER",
+      "species_key": "SPECIES_BANETTE",
+      "asset": "mega_banette",
+      "form": 1,
+      "item_id": 499,
+      "sprite_index": 546,
+      "directory": "banette/forms/mega"
+    },
+    {
+      "key": "absolmega",
+      "species": 359,
+      "name": "Absol-Mega",
+      "ability": "Magic Bounce",
+      "eligible": true,
+      "species_name": "Absol",
+      "types": [
+        "Dark"
+      ],
+      "stats": {
+        "hp": 65,
+        "atk": 150,
+        "def": 60,
+        "spa": 115,
+        "spd": 60,
+        "spe": 115
+      },
+      "weight": 490,
+      "stone": "Absolite",
+      "item_key": "absolite",
+      "ability_key": "ABILITY_MAGIC_BOUNCE",
+      "species_key": "SPECIES_ABSOL",
+      "asset": "mega_absol",
+      "form": 1,
+      "item_id": 500,
+      "sprite_index": 547,
+      "directory": "absol/forms/mega"
+    },
+    {
+      "key": "garchompmega",
+      "species": 445,
+      "name": "Garchomp-Mega",
+      "ability": "Sand Force",
+      "eligible": true,
+      "species_name": "Garchomp",
+      "types": [
+        "Dragon",
+        "Ground"
+      ],
+      "stats": {
+        "hp": 108,
+        "atk": 170,
+        "def": 115,
+        "spa": 120,
+        "spd": 95,
+        "spe": 92
+      },
+      "weight": 950,
+      "stone": "Garchompite",
+      "item_key": "garchompite",
+      "ability_key": "ABILITY_SAND_FORCE",
+      "species_key": "SPECIES_GARCHOMP",
+      "asset": "mega_garchomp",
+      "form": 1,
+      "item_id": 501,
+      "sprite_index": 548,
+      "directory": "garchomp/forms/mega"
+    },
+    {
+      "key": "kangaskhanmega",
+      "species": 115,
+      "name": "Kangaskhan-Mega",
+      "ability": "Parental Bond",
+      "eligible": true,
+      "species_name": "Kangaskhan",
+      "types": [
+        "Normal"
+      ],
+      "stats": {
+        "hp": 105,
+        "atk": 125,
+        "def": 100,
+        "spa": 60,
+        "spd": 100,
+        "spe": 100
+      },
+      "weight": 1000,
+      "stone": "Kangaskhanite",
+      "item_key": "kangaskhanite",
+      "ability_key": "ABILITY_PARENTAL_BOND",
+      "species_key": "SPECIES_KANGASKHAN",
+      "asset": "mega_kangaskhan",
+      "form": 1,
+      "item_id": 502,
+      "sprite_index": 549,
+      "directory": "kangaskhan/forms/mega"
+    },
+    {
+      "key": "absolmegaz",
+      "species": 359,
+      "name": "Absol-Mega-Z",
+      "ability": "Sharpness",
+      "eligible": true,
+      "species_name": "Absol",
+      "types": [
+        "Dark",
+        "Ghost"
+      ],
+      "stats": {
+        "hp": 65,
+        "atk": 154,
+        "def": 60,
+        "spa": 75,
+        "spd": 60,
+        "spe": 151
+      },
+      "weight": 490,
+      "stone": "Absolite Z",
+      "item_key": "absolite_z",
+      "ability_key": "ABILITY_SHARPNESS",
+      "species_key": "SPECIES_ABSOL",
+      "asset": "mega_absol_z",
+      "form": 2,
+      "item_id": 503,
+      "sprite_index": 550,
+      "directory": "absol/forms/mega_z"
+    },
+    {
+      "key": "staraptormega",
+      "species": 398,
+      "name": "Staraptor-Mega",
+      "ability": "Contrary",
+      "eligible": true,
+      "species_name": "Staraptor",
+      "types": [
+        "Fighting",
+        "Flying"
+      ],
+      "stats": {
+        "hp": 85,
+        "atk": 140,
+        "def": 100,
+        "spa": 60,
+        "spd": 90,
+        "spe": 110
+      },
+      "weight": 500,
+      "stone": "Staraptite",
+      "item_key": "staraptite",
+      "ability_key": "ABILITY_CONTRARY",
+      "species_key": "SPECIES_STARAPTOR",
+      "asset": "mega_staraptor",
+      "form": 1,
+      "item_id": 504,
+      "sprite_index": 551,
+      "directory": "staraptor/forms/mega"
+    },
+    {
+      "key": "lucariomegaz",
+      "species": 448,
+      "name": "Lucario-Mega-Z",
+      "ability": "Aura Guard",
+      "eligible": true,
+      "species_name": "Lucario",
+      "types": [
+        "Fighting",
+        "Steel"
+      ],
+      "stats": {
+        "hp": 70,
+        "atk": 100,
+        "def": 70,
+        "spa": 164,
+        "spd": 70,
+        "spe": 151
+      },
+      "weight": 494,
+      "stone": "Lucarionite Z",
+      "item_key": "lucarionite_z",
+      "ability_key": "ABILITY_AURA_GUARD",
+      "species_key": "SPECIES_LUCARIO",
+      "asset": "mega_lucario_z",
+      "form": 2,
+      "item_id": 505,
+      "sprite_index": 552,
+      "directory": "lucario/forms/mega_z"
+    },
+    {
+      "key": "victreebelmega",
+      "species": 71,
+      "name": "Victreebel-Mega",
+      "ability": "Regenerator",
+      "eligible": true,
+      "species_name": "Victreebel",
+      "types": [
+        "Grass",
+        "Poison"
+      ],
+      "stats": {
+        "hp": 80,
+        "atk": 125,
+        "def": 85,
+        "spa": 135,
+        "spd": 95,
+        "spe": 70
+      },
+      "weight": 1255,
+      "source_ability": "Innards Out",
+      "ability_override_reason": "Regenerator requested by the user instead of Innards Out",
+      "stone": "Victreebelite",
+      "item_key": "victreebelite",
+      "ability_key": "ABILITY_REGENERATOR",
+      "species_key": "SPECIES_VICTREEBEL",
+      "asset": "mega_victreebel",
+      "form": 1,
+      "item_id": 506,
+      "sprite_index": 553,
+      "directory": "victreebel/forms/mega"
+    }
+  ],
+  "excluded": [
+    {
+      "key": "rayquazamega",
+      "species": 384,
+      "name": "Rayquaza-Mega",
+      "ability": "Delta Stream",
+      "eligible": false,
+      "species_name": "Rayquaza",
+      "types": [
+        "Dragon",
+        "Flying"
+      ],
+      "stats": {
+        "hp": 105,
+        "atk": 180,
+        "def": 100,
+        "spa": 180,
+        "spd": 100,
+        "spe": 115
+      },
+      "weight": 3920,
+      "reason": "Excluded at the user\u2019s request"
+    },
+    {
+      "key": "heatranmega",
+      "species": 485,
+      "name": "Heatran-Mega",
+      "ability": "Flash Fire",
+      "eligible": false,
+      "species_name": "Heatran",
+      "types": [
+        "Fire",
+        "Steel"
+      ],
+      "stats": {
+        "hp": 91,
+        "atk": 120,
+        "def": 106,
+        "spa": 175,
+        "spd": 141,
+        "spe": 67
+      },
+      "weight": 5700,
+      "reason": "Unconfirmed ability; upstream simulator retains base ability as placeholder"
+    },
+    {
+      "key": "darkraimega",
+      "species": 491,
+      "name": "Darkrai-Mega",
+      "ability": "Bad Dreams",
+      "eligible": false,
+      "species_name": "Darkrai",
+      "types": [
+        "Dark"
+      ],
+      "stats": {
+        "hp": 70,
+        "atk": 120,
+        "def": 130,
+        "spa": 165,
+        "spd": 130,
+        "spe": 85
+      },
+      "weight": 2400,
+      "reason": "Unconfirmed ability; upstream simulator retains base ability as placeholder"
+    }
+  ],
+  "asset_commit": "c056eb74d8486ec1b046ed4628ca23821c79dadd",
+  "data_source": "https://github.com/smogon/pokemon-showdown/blob/490b7fb8c2e5e548df9b752f93a589a2a42ce398/data/pokedex.ts",
+  "data_source_sha256": "73048386b864be5aff093e9393acf32e8016299e9d7b76078bf5120b769e2fe0",
+  "ability_reference": "https://bulbapedia.bulbagarden.net/wiki/Mega_Evolution",
+  "reviewed_on": "2026-10-11"
+}

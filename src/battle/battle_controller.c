@@ -6,6 +6,7 @@
 #include "constants/pokemon.h"
 #include "constants/species.h"
 #include "generated/genders.h"
+#include "generated/abilities.h"
 
 #include "struct_decls/battle_system.h"
 #include "struct_defs/battle_system.h"
@@ -13,6 +14,7 @@
 #include "struct_defs/move_animation.h"
 
 #include "battle/battle_context.h"
+#include "battle/mega_evolution.h"
 #include "battle/battle_controller.h"
 #include "battle/battle_controller_player.h"
 #include "battle/battle_lib.h"
@@ -1501,6 +1503,10 @@ void BattleController_EmitUpdatePartyMon(BattleSystem *battleSys, BattleContext 
         message.updateStats = 0;
     }
 
+    if (MegaEvolution_GetAbility(battleCtx->battleMons[battler].species, message.formNum) != ABILITY_NONE) {
+        message.updateForm = 0;
+        message.updateStats = 0;
+    }
     SendMessage(battleSys, COMM_RECIPIENT_CLIENT, battler, &message, sizeof(UpdatePartyMonMessage));
 }
 

@@ -496,6 +496,30 @@
     {
       "id": "pl_msg_00000611_00123",
       "en_US": "BAD DREAMS"
+    },
+    {
+      "id": "pl_msg_00000611_00124",
+      "en_US": "TOUGH CLAWS"
+    },
+    {
+      "id": "pl_msg_00000611_00125",
+      "en_US": "AERILATE"
+    },
+    {
+      "id": "pl_msg_00000611_00126",
+      "en_US": "PIXILATE"
+    },
+    {
+      "id": "pl_msg_00000611_00127",
+      "en_US": "REFRIGERATE"
+    },
+    {
+      "id": "pl_msg_00000611_00128",
+      "en_US": "GALVANIZE"
+    },
+    {
+      "id": "pl_msg_00000611_00129",
+      "en_US": "DRAGONIZE"
     }
   ]
 }

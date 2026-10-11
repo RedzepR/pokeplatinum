@@ -285,6 +285,8 @@ Static main
 	Object main.nef.p/src_unk_02073700.c.o
 	Object main.nef.p/src_simple3d.c.o
 	Object main.nef.p/src_pokemon.c.o
+	# Party, species and new-game code also use the Mega catalog outside battle.
+	Object main.nef.p/src_battle_mega_evolution.c.o
 	Object main.nef.p/src_move_table.c.o
 	Object main.nef.p/src_trainer_data.c.o
 	Object main.nef.p/src_pc_boxes.c.o

@@ -27,6 +27,7 @@
 #include "battle/battle_mon.h"
 #include "battle/battle_system.h"
 #include "battle/common.h"
+#include "battle/mega_evolution.h"
 
 #include "charcode_util.h"
 #include "comm_manager.h"
@@ -164,6 +165,32 @@ void BattleSystem_InitBattleMon(BattleSystem *battleSys, BattleContext *battleCt
     } else if (battleCtx->battleMons[battler].heldItem) {
         battleCtx->battleMons[battler].moveEffectsData.canUnburden = TRUE;
     }
+    MegaEvolution_RestoreOnSwitch(battleSys, battleCtx, battler, partySlot);
+}
+
+void BattleSystem_ApplyRegeneratorOnSwitch(BattleSystem *battleSys, BattleContext *battleCtx, int battler)
+{
+    BattleMon *mon = &battleCtx->battleMons[battler];
+    int slot = battleCtx->selectedPartySlot[battler];
+    if (slot >= MAX_PARTY_SIZE
+        || slot == battleCtx->switchedPartySlot[battler]
+        || mon->curHP <= 0
+        || mon->curHP >= mon->maxHP
+        || Battler_Ability(battleCtx, battler) != ABILITY_REGENERATOR) {
+        return;
+    }
+
+    int healing = BattleSystem_Divide(mon->maxHP, 3);
+    mon->curHP += healing;
+    if (mon->curHP > mon->maxHP) {
+        mon->curHP = mon->maxHP;
+    }
+
+    // Keep the outgoing party slot and its controller copy in sync. Mega
+    // abilities live only in BattleMon, so never read the saved base ability.
+    Pokemon *partyMon = BattleSystem_GetPartyPokemon(battleSys, battler, slot);
+    Pokemon_SetValue(partyMon, MON_DATA_HP, &mon->curHP);
+    BattleController_EmitUpdatePartyMon(battleSys, battleCtx, battler);
 }
 
 void BattleSystem_ReloadPokemon(BattleSystem *battleSys, BattleContext *battleCtx, int battler, int partySlot)
@@ -191,6 +218,7 @@ void BattleSystem_ReloadPokemon(BattleSystem *battleSys, BattleContext *battleCt
 
         battleCtx->battleMons[battler].exp = Pokemon_GetValue(mon, MON_DATA_EXPERIENCE, NULL);
     }
+    MegaEvolution_RecalculateStats(battleSys, battleCtx, battler, partySlot);
 }
 
 void BattleSystem_LoadScript(BattleContext *battleCtx, enum NarcID narcID, int file)
@@ -487,10 +515,12 @@ int BattleMon_Get(BattleContext *battleCtx, int battler, enum BattleMonParam par
         return battleMon->moveEffectsData.stockpileCount;
 
     case BATTLEMON_STOCKPILE_DEF_BOOSTS:
-        return battleMon->moveEffectsData.stockpileDefBoosts;
+        return battleMon->moveEffectsData.stockpileDefBoosts >= 4
+            ? (int)battleMon->moveEffectsData.stockpileDefBoosts - 8 : battleMon->moveEffectsData.stockpileDefBoosts;
 
     case BATTLEMON_STOCKPILE_SPDEF_BOOSTS:
-        return battleMon->moveEffectsData.stockpileSpDefBoosts;
+        return battleMon->moveEffectsData.stockpileSpDefBoosts >= 4
+            ? (int)battleMon->moveEffectsData.stockpileSpDefBoosts - 8 : battleMon->moveEffectsData.stockpileSpDefBoosts;
 
     case BATTLEMON_TRUANT:
         return battleMon->moveEffectsData.truant;
@@ -1185,6 +1215,153 @@ static inline int CompareSpeed_ApplySimple(BattleContext *battleCtx, int battler
     return stage;
 }
 
+int BattleSystem_StatChangeDelta(BattleContext *battleCtx, int source, int target, int delta)
+{
+    BOOL contrary = source == target
+        ? Battler_Ability(battleCtx, target) == ABILITY_CONTRARY
+        : Battler_IgnorableAbility(battleCtx, source, target, ABILITY_CONTRARY);
+    return contrary ? -delta : delta;
+}
+
+BOOL BattleSystem_StatChangeAtLimit(BattleContext *battleCtx, int source, int target, int stat, int delta)
+{
+    delta = BattleSystem_StatChangeDelta(battleCtx, source, target, delta);
+    return battleCtx->battleMons[target].statBoosts[stat] == (delta > 0 ? MAX_STAT_STAGE : MIN_STAT_STAGE);
+}
+
+void BattleSystem_TryParentalBond(BattleSystem *battleSys, BattleContext *battleCtx)
+{
+    if (battleCtx->parentalBondActive || battleCtx->multiHitNumHits
+        || Battler_Ability(battleCtx, battleCtx->attacker) != ABILITY_PARENTAL_BOND
+        || CURRENT_MOVE_DATA.class == CLASS_STATUS || !CURRENT_MOVE_DATA.power
+        || battleCtx->defender == BATTLER_NONE || battleCtx->attacker == battleCtx->defender) {
+        return;
+    }
+    switch (battleCtx->moveCur) {
+    case MOVE_BOUNCE:
+    case MOVE_DIG:
+    case MOVE_DIVE:
+    case MOVE_DOOM_DESIRE:
+    case MOVE_ENDEAVOR:
+    case MOVE_EXPLOSION:
+    case MOVE_FLING:
+    case MOVE_FLY:
+    case MOVE_FUTURE_SIGHT:
+    case MOVE_ICE_BALL:
+    case MOVE_RAZOR_WIND:
+    case MOVE_ROLLOUT:
+    case MOVE_SELFDESTRUCT:
+    case MOVE_SHADOW_FORCE:
+    case MOVE_SKULL_BASH:
+    case MOVE_SKY_ATTACK:
+    case MOVE_SOLAR_BEAM:
+        return;
+    default:
+        break;
+    }
+    // Spread moves become eligible only when they have exactly one living target.
+    if (CURRENT_MOVE_DATA.range == RANGE_ADJACENT_OPPONENTS || CURRENT_MOVE_DATA.range == RANGE_ALL_ADJACENT) {
+        int targets = 0;
+        for (int battler = 0; battler < BattleSystem_GetMaxBattlers(battleSys); battler++) {
+            if (battler != battleCtx->attacker && battleCtx->battleMons[battler].curHP
+                && !(battleCtx->battlersSwitchingMask & (1 << battler))
+                && (CURRENT_MOVE_DATA.range == RANGE_ALL_ADJACENT
+                    || BattleSystem_GetBattlerSide(battleSys, battler) != BattleSystem_GetBattlerSide(battleSys, battleCtx->attacker))) {
+                targets++;
+            }
+        }
+        if (targets != 1) {
+            return;
+        }
+    }
+    battleCtx->parentalBondActive = TRUE;
+    battleCtx->multiHitCounter = 2;
+    battleCtx->multiHitNumHits = 2;
+    battleCtx->multiHitAccuracyCheck = SYSCTL_MULTI_HIT_MOVE;
+}
+
+s8 BattleSystem_GetMovePriority(BattleContext *battleCtx, int battler, u16 move)
+{
+    s8 priority = MOVE_DATA(move).priority;
+    if (Battler_Ability(battleCtx, battler) == ABILITY_PRANKSTER && MOVE_DATA(move).class == CLASS_STATUS) {
+        priority++;
+    }
+    return priority;
+}
+
+void BattleSystem_RecordPranksterMoves(BattleSystem *battleSys, BattleContext *battleCtx)
+{
+    // Record the chosen move after Mega Evolution, before sorting. Called moves
+    // inherit this bit even if the resulting move is damaging or ability changes.
+    battleCtx->pranksterBoostedMask = 0;
+    for (int battler = 0; battler < BattleSystem_GetMaxBattlers(battleSys); battler++) {
+        if (battleCtx->battlerActions[battler][BATTLE_ACTION_SELECTED_COMMAND] == PLAYER_INPUT_FIGHT
+            && !battleCtx->turnFlags[battler].struggling) {
+            u16 move = BattleMon_Get(battleCtx, battler, BATTLEMON_MOVE_1 + battleCtx->moveSlot[battler], NULL);
+            if (Battler_Ability(battleCtx, battler) == ABILITY_PRANKSTER && MOVE_DATA(move).class == CLASS_STATUS) {
+                battleCtx->pranksterBoostedMask |= 1 << battler;
+            }
+        }
+    }
+}
+
+BOOL BattleSystem_PranksterBlocksDarkRecipient(BattleSystem *battleSys, BattleContext *battleCtx, int attacker, int defender)
+{
+    if (defender == BATTLER_NONE || attacker == defender
+        || !(battleCtx->pranksterBoostedMask & (1 << attacker))
+        // Magic Bounce removes Prankster provenance. Magic Coat used by a
+        // Prankster battler can itself produce a boosted reflected move.
+        || ((battleCtx->battleStatusMask2 & SYSCTL_MAGIC_COAT_REFLECTED)
+            && Battler_Ability(battleCtx, attacker) != ABILITY_PRANKSTER)
+        || BattleSystem_GetBattlerSide(battleSys, attacker) == BattleSystem_GetBattlerSide(battleSys, defender)) {
+        return FALSE;
+    }
+    return BattleMon_Get(battleCtx, defender, BATTLEMON_TYPE_1, NULL) == TYPE_DARK
+        || BattleMon_Get(battleCtx, defender, BATTLEMON_TYPE_2, NULL) == TYPE_DARK;
+}
+
+BOOL BattleSystem_PranksterBlocksTarget(BattleSystem *battleSys, BattleContext *battleCtx, int attacker, int defender, u16 move)
+{
+    // Side-wide hazards and field-wide moves bypass the Dark immunity. Perish
+    // Song handles each recipient separately in its native effect command.
+    if (MOVE_DATA(move).range == RANGE_OPPONENT_SIDE || MOVE_DATA(move).range == RANGE_FIELD
+        || MOVE_DATA(move).range == RANGE_USER_SIDE
+        || (MOVE_DATA(move).range == RANGE_USER
+            && !(move == MOVE_CURSE && MON_HAS_TYPE(attacker, TYPE_GHOST)))) {
+        return FALSE;
+    }
+    return BattleSystem_PranksterBlocksDarkRecipient(battleSys, battleCtx, attacker, defender);
+}
+
+int BattleSystem_MagicBounceTarget(BattleSystem *battleSys, BattleContext *battleCtx)
+{
+    if (battleCtx->defender == BATTLER_NONE
+        || (battleCtx->battleStatusMask2 & SYSCTL_MAGIC_COAT_REFLECTED)
+        || (battleCtx->moveStatusFlags & MOVE_STATUS_NO_EFFECTS)
+        || CURRENT_MOVE_DATA.class != CLASS_STATUS
+        || !(CURRENT_MOVE_DATA.flags & MOVE_FLAG_CAN_MAGIC_COAT)) {
+        return BATTLER_NONE;
+    }
+    int attacker = battleCtx->attacker;
+    // A side-targeting move can be reflected by either living teammate.
+    int maxBattlers = CURRENT_MOVE_DATA.range == RANGE_OPPONENT_SIDE ? BattleSystem_GetMaxBattlers(battleSys) : 1;
+    for (int i = 0; i < maxBattlers; i++) {
+        int target = maxBattlers == 1 ? battleCtx->defender : battleCtx->monSpeedOrder[i];
+        if (target == attacker || !battleCtx->battleMons[target].curHP
+            || (battleCtx->battleMons[target].moveEffectsMask & MOVE_EFFECT_SEMI_INVULNERABLE)) {
+            continue;
+        }
+        if (CURRENT_MOVE_DATA.range == RANGE_OPPONENT_SIDE
+            && BattleSystem_GetBattlerSide(battleSys, target) == BattleSystem_GetBattlerSide(battleSys, attacker)) {
+            continue;
+        }
+        if (Battler_IgnorableAbility(battleCtx, attacker, target, ABILITY_MAGIC_BOUNCE)) {
+            return target;
+        }
+    }
+    return BATTLER_NONE;
+}
+
 u8 BattleSystem_CompareBattlerSpeed(BattleSystem *battleSys, BattleContext *battleCtx, int battler1, int battler2, BOOL ignoreQuickClaw)
 {
     u8 result = COMPARE_SPEED_FASTER;
@@ -1394,8 +1571,8 @@ u8 BattleSystem_CompareBattlerSpeed(BattleSystem *battleSys, BattleContext *batt
             }
         }
 
-        battler1Priority = MOVE_DATA(battler1Move).priority;
-        battler2Priority = MOVE_DATA(battler2Move).priority;
+        battler1Priority = BattleSystem_GetMovePriority(battleCtx, battler1, battler1Move);
+        battler2Priority = BattleSystem_GetMovePriority(battleCtx, battler2, battler2Move);
     }
 
     if (battler1Priority == battler2Priority) {
@@ -1516,10 +1693,93 @@ static inline void SetupSideEffect(BattleContext *battleCtx, int *effect, int so
     battleCtx->sideEffectIndirectFlags = 0;
 }
 
+// Platinum stores a chance even for some primary effects. Only beneficial
+// added effects qualify; self stat penalties and Skull Bash's charge do not.
+static BOOL MoveHasSheerForceEffect(u16 effect, u8 chance, u8 moveClass)
+{
+    if (!chance || moveClass == CLASS_STATUS) {
+        return FALSE;
+    }
+    switch (effect) {
+    case BATTLE_EFFECT_LOWER_SPEED_HIT:
+    case BATTLE_EFFECT_ALWAYS_FLINCH_FIRST_TURN_ONLY:
+    case BATTLE_EFFECT_DAMAGE_WHILE_ASLEEP:
+    case BATTLE_EFFECT_POISON_HIT:
+    case BATTLE_EFFECT_RAISE_ATTACK_HIT:
+    case BATTLE_EFFECT_FLINCH_HIT:
+    case BATTLE_EFFECT_POISON_MULTI_HIT:
+    case BATTLE_EFFECT_FLINCH_PARALYZE_HIT:
+    case BATTLE_EFFECT_FREEZE_HIT:
+    case BATTLE_EFFECT_FLINCH_FREEZE_HIT:
+    case BATTLE_EFFECT_PARALYZE_HIT:
+    case BATTLE_EFFECT_LOWER_SP_DEF_HIT:
+    case BATTLE_EFFECT_CONFUSE_HIT:
+    case BATTLE_EFFECT_BLIZZARD:
+    case BATTLE_EFFECT_BADLY_POISON_HIT:
+    case BATTLE_EFFECT_RAISE_ALL_STATS_HIT:
+    case BATTLE_EFFECT_CHARGE_TURN_HIGH_CRIT_FLINCH:
+    case BATTLE_EFFECT_FLINCH_MINIMIZE_DOUBLE_HIT:
+    case BATTLE_EFFECT_LOWER_DEFENSE_HIT:
+    case BATTLE_EFFECT_LOWER_ACCURACY_HIT:
+    case BATTLE_EFFECT_RAISE_DEF_HIT:
+    case BATTLE_EFFECT_BURN_HIT:
+    case BATTLE_EFFECT_FLINCH_DOUBLE_DAMAGE_FLY_OR_BOUNCE:
+    case BATTLE_EFFECT_THAW_AND_BURN_HIT:
+    case BATTLE_EFFECT_THUNDER:
+    case BATTLE_EFFECT_LOWER_ATTACK_HIT:
+    case BATTLE_EFFECT_LOWER_SP_DEF_2_HIT:
+    case BATTLE_EFFECT_SECRET_POWER:
+    case BATTLE_EFFECT_RECOIL_PARALYZE_HIT:
+    case BATTLE_EFFECT_HIGH_CRITICAL_POISON_HIT:
+    case BATTLE_EFFECT_FLINCH_BURN_HIT:
+    case BATTLE_EFFECT_TRI_ATTACK:
+    case BATTLE_EFFECT_RECOIL_BURN_HIT:
+    case BATTLE_EFFECT_BOUNCE:
+    case BATTLE_EFFECT_LOWER_SP_ATK_HIT:
+    case BATTLE_EFFECT_HIGH_CRITICAL_BURN_HIT:
+    case BATTLE_EFFECT_RAISE_SP_ATK_HIT:
+        return TRUE;
+    default:
+        return FALSE;
+    }
+}
+
+BOOL BattleSystem_SheerForceApplies(BattleContext *battleCtx, int attacker, u16 move)
+{
+    return Battler_Ability(battleCtx, attacker) == ABILITY_SHEER_FORCE
+        && MoveHasSheerForceEffect(MOVE_DATA(move).effect, MOVE_DATA(move).effectChance, MOVE_DATA(move).class);
+}
+
+static u32 SheerForceSecondaryFlags(u32 flags, u16 effect)
+{
+    // These native secondary scripts combine recoil with status. Retain the
+    // recoil script, while removing only its chance to burn/paralyze.
+    if (flags && (effect == BATTLE_EFFECT_RECOIL_BURN_HIT || effect == BATTLE_EFFECT_RECOIL_PARALYZE_HIT)) {
+        return MOVE_SIDE_EFFECT_ON_HIT | MOVE_SIDE_EFFECT_TO_ATTACKER | MOVE_SUBSCRIPT_PTR_RECOIL_1_3;
+    }
+    return 0;
+}
+
 BOOL BattleSystem_TriggerSecondaryEffect(BattleSystem *battleSys, BattleContext *battleCtx, int *effect)
 {
+    if (battleCtx->parentalBondActive && battleCtx->multiHitCounter == 2 && battleCtx->moveCur == MOVE_SECRET_POWER) {
+        battleCtx->sideEffectIndirectFlags = 0;
+    }
+    u32 selfFlags = battleCtx->sideEffectIndirectFlags;
+    if (battleCtx->parentalBondActive && battleCtx->multiHitCounter == 2
+        && (selfFlags & MOVE_SIDE_EFFECT_ON_HIT) && (selfFlags & MOVE_SIDE_EFFECT_TO_ATTACKER)) {
+        if (!(battleCtx->moveStatusFlags & MOVE_STATUS_NO_EFFECTS)) {
+            battleCtx->parentalBondDeferredSelfFlags = selfFlags;
+        }
+        battleCtx->sideEffectIndirectFlags = 0;
+    }
     BOOL result = FALSE;
     u16 effectChance;
+
+    if (BattleSystem_SheerForceApplies(battleCtx, battleCtx->attacker, battleCtx->moveCur)) {
+        battleCtx->sideEffectIndirectFlags = SheerForceSecondaryFlags(battleCtx->sideEffectIndirectFlags, CURRENT_MOVE_DATA.effect);
+        battleCtx->battleStatusMask &= ~SYSCTL_APPLY_SECONDARY_EFFECT;
+    }
 
     if (battleCtx->sideEffectIndirectFlags & MOVE_SIDE_EFFECT_ON_HIT) {
         SetupSideEffect(battleCtx, effect, SIDE_EFFECT_TYPE_INDIRECT);
@@ -1594,6 +1854,9 @@ BOOL BattleSystem_TriggerSecondaryEffect(BattleSystem *battleSys, BattleContext 
         }
     }
 
+    if (result && battleCtx->multiHitCounter == 1 && selfFlags == battleCtx->parentalBondDeferredSelfFlags) {
+        battleCtx->parentalBondDeferredSelfFlags = 0;
+    }
     return result;
 }
 
@@ -1749,6 +2012,7 @@ void BattleSystem_CheckRedirectionAbilities(BattleSystem *battleSys, BattleConte
         moveType = MOVE_DATA(move).type;
     }
 
+    moveType = BattleSystem_ApplyMoveTypeAbility(move, Battler_Ability(battleCtx, attacker), moveType);
     int maxBattlers = BattleSystem_GetMaxBattlers(battleSys);
     if (moveType == TYPE_ELECTRIC
         && (MOVE_DATA(move).range == RANGE_SINGLE_TARGET || MOVE_DATA(move).range == RANGE_RANDOM_OPPONENT)
@@ -1988,6 +2252,9 @@ void BattleContext_Init(BattleContext *battleCtx)
     battleCtx->sideEffectType = SIDE_EFFECT_TYPE_NONE;
     battleCtx->sideEffectParam = MOVE_SUBSCRIPT_PTR_NONE;
     battleCtx->sideEffectMon = BATTLER_NONE;
+    battleCtx->parentalBondActive = FALSE;
+    battleCtx->parentalBondRecoilPending = 0;
+    battleCtx->parentalBondDeferredSelfFlags = 0;
     battleCtx->multiHitCounter = 0;
     battleCtx->multiHitNumHits = 0;
     battleCtx->battlerCounter = 0;
@@ -2506,6 +2773,19 @@ static const u8 sTypeMatchupMultipliers[][3] = {
     { TYPE_STEEL, TYPE_ROCK, TYPE_MULTI_SUPER_EFF },
     { TYPE_STEEL, TYPE_STEEL, TYPE_MULTI_NOT_VERY_EFF },
 
+    { TYPE_DRAGON, TYPE_FAIRY, TYPE_MULTI_IMMUNE },
+    { TYPE_FAIRY, TYPE_DRAGON, TYPE_MULTI_SUPER_EFF },
+    { TYPE_STEEL, TYPE_FAIRY, TYPE_MULTI_SUPER_EFF },
+    { TYPE_POISON, TYPE_FAIRY, TYPE_MULTI_SUPER_EFF },
+    { TYPE_FIGHTING, TYPE_FAIRY, TYPE_MULTI_NOT_VERY_EFF },
+    { TYPE_BUG, TYPE_FAIRY, TYPE_MULTI_NOT_VERY_EFF },
+    { TYPE_DARK, TYPE_FAIRY, TYPE_MULTI_NOT_VERY_EFF },
+    { TYPE_FAIRY, TYPE_FIGHTING, TYPE_MULTI_SUPER_EFF },
+    { TYPE_FAIRY, TYPE_DARK, TYPE_MULTI_SUPER_EFF },
+    { TYPE_FAIRY, TYPE_STEEL, TYPE_MULTI_NOT_VERY_EFF },
+    { TYPE_FAIRY, TYPE_FIRE, TYPE_MULTI_NOT_VERY_EFF },
+    { TYPE_FAIRY, TYPE_POISON, TYPE_MULTI_NOT_VERY_EFF },
+
     { 0xFE, 0xFE, TYPE_MULTI_IMMUNE },
 
     // These values are separated from the remainder of the table to support
@@ -2557,6 +2837,54 @@ static BOOL BasicTypeMulApplies(BattleContext *battleCtx, int attacker, int defe
     return result;
 }
 
+u8 BattleSystem_ApplyMoveTypeAbility(u16 move, u8 ability, u8 type)
+{
+    if (move == MOVE_STRUGGLE) {
+        return type;
+    }
+    // Retain Platinum's existing Normalize behavior.
+    if (ability == ABILITY_NORMALIZE) {
+        return TYPE_NORMAL;
+    }
+    // These moves choose their own type and do not get conversion or its boost.
+    if (type != TYPE_NORMAL || move == MOVE_HIDDEN_POWER || move == MOVE_WEATHER_BALL
+        || move == MOVE_JUDGMENT || move == MOVE_NATURAL_GIFT) {
+        return type;
+    }
+    switch (ability) {
+    case ABILITY_AERILATE:
+        return TYPE_FLYING;
+    case ABILITY_PIXILATE:
+        return TYPE_FAIRY;
+    case ABILITY_REFRIGERATE:
+        return TYPE_ICE;
+    case ABILITY_GALVANIZE:
+        return TYPE_ELECTRIC;
+    case ABILITY_DRAGONIZE:
+        return TYPE_DRAGON;
+    default:
+        return type;
+    }
+}
+
+u8 BattleSystem_GetMoveType(BattleContext *battleCtx, int attacker, u16 move, u8 inType)
+{
+    u8 type = inType ? inType & 0x3F : MOVE_DATA(move).type;
+    return BattleSystem_ApplyMoveTypeAbility(move, Battler_Ability(battleCtx, attacker), type);
+}
+
+static int ApplyAuraGuardDamage(int damage, BOOL contact, BOOL abilityApplies)
+{
+    return contact && abilityApplies && damage ? BattleSystem_Divide(damage, 2) : damage;
+}
+
+static int ApplyParentalBondDamage(int damage, BOOL secondHit)
+{
+    return secondHit && damage ? BattleSystem_Divide(damage, 4) : damage;
+}
+
+static int ApplyMultiscaleDamage(int damage, int hp, int maxHP, BOOL abilityApplies);
+
 int BattleSystem_ApplyTypeChart(BattleSystem *battleSys, BattleContext *battleCtx, int move, int inType, int attacker, int defender, int damage, u32 *moveStatusMask)
 {
     int chartEntry;
@@ -2571,6 +2899,14 @@ int BattleSystem_ApplyTypeChart(BattleSystem *battleSys, BattleContext *battleCt
     totalMul = 1;
 
     if (move == MOVE_STRUGGLE) {
+        damage = ApplyMultiscaleDamage(damage, battleCtx->battleMons[defender].curHP,
+            battleCtx->battleMons[defender].maxHP,
+            Battler_IgnorableAbility(battleCtx, attacker, defender, ABILITY_MULTISCALE));
+        damage = ApplyAuraGuardDamage(damage, TRUE,
+            Battler_IgnorableAbility(battleCtx, attacker, defender, ABILITY_AURA_GUARD));
+        if (attacker == battleCtx->attacker && defender == battleCtx->defender) {
+            damage = ApplyParentalBondDamage(damage, battleCtx->parentalBondActive && battleCtx->multiHitCounter == 1);
+        }
         return damage;
     }
 
@@ -2579,13 +2915,7 @@ int BattleSystem_ApplyTypeChart(BattleSystem *battleSys, BattleContext *battleCt
     defenderItemEffect = Battler_HeldItemEffect(battleCtx, defender);
     defenderItemPower = Battler_HeldItemPower(battleCtx, defender, ITEM_POWER_CHECK_ALL);
 
-    if (Battler_Ability(battleCtx, attacker) == ABILITY_NORMALIZE) {
-        moveType = TYPE_NORMAL;
-    } else if (inType) {
-        moveType = inType;
-    } else {
-        moveType = MOVE_DATA(move).type;
-    }
+    moveType = BattleSystem_GetMoveType(battleCtx, attacker, move, inType);
 
     movePower = MOVE_DATA(move).power;
 
@@ -2675,6 +3005,18 @@ int BattleSystem_ApplyTypeChart(BattleSystem *battleSys, BattleContext *battleCt
         *moveStatusMask &= ~MOVE_STATUS_NOT_VERY_EFFECTIVE;
     }
 
+    if (movePower && MOVE_DATA(move).class != CLASS_STATUS
+        && !(battleCtx->battleStatusMask & (SYSCTL_IGNORE_TYPE_CHECKS | SYSCTL_IGNORE_IMMUNITIES))) {
+        damage = ApplyMultiscaleDamage(damage, battleCtx->battleMons[defender].curHP,
+            battleCtx->battleMons[defender].maxHP,
+            Battler_IgnorableAbility(battleCtx, attacker, defender, ABILITY_MULTISCALE));
+        damage = ApplyAuraGuardDamage(damage, MOVE_DATA(move).flags & MOVE_FLAG_MAKES_CONTACT,
+            Battler_IgnorableAbility(battleCtx, attacker, defender, ABILITY_AURA_GUARD));
+        if (attacker == battleCtx->attacker && defender == battleCtx->defender) {
+            damage = ApplyParentalBondDamage(damage, battleCtx->parentalBondActive && battleCtx->multiHitCounter == 1);
+        }
+    }
+
     return damage;
 }
 
@@ -2687,13 +3029,8 @@ void BattleSystem_CalcEffectiveness(BattleContext *battleCtx, int move, int inTy
         return;
     }
 
-    if (attackerAbility == ABILITY_NORMALIZE) {
-        moveType = TYPE_NORMAL;
-    } else if (inType) {
-        moveType = inType;
-    } else {
-        moveType = MOVE_DATA(move).type;
-    }
+    moveType = BattleSystem_ApplyMoveTypeAbility(move, attackerAbility,
+        inType ? inType & 0x3F : MOVE_DATA(move).type);
 
     if (attackerAbility != ABILITY_MOLD_BREAKER
         && defenderAbility == ABILITY_LEVITATE
@@ -3057,7 +3394,8 @@ BOOL BattleSystem_CanStealItem(BattleSystem *battleSys, BattleContext *battleCtx
 
     if (battleCtx->battleMons[battler].heldItem
         && (battleCtx->sideConditions[side].knockedOffItemsMask & FlagIndex(battleCtx->selectedPartySlot[battler])) == FALSE
-        && Item_IsMail(battleCtx->battleMons[battler].heldItem) == FALSE) {
+        && Item_IsMail(battleCtx->battleMons[battler].heldItem) == FALSE
+        && !MegaEvolution_ItemIsLocked(&battleCtx->battleMons[battler])) {
         result = TRUE;
     }
 
@@ -3489,13 +3827,7 @@ int BattleSystem_TriggerImmunityAbility(BattleContext *battleCtx, int attacker, 
 {
     int subscript = NULL, moveType;
 
-    if (Battler_Ability(battleCtx, attacker) == ABILITY_NORMALIZE) {
-        moveType = TYPE_NORMAL;
-    } else if (battleCtx->moveType) {
-        moveType = battleCtx->moveType;
-    } else {
-        moveType = CURRENT_MOVE_DATA.type;
-    }
+    moveType = BattleSystem_GetMoveType(battleCtx, attacker, battleCtx->moveCur, battleCtx->moveType);
 
     if (Battler_IgnorableAbility(battleCtx, attacker, defender, ABILITY_VOLT_ABSORB) == TRUE
         && moveType == TYPE_ELECTRIC
@@ -3554,7 +3886,7 @@ BOOL BattleSystem_TriggerTurnEndAbility(BattleSystem *battleSys, BattleContext *
     switch (Battler_Ability(battleCtx, battler)) {
     case ABILITY_SPEED_BOOST:
         if (battleCtx->battleMons[battler].curHP
-            && battleCtx->battleMons[battler].statBoosts[BATTLE_STAT_SPEED] < MAX_STAT_STAGE
+            && !BattleSystem_StatChangeAtLimit(battleCtx, battler, battler, BATTLE_STAT_SPEED, 1)
             && battleCtx->battleMons[battler].moveEffectsData.fakeOutTurnNumber != battleCtx->totalTurns + 1) {
             battleCtx->sideEffectParam = MOVE_SUBSCRIPT_PTR_SPEED_UP_1_STAGE;
             battleCtx->sideEffectType = SIDE_EFFECT_TYPE_ABILITY;
@@ -3764,7 +4096,14 @@ int BattleSystem_TriggerEffectOnSwitch(BattleSystem *battleSys, BattleContext *b
                     case ABILITY_DROUGHT:
                         battleCtx->battleMons[battler].weatherAbilityAnnounced = TRUE;
 
-                        if ((battleCtx->fieldConditionsMask & FIELD_CONDITION_SUNNY_PERM) == FALSE) {
+                        u32 sunnyMask = FIELD_CONDITION_SUNNY_PERM;
+                        if ((battleCtx->battleMons[battler].species == SPECIES_CHARIZARD
+                                && battleCtx->battleMons[battler].formNum == 2)
+                            || (battleCtx->battleMons[battler].species == SPECIES_MEGANIUM
+                                && battleCtx->battleMons[battler].formNum == 1)) {
+                            sunnyMask = FIELD_CONDITION_SUNNY;
+                        }
+                        if ((battleCtx->fieldConditionsMask & sunnyMask) == FALSE) {
                             subscript = subscript_drought;
                             result = SWITCH_IN_CHECK_RESULT_BREAK;
                         }
@@ -4232,13 +4571,11 @@ BOOL BattleSystem_TriggerAbilityOnHit(BattleSystem *battleSys, BattleContext *ba
     case ABILITY_COLOR_CHANGE:
         u8 moveType;
 
-        if (Battler_Ability(battleCtx, battleCtx->attacker) == ABILITY_NORMALIZE) {
-            moveType = TYPE_NORMAL;
-        } else if (battleCtx->moveType) {
-            moveType = battleCtx->moveType;
-        } else {
-            moveType = CURRENT_MOVE_DATA.type;
+        if (BattleSystem_SheerForceApplies(battleCtx, battleCtx->attacker, battleCtx->moveCur)) {
+            break;
         }
+
+        moveType = BattleSystem_GetMoveType(battleCtx, battleCtx->attacker, battleCtx->moveCur, battleCtx->moveType);
 
         if (DEFENDING_MON.curHP
             && (battleCtx->moveStatusFlags & MOVE_STATUS_NO_EFFECTS) == FALSE
@@ -4776,7 +5113,7 @@ BOOL BattleSystem_TriggerHeldItem(BattleSystem *battleSys, BattleContext *battle
             }
 
             if (battleCtx->battleMons[battler].curHP <= battleCtx->battleMons[battler].maxHP / itemPower
-                && battleCtx->battleMons[battler].statBoosts[BATTLE_STAT_ATTACK] < MAX_STAT_STAGE) {
+                && !BattleSystem_StatChangeAtLimit(battleCtx, battler, battler, BATTLE_STAT_ATTACK, 1)) {
                 battleCtx->msgTemp = BATTLE_STAT_ATTACK;
                 subscript = subscript_held_item_raise_stat;
                 result = TRUE;
@@ -4789,7 +5126,7 @@ BOOL BattleSystem_TriggerHeldItem(BattleSystem *battleSys, BattleContext *battle
             }
 
             if (battleCtx->battleMons[battler].curHP <= battleCtx->battleMons[battler].maxHP / itemPower
-                && battleCtx->battleMons[battler].statBoosts[BATTLE_STAT_DEFENSE] < MAX_STAT_STAGE) {
+                && !BattleSystem_StatChangeAtLimit(battleCtx, battler, battler, BATTLE_STAT_DEFENSE, 1)) {
                 battleCtx->msgTemp = BATTLE_STAT_DEFENSE;
                 subscript = subscript_held_item_raise_stat;
                 result = TRUE;
@@ -4802,7 +5139,7 @@ BOOL BattleSystem_TriggerHeldItem(BattleSystem *battleSys, BattleContext *battle
             }
 
             if (battleCtx->battleMons[battler].curHP <= battleCtx->battleMons[battler].maxHP / itemPower
-                && battleCtx->battleMons[battler].statBoosts[BATTLE_STAT_SPEED] < MAX_STAT_STAGE) {
+                && !BattleSystem_StatChangeAtLimit(battleCtx, battler, battler, BATTLE_STAT_SPEED, 1)) {
                 battleCtx->msgTemp = BATTLE_STAT_SPEED;
                 subscript = subscript_held_item_raise_stat;
                 result = TRUE;
@@ -4815,7 +5152,7 @@ BOOL BattleSystem_TriggerHeldItem(BattleSystem *battleSys, BattleContext *battle
             }
 
             if (battleCtx->battleMons[battler].curHP <= battleCtx->battleMons[battler].maxHP / itemPower
-                && battleCtx->battleMons[battler].statBoosts[BATTLE_STAT_SP_ATTACK] < MAX_STAT_STAGE) {
+                && !BattleSystem_StatChangeAtLimit(battleCtx, battler, battler, BATTLE_STAT_SP_ATTACK, 1)) {
                 battleCtx->msgTemp = BATTLE_STAT_SP_ATTACK;
                 subscript = subscript_held_item_raise_stat;
                 result = TRUE;
@@ -4828,7 +5165,7 @@ BOOL BattleSystem_TriggerHeldItem(BattleSystem *battleSys, BattleContext *battle
             }
 
             if (battleCtx->battleMons[battler].curHP <= battleCtx->battleMons[battler].maxHP / itemPower
-                && battleCtx->battleMons[battler].statBoosts[BATTLE_STAT_SP_DEFENSE] < MAX_STAT_STAGE) {
+                && !BattleSystem_StatChangeAtLimit(battleCtx, battler, battler, BATTLE_STAT_SP_DEFENSE, 1)) {
                 battleCtx->msgTemp = BATTLE_STAT_SP_DEFENSE;
                 subscript = subscript_held_item_raise_stat;
                 result = TRUE;
@@ -4855,7 +5192,7 @@ BOOL BattleSystem_TriggerHeldItem(BattleSystem *battleSys, BattleContext *battle
             if (battleCtx->battleMons[battler].curHP <= (battleCtx->battleMons[battler].maxHP / itemPower)) {
                 int i;
                 for (i = 0; i < 5; i++) {
-                    if (battleCtx->battleMons[battler].statBoosts[BATTLE_STAT_ATTACK + i] < MAX_STAT_STAGE) {
+                    if (!BattleSystem_StatChangeAtLimit(battleCtx, battler, battler, BATTLE_STAT_ATTACK + i, 1)) {
                         break;
                     }
                 }
@@ -4863,7 +5200,7 @@ BOOL BattleSystem_TriggerHeldItem(BattleSystem *battleSys, BattleContext *battle
                 if (i != 5) {
                     do {
                         i = BattleSystem_RandNext(battleSys) % 5;
-                    } while (battleCtx->battleMons[battler].statBoosts[BATTLE_STAT_ATTACK + i] == MAX_STAT_STAGE);
+                    } while (BattleSystem_StatChangeAtLimit(battleCtx, battler, battler, BATTLE_STAT_ATTACK + i, 1));
 
                     battleCtx->msgTemp = BATTLE_STAT_ATTACK + i;
                     subscript = subscript_held_item_sharply_raise_stat;
@@ -5199,7 +5536,7 @@ BOOL BattleSystem_TriggerHeldItemOnStatus(BattleSystem *battleSys, BattleContext
             }
 
             if (battleCtx->battleMons[battler].curHP <= battleCtx->battleMons[battler].maxHP / itemPower
-                && battleCtx->battleMons[battler].statBoosts[BATTLE_STAT_ATTACK] < MAX_STAT_STAGE) {
+                && !BattleSystem_StatChangeAtLimit(battleCtx, battler, battler, BATTLE_STAT_ATTACK, 1)) {
                 battleCtx->msgTemp = BATTLE_STAT_ATTACK;
                 *subscript = subscript_held_item_raise_stat;
                 result = TRUE;
@@ -5212,7 +5549,7 @@ BOOL BattleSystem_TriggerHeldItemOnStatus(BattleSystem *battleSys, BattleContext
             }
 
             if (battleCtx->battleMons[battler].curHP <= battleCtx->battleMons[battler].maxHP / itemPower
-                && battleCtx->battleMons[battler].statBoosts[BATTLE_STAT_DEFENSE] < MAX_STAT_STAGE) {
+                && !BattleSystem_StatChangeAtLimit(battleCtx, battler, battler, BATTLE_STAT_DEFENSE, 1)) {
                 battleCtx->msgTemp = BATTLE_STAT_DEFENSE;
                 *subscript = subscript_held_item_raise_stat;
                 result = TRUE;
@@ -5225,7 +5562,7 @@ BOOL BattleSystem_TriggerHeldItemOnStatus(BattleSystem *battleSys, BattleContext
             }
 
             if (battleCtx->battleMons[battler].curHP <= battleCtx->battleMons[battler].maxHP / itemPower
-                && battleCtx->battleMons[battler].statBoosts[BATTLE_STAT_SPEED] < MAX_STAT_STAGE) {
+                && !BattleSystem_StatChangeAtLimit(battleCtx, battler, battler, BATTLE_STAT_SPEED, 1)) {
                 battleCtx->msgTemp = BATTLE_STAT_SPEED;
                 *subscript = subscript_held_item_raise_stat;
                 result = TRUE;
@@ -5238,7 +5575,7 @@ BOOL BattleSystem_TriggerHeldItemOnStatus(BattleSystem *battleSys, BattleContext
             }
 
             if (battleCtx->battleMons[battler].curHP <= battleCtx->battleMons[battler].maxHP / itemPower
-                && battleCtx->battleMons[battler].statBoosts[BATTLE_STAT_SP_ATTACK] < MAX_STAT_STAGE) {
+                && !BattleSystem_StatChangeAtLimit(battleCtx, battler, battler, BATTLE_STAT_SP_ATTACK, 1)) {
                 battleCtx->msgTemp = BATTLE_STAT_SP_ATTACK;
                 *subscript = subscript_held_item_raise_stat;
                 result = TRUE;
@@ -5251,7 +5588,7 @@ BOOL BattleSystem_TriggerHeldItemOnStatus(BattleSystem *battleSys, BattleContext
             }
 
             if (battleCtx->battleMons[battler].curHP <= battleCtx->battleMons[battler].maxHP / itemPower
-                && battleCtx->battleMons[battler].statBoosts[BATTLE_STAT_SP_DEFENSE] < MAX_STAT_STAGE) {
+                && !BattleSystem_StatChangeAtLimit(battleCtx, battler, battler, BATTLE_STAT_SP_DEFENSE, 1)) {
                 battleCtx->msgTemp = BATTLE_STAT_SP_DEFENSE;
                 *subscript = subscript_held_item_raise_stat;
                 result = TRUE;
@@ -5278,7 +5615,7 @@ BOOL BattleSystem_TriggerHeldItemOnStatus(BattleSystem *battleSys, BattleContext
             if (battleCtx->battleMons[battler].curHP <= (battleCtx->battleMons[battler].maxHP / itemPower)) {
                 int i;
                 for (i = 0; i < 5; i++) {
-                    if (battleCtx->battleMons[battler].statBoosts[BATTLE_STAT_ATTACK + i] < MAX_STAT_STAGE) {
+                    if (!BattleSystem_StatChangeAtLimit(battleCtx, battler, battler, BATTLE_STAT_ATTACK + i, 1)) {
                         break;
                     }
                 }
@@ -5286,7 +5623,7 @@ BOOL BattleSystem_TriggerHeldItemOnStatus(BattleSystem *battleSys, BattleContext
                 if (i != 5) {
                     do {
                         i = BattleSystem_RandNext(battleSys) % 5;
-                    } while (battleCtx->battleMons[battler].statBoosts[BATTLE_STAT_ATTACK + i] == MAX_STAT_STAGE);
+                    } while (BattleSystem_StatChangeAtLimit(battleCtx, battler, battler, BATTLE_STAT_ATTACK + i, 1));
 
                     battleCtx->msgTemp = BATTLE_STAT_ATTACK + i;
                     *subscript = subscript_held_item_sharply_raise_stat;
@@ -5751,7 +6088,7 @@ BOOL BattleSystem_PluckBerry(BattleSystem *battleSys, BattleContext *battleCtx, 
         break;
 
     case PLUCK_EFFECT_ATK_UP:
-        if (ATTACKING_MON.statBoosts[BATTLE_STAT_ATTACK] < MAX_STAT_STAGE) {
+        if (!BattleSystem_StatChangeAtLimit(battleCtx, battleCtx->attacker, battleCtx->attacker, BATTLE_STAT_ATTACK, 1)) {
             battleCtx->msgTemp = BATTLE_STAT_ATTACK;
             nextSeq = subscript_held_item_raise_stat;
         }
@@ -5760,7 +6097,7 @@ BOOL BattleSystem_PluckBerry(BattleSystem *battleSys, BattleContext *battleCtx, 
         break;
 
     case PLUCK_EFFECT_DEF_UP:
-        if (ATTACKING_MON.statBoosts[BATTLE_STAT_DEFENSE] < MAX_STAT_STAGE) {
+        if (!BattleSystem_StatChangeAtLimit(battleCtx, battleCtx->attacker, battleCtx->attacker, BATTLE_STAT_DEFENSE, 1)) {
             battleCtx->msgTemp = BATTLE_STAT_DEFENSE;
             nextSeq = subscript_held_item_raise_stat;
         }
@@ -5769,7 +6106,7 @@ BOOL BattleSystem_PluckBerry(BattleSystem *battleSys, BattleContext *battleCtx, 
         break;
 
     case PLUCK_EFFECT_SPEED_UP:
-        if (ATTACKING_MON.statBoosts[BATTLE_STAT_SPEED] < MAX_STAT_STAGE) {
+        if (!BattleSystem_StatChangeAtLimit(battleCtx, battleCtx->attacker, battleCtx->attacker, BATTLE_STAT_SPEED, 1)) {
             battleCtx->msgTemp = BATTLE_STAT_SPEED;
             nextSeq = subscript_held_item_raise_stat;
         }
@@ -5778,7 +6115,7 @@ BOOL BattleSystem_PluckBerry(BattleSystem *battleSys, BattleContext *battleCtx, 
         break;
 
     case PLUCK_EFFECT_SPATK_UP:
-        if (ATTACKING_MON.statBoosts[BATTLE_STAT_SP_ATTACK] < MAX_STAT_STAGE) {
+        if (!BattleSystem_StatChangeAtLimit(battleCtx, battleCtx->attacker, battleCtx->attacker, BATTLE_STAT_SP_ATTACK, 1)) {
             battleCtx->msgTemp = BATTLE_STAT_SP_ATTACK;
             nextSeq = subscript_held_item_raise_stat;
         }
@@ -5787,7 +6124,7 @@ BOOL BattleSystem_PluckBerry(BattleSystem *battleSys, BattleContext *battleCtx, 
         break;
 
     case PLUCK_EFFECT_SPDEF_UP:
-        if (ATTACKING_MON.statBoosts[BATTLE_STAT_SP_DEFENSE] < MAX_STAT_STAGE) {
+        if (!BattleSystem_StatChangeAtLimit(battleCtx, battleCtx->attacker, battleCtx->attacker, BATTLE_STAT_SP_DEFENSE, 1)) {
             battleCtx->msgTemp = BATTLE_STAT_SP_DEFENSE;
             nextSeq = subscript_held_item_raise_stat;
         }
@@ -5798,7 +6135,7 @@ BOOL BattleSystem_PluckBerry(BattleSystem *battleSys, BattleContext *battleCtx, 
     case PLUCK_EFFECT_RANDOM_UP2: {
         int stat;
         for (stat = 0; stat < 5; stat++) {
-            if (ATTACKING_MON.statBoosts[BATTLE_STAT_ATTACK + stat] < MAX_STAT_STAGE) {
+            if (!BattleSystem_StatChangeAtLimit(battleCtx, battleCtx->attacker, battleCtx->attacker, BATTLE_STAT_ATTACK + stat, 1)) {
                 break;
             }
         }
@@ -5806,7 +6143,7 @@ BOOL BattleSystem_PluckBerry(BattleSystem *battleSys, BattleContext *battleCtx, 
         if (stat != 5) {
             do {
                 stat = BattleSystem_RandNext(battleSys) % 5;
-            } while (ATTACKING_MON.statBoosts[BATTLE_STAT_ATTACK + stat] == MAX_STAT_STAGE);
+            } while (BattleSystem_StatChangeAtLimit(battleCtx, battleCtx->attacker, battleCtx->attacker, BATTLE_STAT_ATTACK + stat, 1));
 
             battleCtx->msgTemp = BATTLE_STAT_ATTACK + stat;
             nextSeq = subscript_held_item_sharply_raise_stat;
@@ -6073,35 +6410,35 @@ BOOL BattleSystem_FlingItem(BattleSystem *battleSys, BattleContext *battleCtx, i
         break;
 
     case FLING_EFFECT_ATK_UP:
-        if (DEFENDING_MON.statBoosts[BATTLE_STAT_ATTACK] < MAX_STAT_STAGE) {
+        if (!BattleSystem_StatChangeAtLimit(battleCtx, battleCtx->defender, battleCtx->defender, BATTLE_STAT_ATTACK, 1)) {
             battleCtx->msgTemp = BATTLE_STAT_ATTACK;
             battleCtx->flingScript = subscript_held_item_raise_stat;
         }
         break;
 
     case FLING_EFFECT_DEF_UP:
-        if (DEFENDING_MON.statBoosts[BATTLE_STAT_DEFENSE] < MAX_STAT_STAGE) {
+        if (!BattleSystem_StatChangeAtLimit(battleCtx, battleCtx->defender, battleCtx->defender, BATTLE_STAT_DEFENSE, 1)) {
             battleCtx->msgTemp = BATTLE_STAT_DEFENSE;
             battleCtx->flingScript = subscript_held_item_raise_stat;
         }
         break;
 
     case FLING_EFFECT_SPEED_UP:
-        if (DEFENDING_MON.statBoosts[BATTLE_STAT_SPEED] < MAX_STAT_STAGE) {
+        if (!BattleSystem_StatChangeAtLimit(battleCtx, battleCtx->defender, battleCtx->defender, BATTLE_STAT_SPEED, 1)) {
             battleCtx->msgTemp = BATTLE_STAT_SPEED;
             battleCtx->flingScript = subscript_held_item_raise_stat;
         }
         break;
 
     case FLING_EFFECT_SPATK_UP:
-        if (DEFENDING_MON.statBoosts[BATTLE_STAT_SP_ATTACK] < MAX_STAT_STAGE) {
+        if (!BattleSystem_StatChangeAtLimit(battleCtx, battleCtx->defender, battleCtx->defender, BATTLE_STAT_SP_ATTACK, 1)) {
             battleCtx->msgTemp = BATTLE_STAT_SP_ATTACK;
             battleCtx->flingScript = subscript_held_item_raise_stat;
         }
         break;
 
     case FLING_EFFECT_SPDEF_UP:
-        if (DEFENDING_MON.statBoosts[BATTLE_STAT_SP_DEFENSE] < MAX_STAT_STAGE) {
+        if (!BattleSystem_StatChangeAtLimit(battleCtx, battleCtx->defender, battleCtx->defender, BATTLE_STAT_SP_DEFENSE, 1)) {
             battleCtx->msgTemp = BATTLE_STAT_SP_DEFENSE;
             battleCtx->flingScript = subscript_held_item_raise_stat;
         }
@@ -6111,7 +6448,7 @@ BOOL BattleSystem_FlingItem(BattleSystem *battleSys, BattleContext *battleCtx, i
         int stat;
 
         for (stat = 0; stat < 5; stat++) {
-            if (DEFENDING_MON.statBoosts[BATTLE_STAT_ATTACK + stat] < MAX_STAT_STAGE) {
+            if (!BattleSystem_StatChangeAtLimit(battleCtx, battleCtx->defender, battleCtx->defender, BATTLE_STAT_ATTACK + stat, 1)) {
                 break;
             }
         }
@@ -6119,7 +6456,7 @@ BOOL BattleSystem_FlingItem(BattleSystem *battleSys, BattleContext *battleCtx, i
         if (stat != 5) {
             do {
                 stat = BattleSystem_RandNext(battleSys) % 5;
-            } while (DEFENDING_MON.statBoosts[BATTLE_STAT_ATTACK + stat] == MAX_STAT_STAGE);
+            } while (BattleSystem_StatChangeAtLimit(battleCtx, battleCtx->defender, battleCtx->defender, BATTLE_STAT_ATTACK + stat, 1));
 
             battleCtx->msgTemp = BATTLE_STAT_ATTACK + stat;
             battleCtx->flingScript = subscript_held_item_sharply_raise_stat;
@@ -6598,6 +6935,102 @@ typedef struct DamageCalcParams {
     u8 type2;
 } DamageCalcParams;
 
+static u16 BoostConvertedMovePower(u16 power, u16 move, u8 ability, u8 originalType, u8 effectiveType)
+{
+    u8 converted = BattleSystem_ApplyMoveTypeAbility(move, ability, originalType);
+    if (originalType == TYPE_NORMAL && converted != TYPE_NORMAL && effectiveType == converted) {
+        // Modern 1.2x base-power modifier, rounded to nearest with ties down.
+        return (power * 4915 + 2047) / 4096;
+    }
+    return power;
+}
+
+static u16 BoostContactMovePower(u16 power, u8 ability, u8 moveFlags)
+{
+    if (ability == ABILITY_TOUGH_CLAWS && (moveFlags & MOVE_FLAG_MAKES_CONTACT)) {
+        // Generation VI's 1.3x modifier, rounded to nearest (ties down).
+        return (power * 5325 + 2047) / 4096;
+    }
+    return power;
+}
+
+static u16 BoostSpecialMovePower(u16 power, u16 move, u8 ability, u16 effect, u8 chance, u8 moveClass)
+{
+    if (moveClass == CLASS_STATUS) {
+        return power;
+    }
+    if (ability == ABILITY_MEGA_LAUNCHER) {
+        switch (move) {
+        case MOVE_AURA_SPHERE:
+        case MOVE_DARK_PULSE:
+        case MOVE_DRAGON_PULSE:
+        case MOVE_WATER_PULSE:
+            return (power * 6144 + 2047) / 4096;
+        }
+    } else if (ability == ABILITY_STRONG_JAW) {
+        switch (move) {
+        case MOVE_BITE:
+        case MOVE_CRUNCH:
+        case MOVE_FIRE_FANG:
+        case MOVE_ICE_FANG:
+        case MOVE_THUNDER_FANG:
+        case MOVE_POISON_FANG:
+        case MOVE_HYPER_FANG:
+            return (power * 6144 + 2047) / 4096;
+        }
+    } else if (ability == ABILITY_SHEER_FORCE && MoveHasSheerForceEffect(effect, chance, moveClass)) {
+        return (power * 5325 + 2047) / 4096;
+    }
+    return power;
+}
+
+static u16 BoostSharpnessMovePower(u16 power, u16 move, u8 ability)
+{
+    if (ability != ABILITY_SHARPNESS) {
+        return power;
+    }
+    switch (move) {
+    case MOVE_AERIAL_ACE:
+    case MOVE_AIR_CUTTER:
+    case MOVE_AIR_SLASH:
+    case MOVE_CROSS_POISON:
+    case MOVE_CRUSH_CLAW:
+    case MOVE_CUT:
+    case MOVE_DRAGON_CLAW:
+    case MOVE_FURY_CUTTER:
+    case MOVE_LEAF_BLADE:
+    case MOVE_METAL_CLAW:
+    case MOVE_NIGHT_SLASH:
+    case MOVE_PSYCHO_CUT:
+    case MOVE_RAZOR_LEAF:
+    case MOVE_SHADOW_CLAW:
+    case MOVE_SLASH:
+    case MOVE_X_SCISSOR:
+        return (power * 6144 + 2047) / 4096;
+    default:
+        return power;
+    }
+}
+
+static u16 BoostSandForceMovePower(u16 power, u8 ability, u8 type, BOOL sandActive)
+{
+    if (ability == ABILITY_SAND_FORCE && sandActive
+        && (type == TYPE_ROCK || type == TYPE_GROUND || type == TYPE_STEEL)) {
+        return (power * 5325 + 2047) / 4096;
+    }
+    return power;
+}
+
+static int ApplyMultiscaleDamage(int damage, int hp, int maxHP, BOOL abilityApplies)
+{
+    if (abilityApplies && hp > 0 && hp == maxHP) {
+        int reduced = damage / 2;
+        // Native battle damage is negative, while trainer AI uses positive.
+        return reduced ? reduced : (damage > 0 ? 1 : (damage < 0 ? -1 : 0));
+    }
+    return damage;
+}
+
 int BattleSystem_CalcMoveDamage(BattleSystem *battleSys,
     BattleContext *battleCtx,
     int move,
@@ -6676,13 +7109,12 @@ int BattleSystem_CalcMoveDamage(BattleSystem *battleSys,
         movePower = inPower;
     }
 
-    if (attackerParams.ability == ABILITY_NORMALIZE) {
-        moveType = TYPE_NORMAL;
-    } else if (inType == TYPE_NORMAL) {
-        moveType = MOVE_DATA(move).type;
-    } else {
-        moveType = inType & 0x3F;
-    }
+    moveType = BattleSystem_GetMoveType(battleCtx, attacker, move, inType);
+
+    // AI callers may already supply the converted type. Use the original move
+    // type as well so its conversion boost is applied exactly once per damage calc.
+    movePower = BoostConvertedMovePower(movePower, move, attackerParams.ability,
+        MOVE_DATA(move).type, moveType);
 
     GF_ASSERT(battleCtx->powerMul >= 10);
     movePower = movePower * battleCtx->powerMul / 10;
@@ -6917,6 +7349,12 @@ int BattleSystem_CalcMoveDamage(BattleSystem *battleSys,
             break;
         }
     }
+
+    movePower = BoostContactMovePower(movePower, attackerParams.ability, MOVE_DATA(move).flags);
+    movePower = BoostSpecialMovePower(movePower, move, attackerParams.ability, MOVE_DATA(move).effect, MOVE_DATA(move).effectChance, moveClass);
+    movePower = BoostSharpnessMovePower(movePower, move, attackerParams.ability);
+    movePower = BoostSandForceMovePower(movePower, attackerParams.ability, moveType,
+        (fieldConditions & FIELD_CONDITION_SANDSTORM) && NO_CLOUD_NINE);
 
     if (NO_CLOUD_NINE) {
         if ((fieldConditions & FIELD_CONDITION_SUNNY) && attackerParams.ability == ABILITY_SOLAR_POWER) {
@@ -7343,6 +7781,7 @@ BOOL BattleSystem_TriggerHeldItemOnPivotMove(BattleSystem *battleSys, BattleCont
     int attackingSide = BattleSystem_GetBattlerSide(battleSys, battleCtx->attacker);
 
     if (attackerItemEffect == HOLD_EFFECT_HP_RESTORE_ON_DMG
+        && !BattleSystem_SheerForceApplies(battleCtx, battleCtx->attacker, battleCtx->moveCur)
         && (battleCtx->battleStatusMask & SYSCTL_MOVE_HIT)
         && ATTACKER_SELF_TURN_FLAGS.shellBellDamageDealt
         && battleCtx->attacker != battleCtx->defender
@@ -7355,6 +7794,7 @@ BOOL BattleSystem_TriggerHeldItemOnPivotMove(BattleSystem *battleSys, BattleCont
     }
 
     if (attackerItemEffect == HOLD_EFFECT_HP_DRAIN_ON_ATK
+        && !BattleSystem_SheerForceApplies(battleCtx, battleCtx->attacker, battleCtx->moveCur)
         && Battler_Ability(battleCtx, battleCtx->attacker) != ABILITY_MAGIC_GUARD
         && (battleCtx->battleStatusMask & SYSCTL_MOVE_HIT)
         && CURRENT_MOVE_DATA.class != CLASS_STATUS
@@ -7814,7 +8254,7 @@ static BOOL MoveCannotTriggerAnticipation(BattleContext *battleCtx, int move)
  */
 static int CalcMoveType(BattleSystem *battleSys, BattleContext *battleCtx, int item, int move)
 {
-    int type;
+    int type = MOVE_DATA(move).type;
 
     switch (move) {
     case MOVE_NATURAL_GIFT:
@@ -7913,7 +8353,7 @@ static int CalcMoveType(BattleSystem *battleSys, BattleContext *battleCtx, int i
         break;
 
     default:
-        type = TYPE_NORMAL;
+        type = MOVE_DATA(move).type;
         break;
     }
 
@@ -8096,7 +8536,7 @@ int BattleAI_SwitchedSlot(BattleSystem *battleSys, int battler)
 
 int Move_CalcVariableType(BattleSystem *battleSys, BattleContext *battleCtx, Pokemon *mon, int move)
 {
-    int type;
+    int type = MOVE_DATA(move).type;
 
     switch (move) {
     case MOVE_NATURAL_GIFT:
@@ -8196,7 +8636,7 @@ int Move_CalcVariableType(BattleSystem *battleSys, BattleContext *battleCtx, Pok
         break;
 
     default:
-        type = TYPE_NORMAL;
+        type = MOVE_DATA(move).type;
         break;
     }
 

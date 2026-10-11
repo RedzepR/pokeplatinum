@@ -6276,7 +6276,7 @@
         "stopped evolving!\r"
       ]
     },
-    {           
+    {
       "id": "BattleStrings_Text_EllipsesEllipses",
       "en_US": "... ...?\r"
     },
@@ -8487,6 +8487,93 @@
       "en_US": [
         "The Distortion World’s {STRVAR_1 1, 0, 0}\n",
         "appeared!\r"
+      ]
+    },
+    {
+      "id": "BattleStrings_Text_MegaEvolveLucario",
+      "en_US": "Mega Evolve Lucario this turn?"
+    },
+    {
+      "id": "BattleStrings_Text_MegaEvolved",
+      "en_US": "{STRVAR_1 1, 0, 0} Mega Evolved!"
+    },
+    {
+      "id": "BattleStrings_Text_WildLucarioMegaEvolved",
+      "en_US": "The wild {STRVAR_1 1, 0, 0} Mega Evolved!"
+    },
+    {
+      "id": "BattleStrings_Text_FoeLucarioMegaEvolved",
+      "en_US": "The foe’s {STRVAR_1 1, 0, 0} Mega Evolved!"
+    },
+    {
+      "id": "BattleStrings_Text_MegaToggleOff",
+      "en_US": "Mega: OFF (X)"
+    },
+    {
+      "id": "BattleStrings_Text_MegaToggleOn",
+      "en_US": "Mega: ON (X)"
+    },
+    {
+      "id": "BattleStrings_Text_PokemonsMagicBounceReflectedMove_Ally",
+      "en_US": [
+        "{STRVAR_1 1, 0, 0}’s {STRVAR_1 5, 1, 0}\n",
+        "bounced the move back!"
+      ]
+    },
+    {
+      "id": "BattleStrings_Text_PokemonsMagicBounceReflectedMove_Wild",
+      "en_US": [
+        "The wild {STRVAR_1 1, 0, 0}’s {STRVAR_1 5, 1, 0}\n",
+        "bounced the move back!"
+      ]
+    },
+    {
+      "id": "BattleStrings_Text_PokemonsMagicBounceReflectedMove_Foe",
+      "en_US": [
+        "The foe’s {STRVAR_1 1, 0, 0}’s {STRVAR_1 5, 1, 0}\n",
+        "bounced the move back!"
+      ]
+    },
+    {
+      "id": "BattleStrings_Text_PokemonCutItsOwnHPAndMinimizedItsAttack_Ally",
+      "en_US": [
+        "{STRVAR_1 1, 0, 0} cut its own HP\n",
+        "and minimized its Attack!"
+      ]
+    },
+    {
+      "id": "BattleStrings_Text_PokemonCutItsOwnHPAndMinimizedItsAttack_Wild",
+      "en_US": [
+        "The wild {STRVAR_1 1, 0, 0} cut its own HP\n",
+        "and minimized its Attack!"
+      ]
+    },
+    {
+      "id": "BattleStrings_Text_PokemonCutItsOwnHPAndMinimizedItsAttack_Foe",
+      "en_US": [
+        "The foe’s {STRVAR_1 1, 0, 0} cut its own HP\n",
+        "and minimized its Attack!"
+      ]
+    },
+    {
+      "id": "BattleStrings_Text_TheItemLoweredPokemonsStat_Ally",
+      "en_US": [
+        "The {STRVAR_1 8, 1, 0} lowered\n",
+        "{STRVAR_1 1, 0, 0}’s {STRVAR_1 13, 2, 0}!"
+      ]
+    },
+    {
+      "id": "BattleStrings_Text_TheItemLoweredPokemonsStat_Wild",
+      "en_US": [
+        "The {STRVAR_1 8, 1, 0} lowered the wild\n",
+        "{STRVAR_1 1, 0, 0}’s {STRVAR_1 13, 2, 0}!"
+      ]
+    },
+    {
+      "id": "BattleStrings_Text_TheItemLoweredPokemonsStat_Foe",
+      "en_US": [
+        "The {STRVAR_1 8, 1, 0} lowered the foe’s\n",
+        "{STRVAR_1 1, 0, 0}’s {STRVAR_1 13, 2, 0}!"
       ]
     }
   ]

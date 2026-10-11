@@ -17,18 +17,22 @@ data, following [Bulbapedia's changed types table](https://bulbapedia.bulbagarde
 The optional upstream binary retype function is not used; its list omits
 Cleffa. Cottonee and Whimsicott are Gen V species and are absent from Platinum.
 
-The unmodified patch modules in `src/` come from
+The vendored patch modules in `src/` come from
 https://github.com/hzla/PlatPatches at commit
-`779f5a1b73db7f6ec3af6016037e647088adf117`. Only the shared core, required
-DSPRE ARM9 expansion, and Fairy patch are included. Upstream credits Mikelan98
-and BagBoy for the Fairy type research. The patch updates battle type
-effectiveness, battle icons, and Pokedex icons, and checks ROM bytes before
-changing code. Reapplying it is safe; incompatible builds fail the sanity
-checks instead of forcing writes.
+`779f5a1b73db7f6ec3af6016037e647088adf117`. Upstream credits Mikelan98
+and BagBoy for the Fairy type research.
+
+On the Mega branch, effectiveness and Pokedex type routing are compiled
+from source (`battle_lib.c` and `pokedex/infomain.c`). This permits changes
+to battle code without relying on fixed offsets in overlays. The local
+`fairyVisualAssets` API added to the vendored Fairy module applies only the
+battle and Pokedex icon assets; the original binary patch API is retained
+for reference but is not invoked. DSPRE ARM9 expansion is no longer needed.
+Reapplying the asset patch is safe.
 
 Node.js is required. The Makefile uses `node` from PATH or the local
 `tools/node-runtime/bin/node`; override with `make rom NODE=/path/to/node`.
-The patcher validates the installed chart, reader pointers, all 20 Fairy
+The patcher validates the compiled Fairy chart, all 20 Fairy
 retypes, and Chimchar's personal-data bytes before atomically replacing the
 built ROM.
 

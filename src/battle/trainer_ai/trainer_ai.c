@@ -959,7 +959,7 @@ static void AICmd_LoadTypeFrom(BattleSystem *battleSys, BattleContext *battleCtx
         break;
 
     case LOAD_MOVE_TYPE:
-        AI_CONTEXT.calcTemp = MOVE_DATA(AI_CONTEXT.move).type;
+        AI_CONTEXT.calcTemp = TrainerAI_MoveType(battleSys, battleCtx, AI_CONTEXT.attacker, AI_CONTEXT.move);
         break;
 
     case LOAD_ATTACKER_PARTNER_TYPE_1:
@@ -3126,7 +3126,7 @@ static s32 TrainerAI_CalcDamage(BattleSystem *battleSys, BattleContext *battleCt
  */
 static int TrainerAI_MoveType(BattleSystem *battleSys, BattleContext *battleCtx, int battler, int move)
 {
-    int result;
+    int result = MOVE_DATA(move).type;
 
     switch (move) {
     case MOVE_NATURAL_GIFT:
@@ -3240,11 +3240,11 @@ static int TrainerAI_MoveType(BattleSystem *battleSys, BattleContext *battleCtx,
         break;
 
     default:
-        result = TYPE_NORMAL;
+        result = MOVE_DATA(move).type;
         break;
     }
 
-    return result;
+    return BattleSystem_ApplyMoveTypeAbility(move, Battler_Ability(battleCtx, battler), result);
 }
 
 /**

@@ -13,9 +13,12 @@
 #include "struct_defs/struct_020127E8.h"
 
 #include "battle/battle_display.h"
+#include "battle/battle_lib.h"
 #include "battle/battle_system.h"
+#include "battle/common.h"
 #include "battle/cursor_renderer.h"
 #include "battle/indicator.h"
+#include "battle/mega_evolution.h"
 #include "overlay011/move_palettes.h"
 
 #include "assert.h"
@@ -63,6 +66,8 @@ static void BattleSubscreen_DrawStopMenu(BattleSubscreen *btlSubscreen, int unus
 static int BattleSubscreen_ProcessActionInput(BattleSubscreen *btlSubscreen, int selectedAction, int unused);
 static int BattleSubscreen_ProcessMoveInput(BattleSubscreen *btlSubscreen, int selectedMove, int unused);
 static void BattleSubscreen_DrawMoveSelectMenu(BattleSubscreen *btlSubscreen, int unused1, int unused2);
+static BOOL MoveMenuCanMega(BattleSubscreen *btlSubscreen);
+static void DrawMegaToggle(BattleSubscreen *btlSubscreen);
 static void DrawMoveTypeIcons(BattleSubscreen *btlSubscreen);
 static void FreeMoveTypeIcons(BattleSubscreen *btlSubscreen);
 static void FreeCategoryIcons(BattleSubscreen *btlSubscreen);
@@ -884,7 +889,7 @@ void *BattleSubscreen_New(NARC *unused1, NARC *unused2, BattleSystem *battleSys,
         GF_ASSERT(FALSE);
     }
 
-    btlSubscreen->fontOAMManager = sub_02012744(13, HEAP_ID_BATTLE);
+    btlSubscreen->fontOAMManager = sub_02012744(14, HEAP_ID_BATTLE);
     btlSubscreen->pulseCursorTask = SysTask_Start(SysTask_PulseCursorHighlight, btlSubscreen, 1310);
 
     NNSG2dScreenData *screenData;
@@ -1283,6 +1288,22 @@ int BattleSystem_MenuInput(BattleSubscreen *btlSubscreen)
         return 0xffffffff;
     }
 
+    // Toggling never submits a move or leaves the move-selection screen.
+    if (btlSubscreen->activeMenuConfigIndex == 11 && MoveMenuCanMega(btlSubscreen)) {
+        static const TouchScreenRect megaTouchRects[] = {
+            { 152, 192, 8, 152 },
+            { 0xFF, 0, 0, 0 }
+        };
+        if ((gSystem.pressedKeys & PAD_BUTTON_X)
+            || TouchScreen_CheckRectanglePressed(megaTouchRects) != TOUCHSCREEN_INPUT_NONE) {
+            int battler = BattleSystem_GetBattlerOfType(btlSubscreen->battleSys, btlSubscreen->battlerType);
+            MegaEvolution_ToggleRequest(btlSubscreen->battleSys, BattleSystem_GetBattleContext(btlSubscreen->battleSys), battler);
+            DrawMegaToggle(btlSubscreen);
+            Sound_PlayEffect(SEQ_SE_DP_DECIDE_sseq);
+            return 0xffffffff;
+        }
+    }
+
     GF_ASSERT(battleMenuConfig->buttonResults);
 
     int buttonResult, buttonIndex, buttonSlot;
@@ -1558,6 +1579,67 @@ static void BattleSubscreen_DrawPalParkMenu(BattleSubscreen *btlSubscreen, int u
     sub_020129D0(btlSubscreen->fontOAMEntry[2].fontOAM, 0);
 }
 
+static BOOL MoveMenuCanMega(BattleSubscreen *btlSubscreen)
+{
+    int battler = BattleSystem_GetBattlerOfType(btlSubscreen->battleSys, btlSubscreen->battlerType);
+    return BattleSystem_GetBattlerSide(btlSubscreen->battleSys, battler) == BATTLER_US
+        && MegaEvolution_CanUse(btlSubscreen->battleSys, BattleSystem_GetBattleContext(btlSubscreen->battleSys), battler);
+}
+
+static void DrawMegaToggle(BattleSubscreen *btlSubscreen)
+{
+    int battler = BattleSystem_GetBattlerOfType(btlSubscreen->battleSys, btlSubscreen->battlerType);
+    BattleContext *battleCtx = BattleSystem_GetBattleContext(btlSubscreen->battleSys);
+    BOOL selected = (battleCtx->megaRequestedMask & (1 << battler)) != 0;
+    BgConfig *bgConfig = BattleSystem_GetBgConfig(btlSubscreen->battleSys);
+    u16 *tilemap = Bg_GetTilemapBuffer(bgConfig, 4);
+    const u16 *original = btlSubscreen->tilemapBuffers[3];
+
+    // Reuse the native rounded Cancel button's edges and centre tiles to
+    // create two separate buttons: Mega on the left, Cancel on the right.
+    for (int y = 18; y < 24; y++) {
+        for (int x = 1; x < 31; x++) {
+            int sourceX;
+            if (x < 19) {
+                sourceX = x == 18 ? 30 : x;
+            } else if (x == 19) {
+                sourceX = 0;
+            } else {
+                sourceX = x == 20 ? 1 : x;
+            }
+            u16 tile = original[y * 32 + sourceX];
+            if (x < 19) {
+                tile = (tile & 0xFFF) | (14 << 12);
+            }
+            tilemap[y * 32 + x] = tile;
+        }
+    }
+    int nativePalette = original[19 * 32 + 2] >> 12;
+    u16 palette[16];
+    for (int i = 0; i < 16; i++) {
+        u16 color = btlSubscreen->subscreenPaletteBuf[nativePalette * 16 + i];
+        if (selected && i != 0) {
+            int red = (color & 31) * 3 / 4;
+            int green = ((color >> 5) & 31) * 3 / 4 + 7;
+            int blue = ((color >> 10) & 31) * 3 / 4;
+            color = GX_RGB(red, green, blue);
+        }
+        palette[i] = color;
+    }
+    PaletteData_LoadBuffer(BattleSystem_GetPaletteData(btlSubscreen->battleSys), palette, PLTTBUF_SUB_BG, PLTT_DEST(14), PALETTE_SIZE_BYTES);
+    Bg_ScheduleTilemapTransfer(bgConfig, 4);
+
+    FontOAMEntry *font = &btlSubscreen->megaToggleFont;
+    if (font->fontOAM) {
+        sub_02012870(font->fontOAM);
+        CharTransfer_ClearRange(&font->allocation);
+        font->fontOAM = NULL;
+    }
+    String *label = MessageLoader_GetNewString(BattleSystem_GetMessageLoader(btlSubscreen->battleSys), selected ? BattleStrings_Text_MegaToggleOn : BattleStrings_Text_MegaToggleOff);
+    BattleSubscreen_NewFontOAM(btlSubscreen, font, label, FONT_SUBSCREEN, TEXT_COLOR(10, 11, 12), 2, 20023, 80, 178, 1, NULL);
+    String_Free(label);
+}
+
 static void BattleSubscreen_DrawMoveSelectMenu(BattleSubscreen *btlSubscreen, int unused1, int unused2)
 {
     int i;
@@ -1585,12 +1667,13 @@ static void BattleSubscreen_DrawMoveSelectMenu(BattleSubscreen *btlSubscreen, in
     }
 
     String *cancelMsg = MessageLoader_GetNewString(msgLoader, BattleStrings_Text_Cancel2);
-    BattleSubscreen_NewFontOAM(btlSubscreen, &btlSubscreen->fontOAMEntry[4], cancelMsg, FONT_SUBSCREEN, TEXT_COLOR(10, 11, 12), 2, 20023, 128, 178, 1, NULL);
+    BattleSubscreen_NewFontOAM(btlSubscreen, &btlSubscreen->fontOAMEntry[4], cancelMsg, FONT_SUBSCREEN, TEXT_COLOR(10, 11, 12), 2, 20023, MoveMenuCanMega(btlSubscreen) ? 204 : 128, 178, 1, NULL);
     String_Free(cancelMsg);
 
     for (i = 0; i < LEARNED_MOVES_MAX; i++) {
         if (moveData->moveIDs[i] != 0) {
-            int moveType = MoveTable_LoadParam(moveData->moveIDs[i], MOVEATTRIBUTE_TYPE);
+            int battler = BattleSystem_GetBattlerOfType(btlSubscreen->battleSys, moveData->battlerType);
+            int moveType = BattleSystem_GetMoveType(BattleSystem_GetBattleContext(btlSubscreen->battleSys), battler, moveData->moveIDs[i], TYPE_NORMAL);
             LoadMoveSelectPlttSlot(btlSubscreen, moveType, i);
         } else {
             LoadEmptyMoveSlotBg(btlSubscreen, i);
@@ -1622,6 +1705,10 @@ static void BattleSubscreen_DrawMoveSelectMenu(BattleSubscreen *btlSubscreen, in
         sub_020129D0(btlSubscreen->fontOAMEntry[3].fontOAM, 0);
         sub_020129D0(btlSubscreen->fontOAMEntry[8].fontOAM, 0);
         sub_020129D0(btlSubscreen->fontOAMEntry[12].fontOAM, 0);
+    }
+
+    if (MoveMenuCanMega(btlSubscreen)) {
+        DrawMegaToggle(btlSubscreen);
     }
 }
 
@@ -1874,6 +1961,11 @@ static int BattleSubscreen_ProcessActionInput(BattleSubscreen *btlSubscreen, int
 static int BattleSubscreen_ProcessMoveInput(BattleSubscreen *btlSubscreen, int selectedMove, int unused)
 {
     if (selectedMove == 0xffffffff) {
+        return selectedMove;
+    }
+
+    if (selectedMove == 0xff && MoveMenuCanMega(btlSubscreen)) {
+        // The native cancel animation spans the entire bottom row.
         return selectedMove;
     }
 
@@ -2261,6 +2353,12 @@ static void BattleSubscreen_NewFontOAM(BattleSubscreen *btlSubscreen, FontOAMEnt
 
 static void BattleSubscreen_FreeFontOAMs(BattleSubscreen *btlSubscreen)
 {
+    if (btlSubscreen->megaToggleFont.fontOAM) {
+        sub_02012870(btlSubscreen->megaToggleFont.fontOAM);
+        CharTransfer_ClearRange(&btlSubscreen->megaToggleFont.allocation);
+        btlSubscreen->megaToggleFont.fontOAM = NULL;
+    }
+
     for (int i = 0; i < SNELEMS(btlSubscreen->fontOAMEntry); i++) {
         if (btlSubscreen->fontOAMEntry[i].fontOAM) {
             sub_02012870(btlSubscreen->fontOAMEntry[i].fontOAM);
@@ -2454,7 +2552,8 @@ static void DrawMoveTypeIcons(BattleSubscreen *btlSubscreen)
         GF_ASSERT(btlSubscreen->moveSelectSprites[i] == NULL);
 
         if (moveData->moveIDs[i] != 0) {
-            int moveType = MoveTable_LoadParam(moveData->moveIDs[i], MOVEATTRIBUTE_TYPE);
+            int battler = BattleSystem_GetBattlerOfType(btlSubscreen->battleSys, moveData->battlerType);
+            int moveType = BattleSystem_GetMoveType(BattleSystem_GetBattleContext(btlSubscreen->battleSys), battler, moveData->moveIDs[i], TYPE_NORMAL);
             spriteTemplate.resources[0] = 20025 + i;
             spriteTemplate.x = sMoveTypeIconPositions[i][0];
             spriteTemplate.y = sMoveTypeIconPositions[i][1];
@@ -3319,24 +3418,34 @@ static int BattleSystem_Cursor_Moves(BattleSubscreen *btlSubscreen, BOOL cursorH
     const BattleMenuConfig *battleMenuConfig = &sBattleMenuConfigs[btlSubscreen->activeMenuConfigIndex];
     MoveSelectData *moveData = &btlSubscreen->activeMenuData.moveData;
 
+    TouchScreenRect touchRects[NELEMS(sMoveSelectMenuTouchRects)];
+    MI_CpuCopy8(sMoveSelectMenuTouchRects, touchRects, sizeof(touchRects));
+    MI_CpuCopy8(sMoveMenuButtonLayout, buttonLayout, sizeof(buttonLayout));
+    if (MoveMenuCanMega(btlSubscreen)) {
+        // The bottom row has two independently selectable buttons.
+        buttonLayout[2][0] = 5;
+        touchRects[5] = (TouchScreenRect){ 152, 192, 8, 152 };
+        touchRects[0].rect.left = 160;
+        touchRects[0].rect.right = 248;
+    }
+
     if (cursorHidden == TRUE) {
         cursor->x = savedCursorPos->moveMenuX;
         cursor->y = savedCursorPos->moveMenuY;
-        buttonIndex = sMoveMenuButtonLayout[cursor->y][cursor->x];
+        buttonIndex = buttonLayout[cursor->y][cursor->x];
 
-        if (buttonIndex && !moveData->moveIDs[buttonIndex - 1]) {
+        if (buttonIndex >= 1 && buttonIndex <= 4 && !moveData->moveIDs[buttonIndex - 1]) {
             savedCursorPos->moveMenuX = 0;
             savedCursorPos->moveMenuY = 0;
             cursor->x = 0;
             cursor->y = 0;
-            buttonIndex = sMoveMenuButtonLayout[cursor->y][cursor->x];
+            buttonIndex = buttonLayout[cursor->y][cursor->x];
         }
 
-        BattleSystem_DrawCursor(btlSubscreen->cursorRenderer, battleMenuConfig->touchScreenRects[buttonIndex].rect.left + 8, battleMenuConfig->touchScreenRects[buttonIndex].rect.right - 8, battleMenuConfig->touchScreenRects[buttonIndex].rect.top + 8, battleMenuConfig->touchScreenRects[buttonIndex].rect.bottom - 8, (192 + 80) << FX32_SHIFT);
+        BattleSystem_DrawCursor(btlSubscreen->cursorRenderer, touchRects[buttonIndex].rect.left + 8, touchRects[buttonIndex].rect.right - 8, touchRects[buttonIndex].rect.top + 8, touchRects[buttonIndex].rect.bottom - 8, (192 + 80) << FX32_SHIFT);
         return 0xffffffff;
     }
 
-    MI_CpuCopy8(sMoveMenuButtonLayout, buttonLayout, 3 * 2);
     button = BattleSystem_MoveCursor(cursor, 2, 3, buttonLayout[0]);
 
     switch (button) {
@@ -3344,11 +3453,20 @@ static int BattleSystem_Cursor_Moves(BattleSubscreen *btlSubscreen, BOOL cursorH
     case PAD_KEY_DOWN:
     case PAD_KEY_LEFT:
     case PAD_KEY_RIGHT:
-        buttonIndex = sMoveMenuButtonLayout[cursor->y][cursor->x];
-        BattleSystem_DrawCursor(btlSubscreen->cursorRenderer, battleMenuConfig->touchScreenRects[buttonIndex].rect.left + 8, battleMenuConfig->touchScreenRects[buttonIndex].rect.right - 8, battleMenuConfig->touchScreenRects[buttonIndex].rect.top + 8, battleMenuConfig->touchScreenRects[buttonIndex].rect.bottom - 8, (192 + 80) << FX32_SHIFT);
+        buttonIndex = buttonLayout[cursor->y][cursor->x];
+        BattleSystem_DrawCursor(btlSubscreen->cursorRenderer, touchRects[buttonIndex].rect.left + 8, touchRects[buttonIndex].rect.right - 8, touchRects[buttonIndex].rect.top + 8, touchRects[buttonIndex].rect.bottom - 8, (192 + 80) << FX32_SHIFT);
         break;
     case PAD_BUTTON_A:
-        return sMoveMenuButtonLayout[cursor->y][cursor->x];
+        buttonIndex = buttonLayout[cursor->y][cursor->x];
+        if (buttonIndex == 5) {
+            int battler = BattleSystem_GetBattlerOfType(btlSubscreen->battleSys, btlSubscreen->battlerType);
+            MegaEvolution_ToggleRequest(btlSubscreen->battleSys, BattleSystem_GetBattleContext(btlSubscreen->battleSys), battler);
+            DrawMegaToggle(btlSubscreen);
+            Sound_PlayEffect(SEQ_SE_DP_DECIDE_sseq);
+            // Keep the cursor on Mega and remain in the move menu.
+            return 0xffffffff;
+        }
+        return buttonIndex;
     case PAD_BUTTON_B:
         for (i = 0; i < battleMenuConfig->touchScreenRects[i].rect.top != 0xff; i++) {
             if (0xff == battleMenuConfig->buttonResults[i]) {

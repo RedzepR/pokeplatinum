@@ -226,6 +226,7 @@ typedef struct BattleSubscreen {
         u8 phase;
         u8 delay;
     } catchTutorialState;
+    FontOAMEntry megaToggleFont;
 } BattleSubscreen;
 
 typedef struct SlideInPanelState {

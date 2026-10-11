@@ -682,6 +682,10 @@ function patchFairyType(rom, force, log) {
     log.push("Fairy Pokedex display: wrote type routing at overlay 21+0xE408.");
   }
 
+  patchFairyVisualAssets(rom, force, log);
+}
+
+function patchFairyVisualAssets(rom, force, log) {
   const file = findFileByPath(rom, "battle/graphic/pl_batt_obj.narc");
   const currentNarc = rom.slice(file.start, file.end);
   const patchedNarc = replaceNarcMembers(currentNarc, [
@@ -824,6 +828,7 @@ function patchDebugWildEncountersToSpecies(rom, species, label, log) {
 
   return {
     fairyType: patchFairyType,
+    fairyVisualAssets: patchFairyVisualAssets,
     fairyPokemonTypes: patchFairyPokemonTypes,
     patchDebugFairyBattleTest,
   };

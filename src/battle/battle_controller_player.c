@@ -30,6 +30,7 @@
 #include "battle/battle_system.h"
 #include "battle/common.h"
 #include "battle/message_defs.h"
+#include "battle/mega_evolution.h"
 
 #include "bag.h"
 #include "communication_system.h"
@@ -44,6 +45,7 @@
 #include "trainer_info.h"
 
 #include "res/battle/scripts/sub_seq.naix"
+#include "res/text/bank/battle_strings.h"
 
 enum BattleControllerState {
     STATE_PROCESSING = 0,
@@ -276,6 +278,7 @@ static void BattleControllerPlayer_InitCommandSelection(BattleSystem *battleSys,
         battleCtx->battleMons[i].moveEffectsTemp = battleCtx->battleMons[i].moveEffectsMask;
         battleCtx->recordedCommandFlags[i] = 0;
     }
+    battleCtx->megaRequestedMask = 0;
 
     BattleSystem_SetCommandSelectionFlags(battleSys, 0);
     BattleSystem_LoadFightOverlay(battleSys, TRUE);
@@ -708,9 +711,28 @@ static void BattleControllerPlayer_CalcTurnOrder(BattleSystem *battleSys, Battle
 {
     int battler, i, j; // Must declare these here to match.
 
+    int abilitySubscript = MegaEvolution_TriggerAbility(battleSys, battleCtx);
+    if (abilitySubscript) {
+        LOAD_SUBSEQ(abilitySubscript);
+        battleCtx->commandNext = BATTLE_CONTROL_CALC_TURN_ORDER;
+        battleCtx->command = BATTLE_CONTROL_EXEC_SCRIPT;
+        return;
+    }
+
+    for (battler = 0; battler < BattleSystem_GetMaxBattlers(battleSys); battler++) {
+        if (MegaEvolution_Try(battleSys, battleCtx, battler)) {
+            LOAD_SUBSEQ(subscript_mega_evolution);
+            battleCtx->commandNext = BATTLE_CONTROL_CALC_TURN_ORDER;
+            battleCtx->command = BATTLE_CONTROL_EXEC_SCRIPT;
+            return;
+        }
+    }
+
     int maxBattlers = BattleSystem_GetMaxBattlers(battleSys);
     u32 battleType = BattleSystem_GetBattleType(battleSys);
     int order = 0;
+
+    BattleSystem_RecordPranksterMoves(battleSys, battleCtx);
 
     if (battleType & (BATTLE_TYPE_SAFARI | BATTLE_TYPE_PAL_PARK)) {
         // The player always acts before a wild mon encountered in the Safari Zone or the Pal Park.
@@ -2834,13 +2856,7 @@ static BOOL BattleControllerPlayer_LoadQuickClawCheck(BattleSystem *battleSys, B
 
 static inline int CalcMoveType(BattleContext *battleCtx, int attacker, int move)
 {
-    if (Battler_Ability(battleCtx, attacker) == ABILITY_NORMALIZE) {
-        return TYPE_NORMAL;
-    } else if (battleCtx->moveType) {
-        return battleCtx->moveType;
-    }
-
-    return MOVE_DATA(move).type;
+    return BattleSystem_GetMoveType(battleCtx, attacker, move, battleCtx->moveType);
 }
 
 /**
@@ -3065,7 +3081,22 @@ static BOOL BattleControllerPlayer_MoveStolen(BattleSystem *battleSys, BattleCon
         return FALSE;
     }
 
+    int bounceTarget = BattleSystem_MagicBounceTarget(battleSys, battleCtx);
+    if (bounceTarget != BATTLER_NONE) {
+        battleCtx->defender = bounceTarget;
+        battleCtx->moveProtect[battleCtx->attacker] = FALSE;
+        battleCtx->movePrevByBattler[battleCtx->attacker] = battleCtx->moveTemp;
+        battleCtx->movePrev = battleCtx->moveTemp;
+        battleCtx->battleStatusMask |= SYSCTL_REUSE_LAST_MOVE;
+        LOAD_SUBSEQ(subscript_magic_bounce);
+        battleCtx->commandNext = battleCtx->command;
+        battleCtx->command = BATTLE_CONTROL_EXEC_SCRIPT;
+        // The reflecting ability neither consumes PP nor adds Pressure costs.
+        return TRUE;
+    }
+
     if ((battleCtx->moveStatusFlags & MOVE_STATUS_NO_EFFECTS) == FALSE
+        && !(battleCtx->battleStatusMask2 & SYSCTL_MAGIC_COAT_REFLECTED)
         && DEFENDER_TURN_FLAGS.magicCoat
         && (CURRENT_MOVE_DATA.flags & MOVE_FLAG_CAN_MAGIC_COAT)) {
         DEFENDER_TURN_FLAGS.magicCoat = FALSE;
@@ -3243,6 +3274,15 @@ static void BattleControllerPlayer_TryMove(BattleSystem *battleSys, BattleContex
         if (BattleControllerPlayer_HasNoTarget(battleSys, battleCtx) == TRUE) {
             return;
         }
+
+        if (BattleSystem_PranksterBlocksTarget(battleSys, battleCtx, battleCtx->attacker, battleCtx->defender, battleCtx->moveCur)) {
+            battleCtx->moveStatusFlags |= MOVE_STATUS_INEFFECTIVE;
+            battleCtx->tryMoveCheckState = TRY_MOVE_START;
+            battleCtx->command = BATTLE_CONTROL_MOVE_FAILED;
+            return;
+        }
+
+        BattleSystem_TryParentalBond(battleSys, battleCtx);
 
     case TRY_MOVE_STATE_TRIGGER_REDIRECTION_ABILITIES:
         battleCtx->tryMoveCheckState++;
@@ -3611,13 +3651,7 @@ static void BattleControllerPlayer_LeftoverState29(BattleSystem *battleSys, Batt
 
 static inline int CalcCurrentMoveType(BattleContext *battleCtx)
 {
-    if (Battler_Ability(battleCtx, battleCtx->attacker) == ABILITY_NORMALIZE) {
-        return TYPE_NORMAL;
-    } else if (battleCtx->moveType) {
-        return battleCtx->moveType;
-    }
-
-    return CURRENT_MOVE_DATA.type;
+    return BattleSystem_GetMoveType(battleCtx, battleCtx->attacker, battleCtx->moveCur, battleCtx->moveType);
 }
 
 enum AfterMoveEffectState {
@@ -3776,6 +3810,42 @@ static void BattleControllerPlayer_LeftoverState32(BattleSystem *battleSys, Batt
 
 static void BattleControllerPlayer_LoopMultiHit(BattleSystem *battleSys, BattleContext *battleCtx)
 {
+    BOOL finishing = battleCtx->multiHitCounter == 1 || battleCtx->faintedMon != BATTLER_NONE
+        || (ATTACKING_MON.status & MON_CONDITION_SLEEP)
+        || (battleCtx->moveStatusFlags & MOVE_STATUS_MULTI_HIT_DISRUPTED);
+    if (finishing && battleCtx->parentalBondRecoilPending) {
+        int recoil = battleCtx->parentalBondRecoilPending;
+        battleCtx->parentalBondRecoilPending = 0;
+        battleCtx->parentalBondActive = FALSE;
+        // Recoil happens once using combined actual damage, including Substitute.
+        battleCtx->hitDamage = ATTACKER_SELF_TURN_FLAGS.shellBellDamageDealt;
+        if (ATTACKING_MON.curHP) {
+            LOAD_SUBSEQ(recoil);
+            battleCtx->commandNext = BATTLE_CONTROL_LOOP_MULTI_HIT;
+            battleCtx->command = BATTLE_CONTROL_EXEC_SCRIPT;
+            return;
+        }
+    }
+    if (finishing && battleCtx->parentalBondDeferredSelfFlags) {
+        battleCtx->parentalBondActive = FALSE;
+        battleCtx->sideEffectIndirectFlags = battleCtx->parentalBondDeferredSelfFlags;
+        battleCtx->parentalBondDeferredSelfFlags = 0;
+        if (ATTACKING_MON.curHP) {
+            int effect;
+            u32 status = battleCtx->moveStatusFlags;
+            battleCtx->moveStatusFlags = 0; // a previous hit succeeded, even if the child missed
+            BOOL changed = BattleSystem_TriggerSecondaryEffect(battleSys, battleCtx, &effect);
+            battleCtx->moveStatusFlags = status;
+            if (changed) {
+                LOAD_SUBSEQ(effect);
+                battleCtx->commandNext = BATTLE_CONTROL_LOOP_MULTI_HIT;
+                battleCtx->command = BATTLE_CONTROL_EXEC_SCRIPT;
+                return;
+            }
+        }
+        battleCtx->sideEffectIndirectFlags = 0;
+    }
+
     if (battleCtx->multiHitNumHits) {
         if (battleCtx->faintedMon == BATTLER_NONE
             && (ATTACKING_MON.status & MON_CONDITION_SLEEP) == FALSE // e.g., Effect Spore
@@ -4635,6 +4705,7 @@ static BOOL BattleControllerPlayer_CheckExtraFlinch(BattleSystem *battleSys, Bat
 
     if (battleCtx->defender != BATTLER_NONE
         && itemEffect == HOLD_EFFECT_SOMETIMES_FLINCH
+        && !BattleSystem_SheerForceApplies(battleCtx, battleCtx->attacker, battleCtx->moveCur)
         && (battleCtx->moveStatusFlags & MOVE_STATUS_NO_EFFECTS) == FALSE
         && (DEFENDER_SELF_TURN_FLAGS.physicalDamageTaken || DEFENDER_SELF_TURN_FLAGS.specialDamageTaken)
         && (BattleSystem_RandNext(battleSys) % 100) < itemPower
@@ -4736,6 +4807,7 @@ static BOOL BattleControllerPlayer_TriggerAfterMoveHitEffects(BattleSystem *batt
         case AFTER_MOVE_HIT_STATE_SHELL_BELL:
             if (battleCtx->defender != BATTLER_NONE
                 && itemEffect == HOLD_EFFECT_HP_RESTORE_ON_DMG
+                && !BattleSystem_SheerForceApplies(battleCtx, battleCtx->attacker, battleCtx->moveCur)
                 && (battleCtx->battleStatusMask2 & SYSCTL_UTURN_ACTIVE) == FALSE
                 && (battleCtx->battleStatusMask & SYSCTL_MOVE_HIT)
                 && ATTACKER_SELF_TURN_FLAGS.shellBellDamageDealt
@@ -4757,6 +4829,7 @@ static BOOL BattleControllerPlayer_TriggerAfterMoveHitEffects(BattleSystem *batt
 
         case AFTER_MOVE_HIT_STATE_LIFE_ORB:
             if (itemEffect == HOLD_EFFECT_HP_DRAIN_ON_ATK
+                && !BattleSystem_SheerForceApplies(battleCtx, battleCtx->attacker, battleCtx->moveCur)
                 && Battler_Ability(battleCtx, battleCtx->attacker) != ABILITY_MAGIC_GUARD
                 && (battleCtx->battleStatusMask2 & SYSCTL_UTURN_ACTIVE) == FALSE
                 && (battleCtx->battleStatusMask & SYSCTL_MOVE_HIT)

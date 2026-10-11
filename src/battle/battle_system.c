@@ -574,43 +574,43 @@ BOOL BattleSystem_UseBagItem(BattleSystem *battleSys, int battler, int partySlot
 
     if (Item_LoadParam(item, ITEM_PARAM_ATK_STAGES, HEAP_ID_BATTLE)
         && (selectedSlot == partySlot || targetSlot == partySlot)
-        && BattleMon_Get(battleCtx, battler, BATTLEMON_ATTACK_STAGE, NULL) < MAX_STAT_STAGE) {
-        Battler_AddVal(battleCtx, battler, BATTLEMON_ATTACK_STAGE, 1);
+        && !BattleSystem_StatChangeAtLimit(battleCtx, battler, battler, BATTLE_STAT_ATTACK, 1)) {
+        Battler_AddVal(battleCtx, battler, BATTLEMON_ATTACK_STAGE, BattleSystem_StatChangeDelta(battleCtx, battler, battler, 1));
         result = TRUE;
     }
 
     if (Item_LoadParam(item, ITEM_PARAM_DEF_STAGES, HEAP_ID_BATTLE)
         && (selectedSlot == partySlot || targetSlot == partySlot)
-        && BattleMon_Get(battleCtx, battler, BATTLEMON_DEFENSE_STAGE, NULL) < MAX_STAT_STAGE) {
-        Battler_AddVal(battleCtx, battler, BATTLEMON_DEFENSE_STAGE, 1);
+        && !BattleSystem_StatChangeAtLimit(battleCtx, battler, battler, BATTLE_STAT_DEFENSE, 1)) {
+        Battler_AddVal(battleCtx, battler, BATTLEMON_DEFENSE_STAGE, BattleSystem_StatChangeDelta(battleCtx, battler, battler, 1));
         result = TRUE;
     }
 
     if (Item_LoadParam(item, ITEM_PARAM_SPATK_STAGES, HEAP_ID_BATTLE)
         && (selectedSlot == partySlot || targetSlot == partySlot)
-        && BattleMon_Get(battleCtx, battler, BATTLEMON_SP_ATTACK_STAGE, NULL) < MAX_STAT_STAGE) {
-        Battler_AddVal(battleCtx, battler, BATTLEMON_SP_ATTACK_STAGE, 1);
+        && !BattleSystem_StatChangeAtLimit(battleCtx, battler, battler, BATTLE_STAT_SP_ATTACK, 1)) {
+        Battler_AddVal(battleCtx, battler, BATTLEMON_SP_ATTACK_STAGE, BattleSystem_StatChangeDelta(battleCtx, battler, battler, 1));
         result = TRUE;
     }
 
     if (Item_LoadParam(item, ITEM_PARAM_SPDEF_STAGES, HEAP_ID_BATTLE)
         && (selectedSlot == partySlot || targetSlot == partySlot)
-        && BattleMon_Get(battleCtx, battler, BATTLEMON_SP_DEFENSE_STAGE, NULL) < MAX_STAT_STAGE) {
-        Battler_AddVal(battleCtx, battler, BATTLEMON_SP_DEFENSE_STAGE, 1);
+        && !BattleSystem_StatChangeAtLimit(battleCtx, battler, battler, BATTLE_STAT_SP_DEFENSE, 1)) {
+        Battler_AddVal(battleCtx, battler, BATTLEMON_SP_DEFENSE_STAGE, BattleSystem_StatChangeDelta(battleCtx, battler, battler, 1));
         result = TRUE;
     }
 
     if (Item_LoadParam(item, ITEM_PARAM_SPEED_STAGES, HEAP_ID_BATTLE)
         && (selectedSlot == partySlot || targetSlot == partySlot)
-        && BattleMon_Get(battleCtx, battler, BATTLEMON_SPEED_STAGE, NULL) < MAX_STAT_STAGE) {
-        Battler_AddVal(battleCtx, battler, BATTLEMON_SPEED_STAGE, 1);
+        && !BattleSystem_StatChangeAtLimit(battleCtx, battler, battler, BATTLE_STAT_SPEED, 1)) {
+        Battler_AddVal(battleCtx, battler, BATTLEMON_SPEED_STAGE, BattleSystem_StatChangeDelta(battleCtx, battler, battler, 1));
         result = TRUE;
     }
 
     if (Item_LoadParam(item, ITEM_PARAM_ACC_STAGES, HEAP_ID_BATTLE)
         && (selectedSlot == partySlot || targetSlot == partySlot)
-        && BattleMon_Get(battleCtx, battler, BATTLEMON_ACCURACY_STAGE, NULL) < MAX_STAT_STAGE) {
-        Battler_AddVal(battleCtx, battler, BATTLEMON_ACCURACY_STAGE, 1);
+        && !BattleSystem_StatChangeAtLimit(battleCtx, battler, battler, BATTLE_STAT_ACCURACY, 1)) {
+        Battler_AddVal(battleCtx, battler, BATTLEMON_ACCURACY_STAGE, BattleSystem_StatChangeDelta(battleCtx, battler, battler, 1));
         result = TRUE;
     }
 

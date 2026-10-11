@@ -3,12 +3,14 @@
 #include "constants/contests.h"
 #include "constants/moves.h"
 #include "constants/pokemon.h"
+#include "generated/abilities.h"
 #include "generated/move_contest_effects.h"
 
 #include "struct_decls/battle_system.h"
 
 #include "applications/pokemon_summary_screen/main.h"
 #include "battle/battle_system.h"
+#include "battle/mega_evolution.h"
 #include "battle_sub_menus/battle_party.h"
 #include "battle_sub_menus/battle_party_buttons.h"
 #include "battle_sub_menus/battle_party_sprites.h"
@@ -1275,6 +1277,36 @@ static void InitialisePartyPokemon(BattleParty *battleParty)
         battleParty->partyPokemon[i].tough = (u8)Pokemon_GetValue(battleParty->partyPokemon[i].mon, MON_DATA_TOUGH, NULL);
         battleParty->partyPokemon[i].mail = (u16)Pokemon_GetValue(battleParty->partyPokemon[i].mon, MON_DATA_BALL_CAPSULE_ID, NULL);
         battleParty->partyPokemon[i].form = (u8)Pokemon_GetValue(battleParty->partyPokemon[i].mon, MON_DATA_FORM, NULL);
+
+        // The menu owns a display cache. Keep the party/save in its ordinary
+        // form, but show temporary Mega stats and ability throughout battle.
+        BattleSystem *battleSys = battleParty->context->battleSys;
+        int battler = battleParty->context->battler;
+        int slot = i;
+        if (battleParty->context->battlePartyMode != BATTLE_PARTY_MODE_LEARN_MOVE) {
+            slot = battleParty->context->pokemonPartySlots[i];
+            if (BattleSystem_GetBattleType(battleSys) == (BATTLE_TYPE_TRAINER_DOUBLES | BATTLE_TYPE_2vs2 | BATTLE_TYPE_AI | BATTLE_TYPE_FRONTIER)) {
+                battler = BattleSystem_GetBattlerOfType(battleSys, (i & 1) ? BATTLER_TYPE_PLAYER_SIDE_SLOT_2 : BATTLER_TYPE_PLAYER_SIDE_SLOT_1);
+            }
+        }
+        if (MegaEvolution_SpeciesHasMega(battleParty->partyPokemon[i].species)
+            && MegaEvolution_IsPartySlotMega(battleSys, BattleSystem_GetBattleContext(battleSys), battler, slot)) {
+            Pokemon *displayMon = Pokemon_New(battleParty->context->heapID);
+            Pokemon_Copy(battleParty->partyPokemon[i].mon, displayMon);
+            u8 form = MegaEvolution_GetPartyForm(battleSys, BattleSystem_GetBattleContext(battleSys), battler, slot);
+            Pokemon_SetValue(displayMon, MON_DATA_FORM, &form);
+            Pokemon_CalcStats(displayMon);
+            battleParty->partyPokemon[i].attack = Pokemon_GetValue(displayMon, MON_DATA_ATK, NULL);
+            battleParty->partyPokemon[i].defence = Pokemon_GetValue(displayMon, MON_DATA_DEF, NULL);
+            battleParty->partyPokemon[i].speed = Pokemon_GetValue(displayMon, MON_DATA_SPEED, NULL);
+            battleParty->partyPokemon[i].spAtk = Pokemon_GetValue(displayMon, MON_DATA_SP_ATK, NULL);
+            battleParty->partyPokemon[i].spDef = Pokemon_GetValue(displayMon, MON_DATA_SP_DEF, NULL);
+            battleParty->partyPokemon[i].ability = MegaEvolution_GetAbility(battleParty->partyPokemon[i].species, form);
+            battleParty->partyPokemon[i].type_1 = Pokemon_GetValue(displayMon, MON_DATA_TYPE_1, NULL);
+            battleParty->partyPokemon[i].type_2 = Pokemon_GetValue(displayMon, MON_DATA_TYPE_2, NULL);
+            battleParty->partyPokemon[i].form = form;
+            Heap_Free(displayMon);
+        }
 
         for (u16 l = 0; l < LEARNED_MOVES_MAX; l++) {
             BattlePartyPokemonMove *move = &battleParty->partyPokemon[i].moves[l];

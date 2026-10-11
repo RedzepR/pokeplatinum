@@ -27,6 +27,7 @@
 #include "struct_defs/struct_02078B40.h"
 
 #include "ball_seal_info.h"
+#include "battle/mega_evolution.h"
 #include "charcode_util.h"
 #include "flags.h"
 #include "heap.h"
@@ -2270,9 +2271,7 @@ void SpeciesData_Free(SpeciesData *speciesData)
 
 u32 SpeciesData_GetFormValue(int monSpecies, int monForm, enum SpeciesDataParam param)
 {
-    monSpecies = Pokemon_GetFormNarcIndex(monSpecies, monForm);
-
-    SpeciesData *speciesData = SpeciesData_FromMonSpecies(monSpecies, HEAP_ID_SYSTEM);
+    SpeciesData *speciesData = SpeciesData_FromMonForm(monSpecies, monForm, HEAP_ID_SYSTEM);
     u32 result = SpeciesData_GetValue(speciesData, param);
 
     SpeciesData_Free(speciesData);
@@ -2839,6 +2838,15 @@ void BuildPokemonSpriteTemplate(PokemonSpriteTemplate *spriteTemplate, u16 speci
     spriteTemplate->personality = 0;
     form = Pokemon_SanitizeFormId(species, form);
 
+    // Mega graphics are appended after the original 494 species.
+    int spriteIndex = MegaEvolution_GetSpriteIndex(species, form);
+    if (spriteIndex >= 0) {
+        spriteTemplate->narcID = NARC_INDEX_POKETOOL__POKEGRA__PL_POKEGRA;
+        spriteTemplate->character = spriteIndex * 6 + face + (gender != GENDER_FEMALE ? 1 : 0);
+        spriteTemplate->palette = spriteIndex * 6 + 4 + shiny;
+        return;
+    }
+
     switch (species) {
     case SPECIES_BURMY:
         spriteTemplate->narcID = NARC_INDEX_POKETOOL__POKEGRA__PL_OTHERPOKE;
@@ -2939,6 +2947,9 @@ void BuildPokemonSpriteTemplate(PokemonSpriteTemplate *spriteTemplate, u16 speci
 
 u8 Pokemon_SanitizeFormId(u16 monSpecies, u8 monForm)
 {
+    if (MegaEvolution_SpeciesHasMega(monSpecies)) {
+        return MegaEvolution_GetAbility(monSpecies, monForm) != ABILITY_NONE ? monForm : 0;
+    }
     switch (monSpecies) {
     case SPECIES_BURMY:
         if (monForm > BURMY_FORM_COUNT - 1) {
@@ -4805,8 +4816,10 @@ static void SpeciesData_LoadSpecies(int monSpecies, SpeciesData *speciesData)
 
 static void SpeciesData_LoadForm(int monSpecies, int monForm, SpeciesData *speciesData)
 {
+    int species = monSpecies;
     monSpecies = Pokemon_GetFormNarcIndex(monSpecies, monForm);
     NARC_ReadWholeMemberByIndexPair(speciesData, NARC_INDEX_POKETOOL__PERSONAL__PL_PERSONAL, monSpecies);
+    MegaEvolution_ApplySpeciesData(species, monForm, speciesData);
 }
 
 static void LoadSpeciesEvolutions(int monSpecies, SpeciesEvolution speciesEvolutions[MAX_EVOLUTIONS])

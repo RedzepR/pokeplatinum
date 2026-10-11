@@ -678,8 +678,10 @@ int PokedexGraphics_GetAnimIDfromType(int monType)
         animID = 11;
         break;
     case TYPE_GHOST:
-    case TYPE_MYSTERY:
         animID = 7;
+        break;
+    case TYPE_FAIRY:
+        animID = 18;
         break;
     case TYPE_STEEL:
         animID = 9;

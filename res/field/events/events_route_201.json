@@ -37,7 +37,7 @@
             "movement_type": "MOVEMENT_TYPE_LOOK_SOUTH_AND_WEST",
             "trainer_type": "TRAINER_TYPE_NONE",
             "hidden_flag": "FLAG_HIDE_ROUTE_201_RIVAL",
-            "script": 9700,
+            "script": 17,
             "initial_dir": 2,
             "data": [],
             "movement_range_x": 0,
@@ -267,4 +267,3 @@
         }
     ]
 }
-

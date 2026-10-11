@@ -18,6 +18,7 @@
     ScriptEntry Route201_CoordEvent_FollowingRivalStopPlayerEast
     ScriptEntry Route201_ProfRowan
     ScriptEntry Route201_CoordEvent_RivalStartFollowing
+    ScriptEntry Route201_MegaTestRival
     ScriptEntryEnd
 
 Route201_OnTransition:
@@ -283,7 +284,13 @@ Route201_Briefcase:
     FadeScreenIn
     WaitFadeScreen
     GetPlayerStarterSpecies VAR_0x8000
+    GoToIfEq VAR_0x8000, SPECIES_CHARIZARD, Route201_GiveCharizard
     GivePokemon VAR_0x8000, 5, ITEM_NONE, VAR_RESULT
+    GoTo Route201_AfterGiveStarter
+Route201_GiveCharizard:
+    GivePokemon SPECIES_CHARIZARD, 5, ITEM_CHARIZARDITE_X, VAR_RESULT
+    AddItem ITEM_CHARIZARDITE_Y, 1, VAR_RESULT
+Route201_AfterGiveStarter:
     ApplyMovement LOCALID_PROF_ROWAN, Route201_Movement_ProfRowanFacePlayerSouth
     ApplyMovement LOCALID_RIVAL, Route201_Movement_RivalFaceWest
     ApplyMovement LOCALID_PLAYER, Route201_Movement_PlayerFaceProfRowanNorth
@@ -1255,3 +1262,17 @@ Route201_TrainerTipsSignpost:
     End
 
     .balign 4, 0
+
+// Repeated test encounter; ordinary story saves retain the original dialogue.
+Route201_MegaTestRival:
+    GoToIfEq VAR_MEGA_TEST, 0, Route201_NormalRival
+    LockAll
+    FacePlayer
+    HealParty
+    StartTrainerBattle TRAINER_RIVAL_ROUTE_201_TURTWIG
+    HealParty
+    ReleaseAll
+    End
+Route201_NormalRival:
+    CallCommonScript 9700
+    End

@@ -318,6 +318,15 @@ struct BattleContext {
 
     u32 battleProgressFlag : 1;
     u32 padding3154_01 : 31;
+
+    u8 megaPartyMask[MAX_BATTLERS];
+    u8 megaPartyForm[MAX_BATTLERS][MAX_PARTY_SIZE];
+    u8 megaRequestedMask;
+    u8 megaAbilityCheckPending;
+    u8 pranksterBoostedMask;
+    int parentalBondActive;
+    int parentalBondRecoilPending;
+    u32 parentalBondDeferredSelfFlags;
 };
 
 #endif // POKEPLATINUM_BATTLE_BATTLE_CONTEXT_H

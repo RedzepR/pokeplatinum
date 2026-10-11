@@ -12,6 +12,13 @@
 
 #include "pokemon.h"
 
+// Apply the user's effective ability after a move's own type calculation.
+u8 BattleSystem_ApplyMoveTypeAbility(u16 move, u8 ability, u8 type);
+u8 BattleSystem_GetMoveType(BattleContext *battleCtx, int attacker, u16 move, u8 inType);
+
+// Run withdrawal healing before replacing the outgoing BattleMon/party slot.
+void BattleSystem_ApplyRegeneratorOnSwitch(BattleSystem *battleSys, BattleContext *battleCtx, int battler);
+
 enum CountAbilityMode {
     COUNT_ALL_BATTLERS_OUR_SIDE = 0, //< Count all the battlers on our side with the ability
     COUNT_ALIVE_BATTLERS_OUR_SIDE, //< Count all alive battlers on our side with the ability
@@ -237,6 +244,15 @@ BOOL BattleSystem_TriggerPrimaryEffect(BattleSystem *battleSys, BattleContext *b
  * @return TRUE if an effect should be loaded, FALSE if the result should be
  * ignored.
  */
+int BattleSystem_StatChangeDelta(BattleContext *battleCtx, int source, int target, int delta);
+BOOL BattleSystem_StatChangeAtLimit(BattleContext *battleCtx, int source, int target, int stat, int delta);
+void BattleSystem_TryParentalBond(BattleSystem *battleSys, BattleContext *battleCtx);
+s8 BattleSystem_GetMovePriority(BattleContext *battleCtx, int battler, u16 move);
+void BattleSystem_RecordPranksterMoves(BattleSystem *battleSys, BattleContext *battleCtx);
+BOOL BattleSystem_PranksterBlocksTarget(BattleSystem *battleSys, BattleContext *battleCtx, int attacker, int defender, u16 move);
+BOOL BattleSystem_PranksterBlocksDarkRecipient(BattleSystem *battleSys, BattleContext *battleCtx, int attacker, int defender);
+int BattleSystem_MagicBounceTarget(BattleSystem *battleSys, BattleContext *battleCtx);
+BOOL BattleSystem_SheerForceApplies(BattleContext *battleCtx, int attacker, u16 move);
 BOOL BattleSystem_TriggerSecondaryEffect(BattleSystem *battleSys, BattleContext *battleCtx, int *effect);
 
 /**

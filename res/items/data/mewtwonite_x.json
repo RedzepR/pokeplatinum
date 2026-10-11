@@ -1,0 +1,26 @@
+{
+  "name": "Mewtwonite X",
+  "plural": "Mewtwonite X stones",
+  "article": "a",
+  "description": "A stone that lets Mewtwo Mega Evolve\nduring battle.",
+  "icon": {
+    "sprite": "mewtwonite_x_NCGR",
+    "palette": "mewtwonite_x_NCLR"
+  },
+  "gbaID": "GBA_ITEM_NONE",
+  "price": 0,
+  "effectParam": 0,
+  "holdEffect": "HOLD_EFFECT_NONE",
+  "pluckEffect": "PLUCK_EFFECT_NONE",
+  "flingEffect": "FLING_EFFECT_NONE",
+  "flingPower": 0,
+  "naturalGiftPower": 0,
+  "naturalGiftType": null,
+  "preventToss": false,
+  "canRegister": false,
+  "fieldPocket": "POCKET_ITEMS",
+  "battlePocket": "BATTLE_POCKET_MASK_NONE",
+  "fieldUseFunc": "ITEM_USE_FUNC_NONE",
+  "battleUseCategory": "BATTLE_USE_CATEGORY_NONE",
+  "itemUseParams": null
+}

@@ -77,7 +77,9 @@ u16 SystemVars_GetRivalStarter(VarsFlags *varsFlags)
     u16 rivalStarter;
     u16 playerStarter = TryGetVarValue(varsFlags, VAR_PLAYER_STARTER);
 
-    if (playerStarter == SPECIES_TURTWIG) {
+    if (playerStarter == SPECIES_LUCARIO || playerStarter == SPECIES_MANECTRIC || playerStarter == SPECIES_CHARIZARD) {
+        rivalStarter = playerStarter;
+    } else if (playerStarter == SPECIES_TURTWIG) {
         rivalStarter = SPECIES_CHIMCHAR;
     } else if (playerStarter == SPECIES_CHIMCHAR) {
         rivalStarter = SPECIES_PIPLUP;

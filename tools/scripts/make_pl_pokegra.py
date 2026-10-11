@@ -1,12 +1,15 @@
 #!/usr/bin/env python3
 
 import argparse
+import json
 import os
 import pathlib
 import shutil
 import subprocess
 
-SPECIES_DIRS = os.environ['SPECIES'].split(';')
+SPECIES_DIRS = [s for s in os.environ['SPECIES'].split(';') if s not in ['egg', 'bad_egg']]
+MEGA_FORMS = json.loads((pathlib.Path(__file__).resolve().parents[2] / 'res/pokemon/mega_forms.json').read_text())['forms']
+SPECIES_DIRS.extend(row['directory'] for row in MEGA_FORMS)
 
 argparser = argparse.ArgumentParser(
     prog='pl_poke_icon.narc packer',
@@ -53,9 +56,9 @@ for i, subdir in enumerate(SPECIES_DIRS):
                     target_file,
                     '-encodefronttoback',
                     '-scan',
-                ])
+                ], check=True)
             else:
-                subprocess.run(['touch', target_file])
+                subprocess.run(['touch', target_file], check=True)
 
             j += 1
 
@@ -74,7 +77,7 @@ for i, subdir in enumerate(SPECIES_DIRS):
         '-bitdepth', '8',
         '-nopad',
         '-comp', '10'
-    ])
+    ], check=True)
     subprocess.run([
         args.nitrogfx,
         shiny_pal_src,
@@ -82,11 +85,11 @@ for i, subdir in enumerate(SPECIES_DIRS):
         '-bitdepth', '8',
         '-nopad',
         '-comp', '10'
-    ])
+    ], check=True)
 
 subprocess.run([
     args.narc,
     '--create',
     '--file', output_dir / 'pl_pokegra.narc',
     private_dir
-])
+], check=True)

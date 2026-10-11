@@ -7,6 +7,7 @@
 #include "constants/field_base_tiles.h"
 #include "constants/heap.h"
 #include "constants/overworld_weather.h"
+#include "generated/vars_flags.h"
 
 #include "struct_defs/map_load_mode.h"
 #include "struct_defs/player_data.h"
@@ -470,6 +471,16 @@ static BOOL FieldTask_LoadNewGameSpawn(FieldTask *task)
         (*state)++;
         break;
     case 2:
+        // Only the SELECT + New Game test setup saves automatically.
+        // Use the game's serializer, so checksums, counters and map objects
+        // are exactly the same as a normal in-game save.
+        if (*VarsFlags_GetVarAddress(SaveData_GetVarsFlags(fieldSystem->saveData), VAR_MEGA_TEST) == 1) {
+            *VarsFlags_GetVarAddress(SaveData_GetVarsFlags(fieldSystem->saveData), VAR_MEGA_TEST) = 2;
+            if (!FieldSystem_Save(fieldSystem)) {
+                *VarsFlags_GetVarAddress(SaveData_GetVarsFlags(fieldSystem->saveData), VAR_MEGA_TEST) = 1;
+                return FALSE;
+            }
+        }
         return TRUE;
     }
 
