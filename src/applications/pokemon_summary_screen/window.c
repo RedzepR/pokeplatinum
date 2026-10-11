@@ -3,6 +3,7 @@
 #include <nitro.h>
 #include <string.h>
 
+#include "constants/pokemon.h"
 #include "generated/genders.h"
 #include "generated/items.h"
 
@@ -1142,8 +1143,21 @@ static void DrawMemoPageWindows(PokemonSummaryScreen *summaryScreen)
     Window_ScheduleCopyToVRAM(&summaryScreen->extraWindows[SUMMARY_WINDOW_MEMO]);
 }
 
+static TextColor StatLabelColor(PokemonSummaryScreen *summaryScreen, u8 stat)
+{
+    s8 affinity = Pokemon_GetStatAffinityOf(summaryScreen->monData.nature, stat);
+    return affinity > 0 ? SUMMARY_TEXT_RED : affinity < 0 ? SUMMARY_TEXT_BLUE : SUMMARY_TEXT_WHITE;
+}
+
 static void DrawSkillsPageWindows(PokemonSummaryScreen *summaryScreen)
 {
+    // Refresh on each draw so switching Pokemon also updates the label colors.
+    PrintTextToStaticWindow(summaryScreen, SUMMARY_WINDOW_LABEL_ATTACK, PokemonSummary_Text_LabelAttack, StatLabelColor(summaryScreen, STAT_ATTACK), ALIGN_LEFT);
+    PrintTextToStaticWindow(summaryScreen, SUMMARY_WINDOW_LABEL_DEFENSE, PokemonSummary_Text_LabelDefense, StatLabelColor(summaryScreen, STAT_DEFENSE), ALIGN_LEFT);
+    PrintTextToStaticWindow(summaryScreen, SUMMARY_WINDOW_LABEL_SP_ATTACK, PokemonSummary_Text_LabelSpAttack, StatLabelColor(summaryScreen, STAT_SPECIAL_ATTACK), ALIGN_LEFT);
+    PrintTextToStaticWindow(summaryScreen, SUMMARY_WINDOW_LABEL_SP_DEFENSE, PokemonSummary_Text_LabelSpDefense, StatLabelColor(summaryScreen, STAT_SPECIAL_DEFENSE), ALIGN_LEFT);
+    PrintTextToStaticWindow(summaryScreen, SUMMARY_WINDOW_LABEL_SPEED, PokemonSummary_Text_LabelSpeed, StatLabelColor(summaryScreen, STAT_SPEED), ALIGN_LEFT);
+
     Window_ScheduleCopyToVRAM(&summaryScreen->staticWindows[SUMMARY_WINDOW_LABEL_SKILLS]);
     Window_ScheduleCopyToVRAM(&summaryScreen->staticWindows[SUMMARY_WINDOW_LABEL_HP]);
     Window_ScheduleCopyToVRAM(&summaryScreen->staticWindows[SUMMARY_WINDOW_LABEL_ATTACK]);
