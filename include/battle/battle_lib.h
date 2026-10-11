@@ -18,6 +18,7 @@ u8 BattleSystem_GetMoveType(BattleContext *battleCtx, int attacker, u16 move, u8
 
 // Run withdrawal healing before replacing the outgoing BattleMon/party slot.
 void BattleSystem_ApplyRegeneratorOnSwitch(BattleSystem *battleSys, BattleContext *battleCtx, int battler);
+BOOL BattleSystem_TrySturdy(BattleContext *battleCtx, int attacker, int defender, int *damage);
 
 enum CountAbilityMode {
     COUNT_ALL_BATTLERS_OUR_SIDE = 0, //< Count all the battlers on our side with the ability

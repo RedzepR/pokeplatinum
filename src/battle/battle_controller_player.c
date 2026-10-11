@@ -3423,24 +3423,28 @@ static void BattleControllerPlayer_UpdateHP(BattleSystem *battleSys, BattleConte
             battleCtx->damage = (DEFENDING_MON.curHP - 1) * -1;
         }
 
-        if (DEFENDER_TURN_FLAGS.enduring == 0) {
-            if (itemEffect == HOLD_EFFECT_MAYBE_ENDURE && (BattleSystem_RandNext(battleSys) % 100) < itemPower) {
-                DEFENDER_SELF_TURN_FLAGS.focusItemActivated = TRUE;
+        // Endure takes precedence; otherwise Sturdy saves the held Focus item.
+        if (DEFENDER_TURN_FLAGS.enduring
+            || !BattleSystem_TrySturdy(battleCtx, battleCtx->attacker, battleCtx->defender, &battleCtx->damage)) {
+            if (DEFENDER_TURN_FLAGS.enduring == 0) {
+                if (itemEffect == HOLD_EFFECT_MAYBE_ENDURE && (BattleSystem_RandNext(battleSys) % 100) < itemPower) {
+                    DEFENDER_SELF_TURN_FLAGS.focusItemActivated = TRUE;
+                }
+
+                if (itemEffect == HOLD_EFFECT_ENDURE && DEFENDING_MON.curHP == DEFENDING_MON.maxHP) {
+                    DEFENDER_SELF_TURN_FLAGS.focusItemActivated = TRUE;
+                }
             }
 
-            if (itemEffect == HOLD_EFFECT_ENDURE && DEFENDING_MON.curHP == DEFENDING_MON.maxHP) {
-                DEFENDER_SELF_TURN_FLAGS.focusItemActivated = TRUE;
-            }
-        }
+            if ((DEFENDER_TURN_FLAGS.enduring || DEFENDER_SELF_TURN_FLAGS.focusItemActivated)
+                && DEFENDING_MON.curHP + battleCtx->damage <= 0) {
+                battleCtx->damage = (DEFENDING_MON.curHP - 1) * -1;
 
-        if ((DEFENDER_TURN_FLAGS.enduring || DEFENDER_SELF_TURN_FLAGS.focusItemActivated)
-            && DEFENDING_MON.curHP + battleCtx->damage <= 0) {
-            battleCtx->damage = (DEFENDING_MON.curHP - 1) * -1;
-
-            if (DEFENDER_TURN_FLAGS.enduring) {
-                battleCtx->moveStatusFlags |= MOVE_STATUS_ENDURED;
-            } else {
-                battleCtx->moveStatusFlags |= MOVE_STATUS_ENDURED_ITEM;
+                if (DEFENDER_TURN_FLAGS.enduring) {
+                    battleCtx->moveStatusFlags |= MOVE_STATUS_ENDURED;
+                } else {
+                    battleCtx->moveStatusFlags |= MOVE_STATUS_ENDURED_ITEM;
+                }
             }
         }
 
@@ -4639,7 +4643,8 @@ static BOOL BattleControllerPlayer_FollowupMessage(BattleSystem *battleSys, Batt
     BOOL result = FALSE;
     if (battleCtx->moveStatusFlags) {
         if (battleCtx->multiHitNumHits) {
-            if (battleCtx->faintedMon != BATTLER_NONE
+            if ((battleCtx->moveStatusFlags & MOVE_STATUS_ENDURED_STURDY)
+                || battleCtx->faintedMon != BATTLER_NONE
                 || battleCtx->multiHitCounter == 1
                 || (battleCtx->moveStatusFlags & MOVE_STATUS_MULTI_HIT_DISRUPTED)) {
                 result = TRUE;

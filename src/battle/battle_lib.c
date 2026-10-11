@@ -193,6 +193,20 @@ void BattleSystem_ApplyRegeneratorOnSwitch(BattleSystem *battleSys, BattleContex
     BattleController_EmitUpdatePartyMon(battleSys, battleCtx, battler);
 }
 
+BOOL BattleSystem_TrySturdy(BattleContext *battleCtx, int attacker, int defender, int *damage)
+{
+    BattleMon *mon = &battleCtx->battleMons[defender];
+    if (*damage < 0 && mon->curHP > 0 && mon->curHP == mon->maxHP
+        && mon->curHP + *damage <= 0
+        && !(mon->statusVolatile & VOLATILE_CONDITION_SUBSTITUTE)
+        && Battler_IgnorableAbility(battleCtx, attacker, defender, ABILITY_STURDY)) {
+        *damage = 1 - mon->curHP;
+        battleCtx->moveStatusFlags |= MOVE_STATUS_ENDURED_STURDY;
+        return TRUE;
+    }
+    return FALSE;
+}
+
 void BattleSystem_ReloadPokemon(BattleSystem *battleSys, BattleContext *battleCtx, int battler, int partySlot)
 {
     Pokemon *mon = BattleSystem_GetPartyPokemon(battleSys, battler, partySlot);

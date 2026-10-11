@@ -9133,6 +9133,13 @@ static BOOL BtlCmd_CheckHoldOnWith1HP(BattleSystem *battleSys, BattleContext *ba
     int inBattler = BattleScript_Read(battleCtx);
 
     int battler = BattleScript_Battler(battleSys, battleCtx, inBattler);
+    // This opcode also handles confusion, which is not an incoming move hit.
+    // MSG_TEMP is reserved here for delayed attacks; Pursuit uses DEFENDER.
+    int attacker = inBattler == BTLSCR_MSG_TEMP ? battleCtx->msgAttacker : battleCtx->attacker;
+    if (inBattler != BTLSCR_ATTACKER
+        && BattleSystem_TrySturdy(battleCtx, attacker, battler, &battleCtx->hpCalcTemp)) {
+        return FALSE;
+    }
     int itemEffect = Battler_HeldItemEffect(battleCtx, battler);
     int itemPower = Battler_HeldItemPower(battleCtx, battler, ITEM_POWER_CHECK_ALL);
 

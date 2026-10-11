@@ -8575,6 +8575,27 @@
         "The {STRVAR_1 8, 1, 0} lowered the foe’s\n",
         "{STRVAR_1 1, 0, 0}’s {STRVAR_1 13, 2, 0}!"
       ]
+    },
+    {
+      "id": "BattleStrings_Text_PokemonHungOnWithAbility_Ally",
+      "en_US": [
+        "{STRVAR_1 1, 0, 0} hung on\n",
+        "using its {STRVAR_1 5, 1, 0}!"
+      ]
+    },
+    {
+      "id": "BattleStrings_Text_PokemonHungOnWithAbility_Wild",
+      "en_US": [
+        "The wild {STRVAR_1 1, 0, 0} hung on\n",
+        "using its {STRVAR_1 5, 1, 0}!"
+      ]
+    },
+    {
+      "id": "BattleStrings_Text_PokemonHungOnWithAbility_Foe",
+      "en_US": [
+        "The foe’s {STRVAR_1 1, 0, 0} hung on\n",
+        "using its {STRVAR_1 5, 1, 0}!"
+      ]
     }
   ]
 }
