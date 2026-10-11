@@ -14,7 +14,7 @@ args = parser.parse_args()
 profiles = {
     'charizard': (6, 116, 66, 135, (337, 53, 403, 355), (24, 24, 14, 14, 16, 17, 15)),
     'altaria': (334, 486, 30, 237, (304, 34, 406, 355), (24, 24, 13, 15, 14, 13, 17)),
-    'staraptor': (398, 504, 22, 135, (276, 45, 17, 355), (25, 25, 18, 13, 16, 11, 11)),
+    'staraptor': (398, 504, 22, 135, (276, 45, 17, 355), (25, 25, 18, 13, 16, 11, 12)),
 }
 species, stone, ability, experience, moves, stats = profiles[args.starter]
 data = args.save.read_bytes()[:524288]

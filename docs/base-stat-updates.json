@@ -1,0 +1,619 @@
+{
+  "source": {
+    "commit": "490b7fb8c2e5e548df9b752f93a589a2a42ce398",
+    "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown/490b7fb8c2e5e548df9b752f93a589a2a42ce398/data/pokedex.ts"
+  },
+  "reference": "Latest main-series base stats from Pokémon Showdown data/pokedex.ts; regional variants and cosmetic forms do not replace the original species.",
+  "checked_entries": 565,
+  "changed_entries": 44,
+  "changes": [
+    {
+      "id": "SPECIES_BUTTERFREE:0",
+      "name": "Butterfree",
+      "source": "res/pokemon/butterfree/data.json",
+      "key": "butterfree",
+      "changes": {
+        "special_attack": [
+          80,
+          90
+        ]
+      },
+      "kind": "base"
+    },
+    {
+      "id": "SPECIES_BEEDRILL:0",
+      "name": "Beedrill",
+      "source": "res/pokemon/beedrill/data.json",
+      "key": "beedrill",
+      "changes": {
+        "attack": [
+          80,
+          90
+        ]
+      },
+      "kind": "base"
+    },
+    {
+      "id": "SPECIES_PIDGEOT:0",
+      "name": "Pidgeot",
+      "source": "res/pokemon/pidgeot/data.json",
+      "key": "pidgeot",
+      "changes": {
+        "speed": [
+          91,
+          101
+        ]
+      },
+      "kind": "base"
+    },
+    {
+      "id": "SPECIES_ARBOK:0",
+      "name": "Arbok",
+      "source": "res/pokemon/arbok/data.json",
+      "key": "arbok",
+      "changes": {
+        "attack": [
+          85,
+          95
+        ]
+      },
+      "kind": "base"
+    },
+    {
+      "id": "SPECIES_PIKACHU:0",
+      "name": "Pikachu",
+      "source": "res/pokemon/pikachu/data.json",
+      "key": "pikachu",
+      "changes": {
+        "defense": [
+          30,
+          40
+        ],
+        "special_defense": [
+          40,
+          50
+        ]
+      },
+      "kind": "base"
+    },
+    {
+      "id": "SPECIES_RAICHU:0",
+      "name": "Raichu",
+      "source": "res/pokemon/raichu/data.json",
+      "key": "raichu",
+      "changes": {
+        "speed": [
+          100,
+          110
+        ]
+      },
+      "kind": "base"
+    },
+    {
+      "id": "SPECIES_NIDOQUEEN:0",
+      "name": "Nidoqueen",
+      "source": "res/pokemon/nidoqueen/data.json",
+      "key": "nidoqueen",
+      "changes": {
+        "attack": [
+          82,
+          92
+        ]
+      },
+      "kind": "base"
+    },
+    {
+      "id": "SPECIES_NIDOKING:0",
+      "name": "Nidoking",
+      "source": "res/pokemon/nidoking/data.json",
+      "key": "nidoking",
+      "changes": {
+        "attack": [
+          92,
+          102
+        ]
+      },
+      "kind": "base"
+    },
+    {
+      "id": "SPECIES_CLEFABLE:0",
+      "name": "Clefable",
+      "source": "res/pokemon/clefable/data.json",
+      "key": "clefable",
+      "changes": {
+        "special_attack": [
+          85,
+          95
+        ]
+      },
+      "kind": "base"
+    },
+    {
+      "id": "SPECIES_WIGGLYTUFF:0",
+      "name": "Wigglytuff",
+      "source": "res/pokemon/wigglytuff/data.json",
+      "key": "wigglytuff",
+      "changes": {
+        "special_attack": [
+          75,
+          85
+        ]
+      },
+      "kind": "base"
+    },
+    {
+      "id": "SPECIES_VILEPLUME:0",
+      "name": "Vileplume",
+      "source": "res/pokemon/vileplume/data.json",
+      "key": "vileplume",
+      "changes": {
+        "special_attack": [
+          100,
+          110
+        ]
+      },
+      "kind": "base"
+    },
+    {
+      "id": "SPECIES_DUGTRIO:0",
+      "name": "Dugtrio",
+      "source": "res/pokemon/dugtrio/data.json",
+      "key": "dugtrio",
+      "changes": {
+        "attack": [
+          80,
+          100
+        ]
+      },
+      "kind": "base"
+    },
+    {
+      "id": "SPECIES_POLIWRATH:0",
+      "name": "Poliwrath",
+      "source": "res/pokemon/poliwrath/data.json",
+      "key": "poliwrath",
+      "changes": {
+        "attack": [
+          85,
+          95
+        ]
+      },
+      "kind": "base"
+    },
+    {
+      "id": "SPECIES_ALAKAZAM:0",
+      "name": "Alakazam",
+      "source": "res/pokemon/alakazam/data.json",
+      "key": "alakazam",
+      "changes": {
+        "special_defense": [
+          85,
+          95
+        ]
+      },
+      "kind": "base"
+    },
+    {
+      "id": "SPECIES_VICTREEBEL:0",
+      "name": "Victreebel",
+      "source": "res/pokemon/victreebel/data.json",
+      "key": "victreebel",
+      "changes": {
+        "special_defense": [
+          60,
+          70
+        ]
+      },
+      "kind": "base"
+    },
+    {
+      "id": "SPECIES_GOLEM:0",
+      "name": "Golem",
+      "source": "res/pokemon/golem/data.json",
+      "key": "golem",
+      "changes": {
+        "attack": [
+          110,
+          120
+        ]
+      },
+      "kind": "base"
+    },
+    {
+      "id": "SPECIES_FARFETCHD:0",
+      "name": "Farfetch’D",
+      "source": "res/pokemon/farfetchd/data.json",
+      "key": "farfetchd",
+      "changes": {
+        "attack": [
+          65,
+          90
+        ]
+      },
+      "kind": "base"
+    },
+    {
+      "id": "SPECIES_DODRIO:0",
+      "name": "Dodrio",
+      "source": "res/pokemon/dodrio/data.json",
+      "key": "dodrio",
+      "changes": {
+        "speed": [
+          100,
+          110
+        ]
+      },
+      "kind": "base"
+    },
+    {
+      "id": "SPECIES_ELECTRODE:0",
+      "name": "Electrode",
+      "source": "res/pokemon/electrode/data.json",
+      "key": "electrode",
+      "changes": {
+        "speed": [
+          140,
+          150
+        ]
+      },
+      "kind": "base"
+    },
+    {
+      "id": "SPECIES_EXEGGUTOR:0",
+      "name": "Exeggutor",
+      "source": "res/pokemon/exeggutor/data.json",
+      "key": "exeggutor",
+      "changes": {
+        "special_defense": [
+          65,
+          75
+        ]
+      },
+      "kind": "base"
+    },
+    {
+      "id": "SPECIES_NOCTOWL:0",
+      "name": "Noctowl",
+      "source": "res/pokemon/noctowl/data.json",
+      "key": "noctowl",
+      "changes": {
+        "special_attack": [
+          76,
+          86
+        ]
+      },
+      "kind": "base"
+    },
+    {
+      "id": "SPECIES_ARIADOS:0",
+      "name": "Ariados",
+      "source": "res/pokemon/ariados/data.json",
+      "key": "ariados",
+      "changes": {
+        "special_defense": [
+          60,
+          70
+        ]
+      },
+      "kind": "base"
+    },
+    {
+      "id": "SPECIES_AMPHAROS:0",
+      "name": "Ampharos",
+      "source": "res/pokemon/ampharos/data.json",
+      "key": "ampharos",
+      "changes": {
+        "defense": [
+          75,
+          85
+        ]
+      },
+      "kind": "base"
+    },
+    {
+      "id": "SPECIES_BELLOSSOM:0",
+      "name": "Bellossom",
+      "source": "res/pokemon/bellossom/data.json",
+      "key": "bellossom",
+      "changes": {
+        "defense": [
+          85,
+          95
+        ]
+      },
+      "kind": "base"
+    },
+    {
+      "id": "SPECIES_AZUMARILL:0",
+      "name": "Azumarill",
+      "source": "res/pokemon/azumarill/data.json",
+      "key": "azumarill",
+      "changes": {
+        "special_attack": [
+          50,
+          60
+        ]
+      },
+      "kind": "base"
+    },
+    {
+      "id": "SPECIES_JUMPLUFF:0",
+      "name": "Jumpluff",
+      "source": "res/pokemon/jumpluff/data.json",
+      "key": "jumpluff",
+      "changes": {
+        "special_defense": [
+          85,
+          95
+        ]
+      },
+      "kind": "base"
+    },
+    {
+      "id": "SPECIES_QWILFISH:0",
+      "name": "Qwilfish",
+      "source": "res/pokemon/qwilfish/data.json",
+      "key": "qwilfish",
+      "changes": {
+        "defense": [
+          75,
+          85
+        ]
+      },
+      "kind": "base"
+    },
+    {
+      "id": "SPECIES_MAGCARGO:0",
+      "name": "Magcargo",
+      "source": "res/pokemon/magcargo/data.json",
+      "key": "magcargo",
+      "changes": {
+        "hp": [
+          50,
+          60
+        ],
+        "special_attack": [
+          80,
+          90
+        ]
+      },
+      "kind": "base"
+    },
+    {
+      "id": "SPECIES_CORSOLA:0",
+      "name": "Corsola",
+      "source": "res/pokemon/corsola/data.json",
+      "key": "corsola",
+      "changes": {
+        "hp": [
+          55,
+          65
+        ],
+        "defense": [
+          85,
+          95
+        ],
+        "special_defense": [
+          85,
+          95
+        ]
+      },
+      "kind": "base"
+    },
+    {
+      "id": "SPECIES_MANTINE:0",
+      "name": "Mantine",
+      "source": "res/pokemon/mantine/data.json",
+      "key": "mantine",
+      "changes": {
+        "hp": [
+          65,
+          85
+        ]
+      },
+      "kind": "base"
+    },
+    {
+      "id": "SPECIES_BEAUTIFLY:0",
+      "name": "Beautifly",
+      "source": "res/pokemon/beautifly/data.json",
+      "key": "beautifly",
+      "changes": {
+        "special_attack": [
+          90,
+          100
+        ]
+      },
+      "kind": "base"
+    },
+    {
+      "id": "SPECIES_SWELLOW:0",
+      "name": "Swellow",
+      "source": "res/pokemon/swellow/data.json",
+      "key": "swellow",
+      "changes": {
+        "special_attack": [
+          50,
+          75
+        ]
+      },
+      "kind": "base"
+    },
+    {
+      "id": "SPECIES_PELIPPER:0",
+      "name": "Pelipper",
+      "source": "res/pokemon/pelipper/data.json",
+      "key": "pelipper",
+      "changes": {
+        "special_attack": [
+          85,
+          95
+        ]
+      },
+      "kind": "base"
+    },
+    {
+      "id": "SPECIES_MASQUERAIN:0",
+      "name": "Masquerain",
+      "source": "res/pokemon/masquerain/data.json",
+      "key": "masquerain",
+      "changes": {
+        "special_attack": [
+          80,
+          100
+        ],
+        "speed": [
+          60,
+          80
+        ]
+      },
+      "kind": "base"
+    },
+    {
+      "id": "SPECIES_EXPLOUD:0",
+      "name": "Exploud",
+      "source": "res/pokemon/exploud/data.json",
+      "key": "exploud",
+      "changes": {
+        "special_defense": [
+          63,
+          73
+        ]
+      },
+      "kind": "base"
+    },
+    {
+      "id": "SPECIES_DELCATTY:0",
+      "name": "Delcatty",
+      "source": "res/pokemon/delcatty/data.json",
+      "key": "delcatty",
+      "changes": {
+        "speed": [
+          70,
+          90
+        ]
+      },
+      "kind": "base"
+    },
+    {
+      "id": "SPECIES_VOLBEAT:0",
+      "name": "Volbeat",
+      "source": "res/pokemon/volbeat/data.json",
+      "key": "volbeat",
+      "changes": {
+        "defense": [
+          55,
+          75
+        ],
+        "special_defense": [
+          75,
+          85
+        ]
+      },
+      "kind": "base"
+    },
+    {
+      "id": "SPECIES_ILLUMISE:0",
+      "name": "Illumise",
+      "source": "res/pokemon/illumise/data.json",
+      "key": "illumise",
+      "changes": {
+        "defense": [
+          55,
+          75
+        ],
+        "special_defense": [
+          75,
+          85
+        ]
+      },
+      "kind": "base"
+    },
+    {
+      "id": "SPECIES_LUNATONE:0",
+      "name": "Lunatone",
+      "source": "res/pokemon/lunatone/data.json",
+      "key": "lunatone",
+      "changes": {
+        "hp": [
+          70,
+          90
+        ]
+      },
+      "kind": "base"
+    },
+    {
+      "id": "SPECIES_SOLROCK:0",
+      "name": "Solrock",
+      "source": "res/pokemon/solrock/data.json",
+      "key": "solrock",
+      "changes": {
+        "hp": [
+          70,
+          90
+        ]
+      },
+      "kind": "base"
+    },
+    {
+      "id": "SPECIES_CHIMECHO:0",
+      "name": "Chimecho",
+      "source": "res/pokemon/chimecho/data.json",
+      "key": "chimecho",
+      "changes": {
+        "defense": [
+          70,
+          80
+        ],
+        "special_defense": [
+          80,
+          90
+        ]
+      },
+      "kind": "base"
+    },
+    {
+      "id": "SPECIES_STARAPTOR:0",
+      "name": "Staraptor",
+      "source": "res/pokemon/staraptor/data.json",
+      "key": "staraptor",
+      "changes": {
+        "special_defense": [
+          50,
+          60
+        ]
+      },
+      "kind": "base"
+    },
+    {
+      "id": "SPECIES_ROSERADE:0",
+      "name": "Roserade",
+      "source": "res/pokemon/roserade/data.json",
+      "key": "roserade",
+      "changes": {
+        "defense": [
+          55,
+          65
+        ]
+      },
+      "kind": "base"
+    },
+    {
+      "id": "SPECIES_CRESSELIA:0",
+      "name": "Cresselia",
+      "source": "res/pokemon/cresselia/data.json",
+      "key": "cresselia",
+      "changes": {
+        "defense": [
+          120,
+          110
+        ],
+        "special_defense": [
+          130,
+          120
+        ]
+      },
+      "kind": "base"
+    }
+  ]
+}

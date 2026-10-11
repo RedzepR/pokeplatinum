@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "source_commit": "09aff3a958eab95f4019a1d2b408b73b477e200e",
+  "source_commit": "ce0882bb2e292c30306cb8dbe55fd27175f72528",
   "instructions": {
     "editable_fields": [
       "types",
@@ -562,7 +562,7 @@
         "hp": 60,
         "attack": 45,
         "defense": 50,
-        "special_attack": 80,
+        "special_attack": 90,
         "special_defense": 80,
         "speed": 70
       },
@@ -632,7 +632,7 @@
       ],
       "base_stats": {
         "hp": 65,
-        "attack": 80,
+        "attack": 90,
         "defense": 40,
         "special_attack": 45,
         "special_defense": 80,
@@ -736,7 +736,7 @@
         "defense": 75,
         "special_attack": 70,
         "special_defense": 70,
-        "speed": 91
+        "speed": 101
       },
       "abilities": [
         "Keen Eye",
@@ -902,7 +902,7 @@
       ],
       "base_stats": {
         "hp": 60,
-        "attack": 85,
+        "attack": 95,
         "defense": 69,
         "special_attack": 65,
         "special_defense": 79,
@@ -927,9 +927,9 @@
       "base_stats": {
         "hp": 35,
         "attack": 55,
-        "defense": 30,
+        "defense": 40,
         "special_attack": 50,
-        "special_defense": 40,
+        "special_defense": 50,
         "speed": 90
       },
       "abilities": [
@@ -953,7 +953,7 @@
         "defense": 55,
         "special_attack": 90,
         "special_defense": 80,
-        "speed": 100
+        "speed": 110
       },
       "abilities": [
         "Static"
@@ -1117,7 +1117,7 @@
       ],
       "base_stats": {
         "hp": 90,
-        "attack": 82,
+        "attack": 92,
         "defense": 87,
         "special_attack": 75,
         "special_defense": 85,
@@ -1190,7 +1190,7 @@
       ],
       "base_stats": {
         "hp": 81,
-        "attack": 92,
+        "attack": 102,
         "defense": 77,
         "special_attack": 85,
         "special_defense": 75,
@@ -1240,7 +1240,7 @@
         "hp": 95,
         "attack": 70,
         "defense": 73,
-        "special_attack": 85,
+        "special_attack": 95,
         "special_defense": 90,
         "speed": 60
       },
@@ -1361,7 +1361,7 @@
         "hp": 140,
         "attack": 70,
         "defense": 45,
-        "special_attack": 75,
+        "special_attack": 85,
         "special_defense": 50,
         "speed": 45
       },
@@ -1481,7 +1481,7 @@
         "hp": 75,
         "attack": 80,
         "defense": 85,
-        "special_attack": 100,
+        "special_attack": 110,
         "special_defense": 90,
         "speed": 50
       },
@@ -1626,7 +1626,7 @@
       ],
       "base_stats": {
         "hp": 35,
-        "attack": 80,
+        "attack": 100,
         "defense": 50,
         "special_attack": 50,
         "special_defense": 70,
@@ -1891,7 +1891,7 @@
       ],
       "base_stats": {
         "hp": 90,
-        "attack": 85,
+        "attack": 95,
         "defense": 95,
         "special_attack": 70,
         "special_defense": 90,
@@ -1966,7 +1966,7 @@
         "attack": 50,
         "defense": 45,
         "special_attack": 135,
-        "special_defense": 85,
+        "special_defense": 95,
         "speed": 120
       },
       "abilities": [
@@ -2136,7 +2136,7 @@
         "attack": 105,
         "defense": 65,
         "special_attack": 100,
-        "special_defense": 60,
+        "special_defense": 70,
         "speed": 70
       },
       "abilities": [
@@ -2283,7 +2283,7 @@
       ],
       "base_stats": {
         "hp": 80,
-        "attack": 110,
+        "attack": 120,
         "defense": 130,
         "special_attack": 55,
         "special_defense": 65,
@@ -2482,7 +2482,7 @@
       ],
       "base_stats": {
         "hp": 52,
-        "attack": 65,
+        "attack": 90,
         "defense": 55,
         "special_attack": 58,
         "special_defense": 62,
@@ -2536,7 +2536,7 @@
         "defense": 70,
         "special_attack": 60,
         "special_defense": 60,
-        "speed": 100
+        "speed": 110
       },
       "abilities": [
         "Run Away",
@@ -2949,7 +2949,7 @@
         "defense": 70,
         "special_attack": 80,
         "special_defense": 80,
-        "speed": 140
+        "speed": 150
       },
       "abilities": [
         "Soundproof",
@@ -2997,7 +2997,7 @@
         "attack": 95,
         "defense": 85,
         "special_attack": 125,
-        "special_defense": 65,
+        "special_defense": 75,
         "speed": 55
       },
       "abilities": [
@@ -4709,7 +4709,7 @@
         "hp": 100,
         "attack": 50,
         "defense": 50,
-        "special_attack": 76,
+        "special_attack": 86,
         "special_defense": 96,
         "speed": 70
       },
@@ -4810,7 +4810,7 @@
         "attack": 90,
         "defense": 70,
         "special_attack": 60,
-        "special_defense": 60,
+        "special_defense": 70,
         "speed": 40
       },
       "abilities": [
@@ -5122,7 +5122,7 @@
       "base_stats": {
         "hp": 90,
         "attack": 75,
-        "defense": 75,
+        "defense": 85,
         "special_attack": 115,
         "special_defense": 90,
         "speed": 55
@@ -5171,7 +5171,7 @@
       "base_stats": {
         "hp": 75,
         "attack": 80,
-        "defense": 85,
+        "defense": 95,
         "special_attack": 90,
         "special_defense": 100,
         "speed": 50
@@ -5221,7 +5221,7 @@
         "hp": 100,
         "attack": 50,
         "defense": 80,
-        "special_attack": 50,
+        "special_attack": 60,
         "special_defense": 80,
         "speed": 50
       },
@@ -5345,7 +5345,7 @@
         "attack": 55,
         "defense": 70,
         "special_attack": 55,
-        "special_defense": 85,
+        "special_defense": 95,
         "speed": 110
       },
       "abilities": [
@@ -5900,7 +5900,7 @@
       "base_stats": {
         "hp": 65,
         "attack": 95,
-        "defense": 75,
+        "defense": 85,
         "special_attack": 55,
         "special_defense": 55,
         "speed": 85
@@ -6147,10 +6147,10 @@
         "Rock"
       ],
       "base_stats": {
-        "hp": 50,
+        "hp": 60,
         "attack": 50,
         "defense": 120,
-        "special_attack": 80,
+        "special_attack": 90,
         "special_defense": 80,
         "speed": 30
       },
@@ -6222,11 +6222,11 @@
         "Rock"
       ],
       "base_stats": {
-        "hp": 55,
+        "hp": 65,
         "attack": 55,
-        "defense": 85,
+        "defense": 95,
         "special_attack": 65,
-        "special_defense": 85,
+        "special_defense": 95,
         "speed": 35
       },
       "abilities": [
@@ -6320,7 +6320,7 @@
         "Flying"
       ],
       "base_stats": {
-        "hp": 65,
+        "hp": 85,
         "attack": 40,
         "defense": 70,
         "special_attack": 80,
@@ -7455,7 +7455,7 @@
         "hp": 60,
         "attack": 70,
         "defense": 50,
-        "special_attack": 90,
+        "special_attack": 100,
         "special_defense": 50,
         "speed": 65
       },
@@ -7699,7 +7699,7 @@
         "hp": 60,
         "attack": 85,
         "defense": 60,
-        "special_attack": 50,
+        "special_attack": 75,
         "special_defense": 50,
         "speed": 125
       },
@@ -7747,7 +7747,7 @@
         "hp": 60,
         "attack": 50,
         "defense": 100,
-        "special_attack": 85,
+        "special_attack": 95,
         "special_defense": 70,
         "speed": 65
       },
@@ -7896,9 +7896,9 @@
         "hp": 70,
         "attack": 60,
         "defense": 62,
-        "special_attack": 80,
+        "special_attack": 100,
         "special_defense": 82,
-        "speed": 60
+        "speed": 80
       },
       "abilities": [
         "Intimidate"
@@ -8156,7 +8156,7 @@
         "attack": 91,
         "defense": 63,
         "special_attack": 91,
-        "special_defense": 63,
+        "special_defense": 73,
         "speed": 68
       },
       "abilities": [
@@ -8301,7 +8301,7 @@
         "defense": 65,
         "special_attack": 55,
         "special_defense": 55,
-        "speed": 70
+        "speed": 90
       },
       "abilities": [
         "Cute Charm",
@@ -8717,9 +8717,9 @@
       "base_stats": {
         "hp": 65,
         "attack": 73,
-        "defense": 55,
+        "defense": 75,
         "special_attack": 47,
-        "special_defense": 75,
+        "special_defense": 85,
         "speed": 85
       },
       "abilities": [
@@ -8741,9 +8741,9 @@
       "base_stats": {
         "hp": 65,
         "attack": 47,
-        "defense": 55,
+        "defense": 75,
         "special_attack": 73,
-        "special_defense": 75,
+        "special_defense": 85,
         "speed": 85
       },
       "abilities": [
@@ -9369,7 +9369,7 @@
         "Psychic"
       ],
       "base_stats": {
-        "hp": 70,
+        "hp": 90,
         "attack": 55,
         "defense": 65,
         "special_attack": 95,
@@ -9393,7 +9393,7 @@
         "Psychic"
       ],
       "base_stats": {
-        "hp": 70,
+        "hp": 90,
         "attack": 95,
         "defense": 85,
         "special_attack": 55,
@@ -9897,9 +9897,9 @@
       "base_stats": {
         "hp": 75,
         "attack": 50,
-        "defense": 70,
+        "defense": 80,
         "special_attack": 95,
-        "special_defense": 80,
+        "special_defense": 90,
         "speed": 65
       },
       "abilities": [
@@ -11120,7 +11120,7 @@
         "attack": 120,
         "defense": 70,
         "special_attack": 50,
-        "special_defense": 50,
+        "special_defense": 60,
         "speed": 100
       },
       "abilities": [
@@ -11360,7 +11360,7 @@
       "base_stats": {
         "hp": 60,
         "attack": 70,
-        "defense": 55,
+        "defense": 65,
         "special_attack": 125,
         "special_defense": 105,
         "speed": 90
@@ -13705,9 +13705,9 @@
       "base_stats": {
         "hp": 120,
         "attack": 70,
-        "defense": 120,
+        "defense": 110,
         "special_attack": 75,
-        "special_defense": 130,
+        "special_defense": 120,
         "speed": 85
       },
       "abilities": [

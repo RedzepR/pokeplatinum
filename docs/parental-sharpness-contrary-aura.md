@@ -74,7 +74,7 @@ and signed damage, while keeping zero damage at zero.
 
 The save has a level 5 ordinary Staraptor with Intimidate, holding Staraptite:
 Superpower, Growl, Wing Attack and Roost. It has Hardy nature, 31 IVs, no EVs,
-135 experience, and HP/Atk/Def/Spe/SpA/SpD of 25/18/13/16/11/11. All other 59
+135 experience, and HP/Atk/Def/Spe/SpA/SpD of 25/18/13/16/11/12. All other 59
 supported stones are in the Items pocket. The previous Altaria battery/raw saves
 are backed up in `backup-before-staraptor-test/`; the DeSmuME footer is preserved.
 The optional SELECT-New-Game fixture now creates the same starter and moves.

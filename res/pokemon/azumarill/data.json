@@ -4,7 +4,7 @@
         "attack": 50,
         "defense": 80,
         "speed": 50,
-        "special_attack": 50,
+        "special_attack": 60,
         "special_defense": 80
     },
     "types": [ "TYPE_WATER", "TYPE_FAIRY" ],
