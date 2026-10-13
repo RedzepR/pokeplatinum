@@ -60,7 +60,8 @@ static int weatherEnabled=1;
 #define DEFENDER_TURN_FLAGS battleCtx->turnFlags[battleCtx->defender]
 #define FOLLOW_ME_USER(s) battleCtx->sideConditions[s].followMeUser
 #define FOLLOW_ME_MON(s) battleCtx->battleMons[FOLLOW_ME_USER(s)]
-#define NO_CLOUD_NINE weatherEnabled
+#define NO_CLOUD_NINE (weatherEnabled && !BattleSystem_CountAbility(battleSys, battleCtx, COUNT_ALIVE_BATTLERS, 0, ABILITY_CLOUD_NINE) && !BattleSystem_CountAbility(battleSys, battleCtx, COUNT_ALIVE_BATTLERS, 0, ABILITY_AIR_LOCK))
+#define FlagIndex(b) (1u << (b))
 #define WEATHER_IS_SAND (battleCtx->fieldConditionsMask & FIELD_CONDITION_SANDSTORM)
 #define WEATHER_IS_SUN (battleCtx->fieldConditionsMask & FIELD_CONDITION_SUNNY)
 #define WEATHER_IS_RAIN (battleCtx->fieldConditionsMask & FIELD_CONDITION_RAINING)
@@ -99,6 +100,9 @@ static int BattleScript_Battler(BattleSystem *s,BattleContext *c,int b) { return
 static int BattleSystem_Defender(BattleSystem *s,BattleContext *c,int a,int m,int f,int r) { return a^1; }
 static int BattleSystem_Divide(int n,int d) { return n/d ? n/d : (n<0 ? -1 : 1); }
 '''
+header=(ROOT/'include/battle/battle_lib.h').read_text()
+code+=re.search(r'enum CountAbilityMode \{.*?\};',header,re.S)[0]+'\n'
+code+=function(lib,'int BattleSystem_CountAbility(BattleSystem *battleSys, BattleContext *battleCtx, enum CountAbilityMode mode, int battler, int ability)')+'\n'
 for table in ('static const Fraction sStatStageBoosts[]', 'static const u8 sSpeedHalvingItemEffects[]'):
     code += re.search(re.escape(table) + r' = \{.*?\n};',lib,re.S)[0]+'\n'
 for signature in (
@@ -114,6 +118,18 @@ for signature in (
 code += function(controller,'static BOOL BattleControllerPlayer_MoveStolen(BattleSystem *battleSys, BattleContext *battleCtx)')+'\n'
 for name in ('MagicCoat','TryPerishSong','EndOfTurnWeatherEffect'):
     code += function(script,f'static BOOL BtlCmd_{name}(BattleSystem *battleSys, BattleContext *battleCtx)')+'\n'
+# Execute the actual damage-calculation weather block for all four stats.
+start=lib.index('    if (NO_CLOUD_NINE) {\n        if ((fieldConditions & FIELD_CONDITION_SUNNY) && attackerParams.ability == ABILITY_SOLAR_POWER)')
+end=lib.index('    if (MOVE_DATA(move).effect == BATTLE_EFFECT_HALVE_DEFENSE)',start)
+code+=r"""
+static void ApplyDamageWeather(BattleSystem *battleSys,BattleContext *battleCtx,int attacker,int defender,int *stats) {
+ int attackStat=stats[0],defenseStat=stats[1],spAttackStat=stats[2],spDefenseStat=stats[3];
+ u32 fieldConditions=battleCtx->fieldConditionsMask;
+ Mon attackerParams=battleCtx->battleMons[attacker],defenderParams=battleCtx->battleMons[defender];
+"""+lib[start:end]+r"""
+ stats[0]=attackStat;stats[1]=defenseStat;stats[2]=spAttackStat;stats[3]=spDefenseStat;
+}
+"""
 code += 'int main(void) { BattleContext ctx={0};\n'
 for name in ('taunt','tackle','quick_attack','protect','roar','stealth_rock','perish_song','curse','nature_power','thunder_wave','growl'):
     d=json.loads((ROOT/'res/moves'/name/'data.json').read_text())
@@ -216,6 +232,54 @@ BtlCmd_EndOfTurnWeatherEffect(0,&ctx);assert(ctx.hpCalcTemp==0);
 ctx.battleMons[0].suppressed=1;
 BtlCmd_EndOfTurnWeatherEffect(0,&ctx);assert(ctx.hpCalcTemp==-10);
 weatherEnabled=0;BtlCmd_EndOfTurnWeatherEffect(0,&ctx);assert(ctx.hpCalcTemp==0);
+// Custom Flower Gift boosts all five stats, for the bearer and living allies.
+ctx=(BattleContext){0};weatherEnabled=1;
+for(int i=0;i<4;i++) {
+ ctx.battleMons[i].curHP=ctx.battleMons[i].maxHP=160;
+ ctx.battleMons[i].speed=100;ctx.battleMons[i].statBoosts[BATTLE_STAT_SPEED]=6;
+ ctx.battleMons[i].type1=ctx.battleMons[i].type2=TYPE_NORMAL;
+}
+ctx.battleMons[0].ability=ctx.battleMons[1].ability=ABILITY_FLOWER_GIFT;
+for(int b=0;b<4;b++) {
+ ctx.fieldConditionsMask=FIELD_CONDITION_SUNNY_TEMP;
+ int stats[4]={100,100,100,100};ApplyDamageWeather(0,&ctx,b,b^1,stats);
+ for(int k=0;k<4;k++)assert(stats[k]==150);
+ BattleSystem_CompareBattlerSpeed(0,&ctx,b,b^1,TRUE);assert(ctx.monSpeedValues[b]==150);
+ assert(ctx.battleMons[b].curHP==160 && ctx.battleMons[b].maxHP==160);
+ // Clearing sunlight immediately removes the modifiers.
+ ctx.fieldConditionsMask=0;int plain[4]={100,100,100,100};ApplyDamageWeather(0,&ctx,b,b^1,plain);
+ for(int k=0;k<4;k++)assert(plain[k]==100);
+}
+ctx.fieldConditionsMask=FIELD_CONDITION_SUNNY_PERM;
+int permanent[4]={100,100,100,100};ApplyDamageWeather(0,&ctx,0,1,permanent);
+for(int k=0;k<4;k++)assert(permanent[k]==150);
+ctx.battleMons[2].ability=ABILITY_FLOWER_GIFT;
+BattleSystem_CompareBattlerSpeed(0,&ctx,0,1,TRUE);assert(ctx.monSpeedValues[0]==150); // no double stacking
+ctx.battleMons[0].suppressed=ctx.battleMons[2].suppressed=1;
+int suppressed[4]={100,100,100,100};ApplyDamageWeather(0,&ctx,0,1,suppressed);
+assert(suppressed[0]==100 && suppressed[2]==100 && suppressed[1]==150 && suppressed[3]==150);
+BattleSystem_CompareBattlerSpeed(0,&ctx,0,1,TRUE);assert(ctx.monSpeedValues[0]==100);
+ctx.battleMons[0].suppressed=ctx.battleMons[2].suppressed=0;
+ctx.battleMons[0].curHP=ctx.battleMons[2].curHP=0;
+assert(!BattleSystem_CountAbility(0,&ctx,COUNT_ALIVE_BATTLERS_OUR_SIDE,0,ABILITY_FLOWER_GIFT));
+ctx.battleMons[0].curHP=ctx.battleMons[2].curHP=160;
+for(int ability=0;ability<2;ability++) {
+ ctx.battleMons[3].ability=ability?ABILITY_AIR_LOCK:ABILITY_CLOUD_NINE;
+ int blocked[4]={100,100,100,100};ApplyDamageWeather(0,&ctx,0,1,blocked);
+ for(int k=0;k<4;k++)assert(blocked[k]==100);
+ BattleSystem_CompareBattlerSpeed(0,&ctx,0,1,TRUE);assert(ctx.monSpeedValues[0]==100);
+}
+ctx.battleMons[3].ability=ABILITY_NONE;
+ctx.battleMons[0].ability=ABILITY_MOLD_BREAKER;
+int mold[4]={100,100,100,100};ApplyDamageWeather(0,&ctx,0,1,mold);
+assert(mold[0]==150 && mold[2]==150 && mold[1]==100 && mold[3]==100); // ally buffs remain, defensive buffs bypassed
+// Hail still boosts Ice Defense alone and damages eligible non-Ice Pokemon.
+ctx.fieldConditionsMask=FIELD_CONDITION_HAILING_TEMP;
+ctx.battleMons[1].type2=TYPE_ICE;
+int hail[4]={100,100,100,100};ApplyDamageWeather(0,&ctx,0,1,hail);
+assert(hail[0]==100 && hail[1]==150 && hail[2]==100 && hail[3]==100);
+ctx.scriptArg=0;BtlCmd_EndOfTurnWeatherEffect(0,&ctx);assert(ctx.hpCalcTemp==-10);
+ctx.scriptArg=1;BtlCmd_EndOfTurnWeatherEffect(0,&ctx);assert(ctx.hpCalcTemp==0);
 return 0;
 }
 '''
@@ -231,4 +295,4 @@ with tempfile.TemporaryDirectory(prefix='bounce-sand-prankster-') as work:
     p=Path(work);(p/'test.c').write_text(code)
     subprocess.run(['gcc','-std=c99','-O2','-I',str(ROOT/'build'),'-I',str(ROOT/'include'),str(p/'test.c'),'-o',str(p/'test')],check=True)
     subprocess.run([str(p/'test')],check=True)
-print('Passed: real priority sorting, suppression, Dark/called-move immunity, reflection dispatch and retargeting, doubles hazards, Mold Breaker, reflection loops, Perish Song, Sand Force power and weather immunity.')
+print('Passed: real priority sorting, suppression, Dark/called-move immunity, reflection dispatch and retargeting, doubles hazards, Mold Breaker, reflection loops, Perish Song, Sand Force power/weather immunity, all-five-stat Flower Gift/self/allies/suppression/Mold Breaker, and hail Defense/chip damage.')

@@ -1426,6 +1426,16 @@ u8 BattleSystem_CompareBattlerSpeed(BattleSystem *battleSys, BattleContext *batt
             || (battler2Ability == ABILITY_CHLOROPHYLL && WEATHER_IS_SUN)) {
             battler2Speed *= 2;
         }
+
+        if (WEATHER_IS_SUN
+            && BattleSystem_CountAbility(battleSys, battleCtx, COUNT_ALIVE_BATTLERS_OUR_SIDE, battler1, ABILITY_FLOWER_GIFT)) {
+            battler1Speed = battler1Speed * 15 / 10;
+        }
+
+        if (WEATHER_IS_SUN
+            && BattleSystem_CountAbility(battleSys, battleCtx, COUNT_ALIVE_BATTLERS_OUR_SIDE, battler2, ABILITY_FLOWER_GIFT)) {
+            battler2Speed = battler2Speed * 15 / 10;
+        }
     }
 
     for (i = 0; i < NELEMS(sSpeedHalvingItemEffects); i++) {
@@ -7389,11 +7399,13 @@ int BattleSystem_CalcMoveDamage(BattleSystem *battleSys,
         if ((fieldConditions & FIELD_CONDITION_SUNNY)
             && BattleSystem_CountAbility(battleSys, battleCtx, COUNT_ALIVE_BATTLERS_OUR_SIDE, attacker, ABILITY_FLOWER_GIFT)) {
             attackStat = attackStat * 15 / 10;
+            spAttackStat = spAttackStat * 15 / 10;
         }
 
         if ((fieldConditions & FIELD_CONDITION_SUNNY)
             && Battler_Ability(battleCtx, attacker) != ABILITY_MOLD_BREAKER
             && BattleSystem_CountAbility(battleSys, battleCtx, COUNT_ALIVE_BATTLERS_OUR_SIDE, defender, ABILITY_FLOWER_GIFT)) {
+            defenseStat = defenseStat * 15 / 10;
             spDefenseStat = spDefenseStat * 15 / 10;
         }
     }
