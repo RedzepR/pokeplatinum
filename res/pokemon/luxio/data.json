@@ -2,10 +2,10 @@
     "base_stats": {
         "hp": 60,
         "attack": 85,
-        "defense": 49,
-        "speed": 60,
+        "defense": 52,
+        "speed": 68,
         "special_attack": 60,
-        "special_defense": 49
+        "special_defense": 52
     },
     "types": [ "TYPE_ELECTRIC", "TYPE_ELECTRIC" ],
     "catch_rate": 120,
@@ -27,7 +27,7 @@
     "base_friendship": 100,
     "exp_rate": "EXP_RATE_MEDIUM_SLOW",
     "egg_groups": [ "EGG_GROUP_FIELD", "EGG_GROUP_FIELD" ],
-    "abilities": [ "ABILITY_RIVALRY", "ABILITY_INTIMIDATE" ],
+    "abilities": [ "ABILITY_STRONG_JAW", "ABILITY_INTIMIDATE" ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_BLUE",
     "flip_sprite": false,

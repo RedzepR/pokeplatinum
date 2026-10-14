@@ -2,10 +2,10 @@
     "base_stats": {
         "hp": 115,
         "attack": 45,
-        "defense": 20,
+        "defense": 30,
         "speed": 20,
         "special_attack": 45,
-        "special_defense": 25
+        "special_defense": 35
     },
     "types": [ "TYPE_NORMAL", "TYPE_FAIRY" ],
     "catch_rate": 170,
@@ -27,7 +27,7 @@
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_FAST",
     "egg_groups": [ "EGG_GROUP_FAIRY", "EGG_GROUP_FAIRY" ],
-    "abilities": [ "ABILITY_CUTE_CHARM", "ABILITY_NONE" ],
+    "abilities": [ "ABILITY_THICK_FAT", "ABILITY_SOUNDPROOF" ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_PINK",
     "flip_sprite": false,

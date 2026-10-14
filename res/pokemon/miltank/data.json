@@ -1,11 +1,11 @@
 {
     "base_stats": {
-        "hp": 95,
-        "attack": 80,
+        "hp": 110,
+        "attack": 85,
         "defense": 105,
-        "speed": 100,
+        "speed": 104,
         "special_attack": 40,
-        "special_defense": 70
+        "special_defense": 85
     },
     "types": [ "TYPE_NORMAL", "TYPE_NORMAL" ],
     "catch_rate": 45,

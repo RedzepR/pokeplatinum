@@ -1,9 +1,9 @@
 {
     "base_stats": {
-        "hp": 50,
+        "hp": 55,
         "attack": 95,
         "defense": 95,
-        "speed": 70,
+        "speed": 75,
         "special_attack": 35,
         "special_defense": 110
     },

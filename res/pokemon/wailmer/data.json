@@ -27,7 +27,7 @@
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_FLUCTUATING",
     "egg_groups": [ "EGG_GROUP_FIELD", "EGG_GROUP_WATER_2" ],
-    "abilities": [ "ABILITY_WATER_VEIL", "ABILITY_OBLIVIOUS" ],
+    "abilities": [ "ABILITY_WATER_VEIL", "ABILITY_UNAWARE" ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_BLUE",
     "flip_sprite": false,

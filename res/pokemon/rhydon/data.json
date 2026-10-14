@@ -1,11 +1,11 @@
 {
     "base_stats": {
-        "hp": 105,
-        "attack": 130,
-        "defense": 120,
+        "hp": 108,
+        "attack": 133,
+        "defense": 123,
         "speed": 40,
         "special_attack": 45,
-        "special_defense": 45
+        "special_defense": 55
     },
     "types": [ "TYPE_GROUND", "TYPE_ROCK" ],
     "catch_rate": 60,

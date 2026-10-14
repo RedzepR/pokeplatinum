@@ -2,9 +2,9 @@
     "base_stats": {
         "hp": 25,
         "attack": 35,
-        "defense": 70,
-        "speed": 45,
-        "special_attack": 95,
+        "defense": 71,
+        "speed": 49,
+        "special_attack": 96,
         "special_defense": 55
     },
     "types": [ "TYPE_ELECTRIC", "TYPE_STEEL" ],

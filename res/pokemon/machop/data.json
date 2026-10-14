@@ -3,9 +3,9 @@
         "hp": 70,
         "attack": 80,
         "defense": 50,
-        "speed": 35,
+        "speed": 38,
         "special_attack": 35,
-        "special_defense": 35
+        "special_defense": 36
     },
     "types": [ "TYPE_FIGHTING", "TYPE_FIGHTING" ],
     "catch_rate": 180,
@@ -27,7 +27,7 @@
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_MEDIUM_SLOW",
     "egg_groups": [ "EGG_GROUP_HUMAN_LIKE", "EGG_GROUP_HUMAN_LIKE" ],
-    "abilities": [ "ABILITY_GUTS", "ABILITY_NO_GUARD" ],
+    "abilities": [ "ABILITY_NO_GUARD", "ABILITY_GUTS" ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_GRAY",
     "flip_sprite": false,

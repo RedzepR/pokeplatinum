@@ -1,11 +1,11 @@
 {
     "base_stats": {
-        "hp": 66,
+        "hp": 78,
         "attack": 41,
-        "defense": 77,
+        "defense": 80,
         "speed": 23,
         "special_attack": 61,
-        "special_defense": 87
+        "special_defense": 90
     },
     "types": [ "TYPE_ROCK", "TYPE_GRASS" ],
     "catch_rate": 45,
@@ -27,7 +27,7 @@
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_ERRATIC",
     "egg_groups": [ "EGG_GROUP_WATER_3", "EGG_GROUP_WATER_3" ],
-    "abilities": [ "ABILITY_SUCTION_CUPS", "ABILITY_NONE" ],
+    "abilities": [ "ABILITY_SUCTION_CUPS", "ABILITY_SOLID_ROCK" ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_PURPLE",
     "flip_sprite": false,

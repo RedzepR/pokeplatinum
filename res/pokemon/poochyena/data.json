@@ -1,9 +1,9 @@
 {
     "base_stats": {
-        "hp": 35,
-        "attack": 55,
+        "hp": 37,
+        "attack": 62,
         "defense": 35,
-        "speed": 35,
+        "speed": 40,
         "special_attack": 30,
         "special_defense": 30
     },
@@ -27,7 +27,7 @@
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_MEDIUM_FAST",
     "egg_groups": [ "EGG_GROUP_FIELD", "EGG_GROUP_FIELD" ],
-    "abilities": [ "ABILITY_RUN_AWAY", "ABILITY_QUICK_FEET" ],
+    "abilities": [ "ABILITY_RUN_AWAY", "ABILITY_STRONG_JAW" ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_GRAY",
     "flip_sprite": false,

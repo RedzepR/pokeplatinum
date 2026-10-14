@@ -1,11 +1,11 @@
 {
     "base_stats": {
-        "hp": 76,
+        "hp": 82,
         "attack": 48,
-        "defense": 48,
+        "defense": 51,
         "speed": 34,
-        "special_attack": 57,
-        "special_defense": 62
+        "special_attack": 60,
+        "special_defense": 65
     },
     "types": [ "TYPE_WATER", "TYPE_WATER" ],
     "catch_rate": 190,
@@ -27,7 +27,7 @@
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_MEDIUM_FAST",
     "egg_groups": [ "EGG_GROUP_WATER_1", "EGG_GROUP_AMORPHOUS" ],
-    "abilities": [ "ABILITY_STICKY_HOLD", "ABILITY_STORM_DRAIN" ],
+    "abilities": [ "ABILITY_UNAWARE", "ABILITY_STORM_DRAIN" ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_PURPLE",
     "flip_sprite": false,

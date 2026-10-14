@@ -7,7 +7,7 @@
         "special_attack": 105,
         "special_defense": 60
     },
-    "types": [ "TYPE_ELECTRIC", "TYPE_ELECTRIC" ],
+    "types": [ "TYPE_ELECTRIC", "TYPE_FIRE" ],
     "catch_rate": 45,
     "base_exp_reward": 168,
     "ev_yields": {

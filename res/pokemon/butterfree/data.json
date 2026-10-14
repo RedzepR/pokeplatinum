@@ -1,13 +1,13 @@
 {
     "base_stats": {
-        "hp": 60,
+        "hp": 70,
         "attack": 45,
-        "defense": 50,
-        "speed": 70,
-        "special_attack": 90,
+        "defense": 65,
+        "speed": 80,
+        "special_attack": 100,
         "special_defense": 80
     },
-    "types": [ "TYPE_BUG", "TYPE_FLYING" ],
+    "types": [ "TYPE_BUG", "TYPE_PSYCHIC" ],
     "catch_rate": 45,
     "base_exp_reward": 160,
     "ev_yields": {
@@ -27,7 +27,7 @@
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_MEDIUM_FAST",
     "egg_groups": [ "EGG_GROUP_BUG", "EGG_GROUP_BUG" ],
-    "abilities": [ "ABILITY_COMPOUND_EYES", "ABILITY_NONE" ],
+    "abilities": [ "ABILITY_LEVITATE", "ABILITY_COMPOUND_EYES" ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_WHITE",
     "flip_sprite": false,

@@ -1,13 +1,13 @@
 {
     "base_stats": {
-        "hp": 60,
-        "attack": 90,
+        "hp": 70,
+        "attack": 105,
         "defense": 70,
         "speed": 40,
         "special_attack": 60,
-        "special_defense": 120
+        "special_defense": 130
     },
-    "types": [ "TYPE_NORMAL", "TYPE_NORMAL" ],
+    "types": [ "TYPE_NORMAL", "TYPE_GHOST" ],
     "catch_rate": 200,
     "base_exp_reward": 132,
     "ev_yields": {
@@ -27,7 +27,7 @@
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_MEDIUM_SLOW",
     "egg_groups": [ "EGG_GROUP_FIELD", "EGG_GROUP_FIELD" ],
-    "abilities": [ "ABILITY_COLOR_CHANGE", "ABILITY_NONE" ],
+    "abilities": [ "ABILITY_COLOR_CHANGE", "ABILITY_GLUTTONY" ],
     "safari_flee_rate": 120,
     "body_color": "MON_COLOR_GREEN",
     "flip_sprite": false,

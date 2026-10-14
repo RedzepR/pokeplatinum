@@ -1,9 +1,9 @@
 {
     "base_stats": {
-        "hp": 70,
+        "hp": 75,
         "attack": 120,
         "defense": 65,
-        "speed": 125,
+        "speed": 130,
         "special_attack": 45,
         "special_defense": 85
     },
@@ -27,7 +27,7 @@
     "base_friendship": 35,
     "exp_rate": "EXP_RATE_MEDIUM_SLOW",
     "egg_groups": [ "EGG_GROUP_FIELD", "EGG_GROUP_FIELD" ],
-    "abilities": [ "ABILITY_PRESSURE", "ABILITY_PRESSURE" ],
+    "abilities": [ "ABILITY_TECHNICIAN", "ABILITY_HUSTLE" ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_BLACK",
     "flip_sprite": false,

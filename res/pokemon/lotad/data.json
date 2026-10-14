@@ -1,10 +1,10 @@
 {
     "base_stats": {
-        "hp": 40,
+        "hp": 43,
         "attack": 30,
-        "defense": 30,
-        "speed": 30,
-        "special_attack": 40,
+        "defense": 31,
+        "speed": 33,
+        "special_attack": 44,
         "special_defense": 50
     },
     "types": [ "TYPE_WATER", "TYPE_GRASS" ],

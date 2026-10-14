@@ -1,9 +1,9 @@
 {
     "base_stats": {
-        "hp": 40,
-        "attack": 60,
+        "hp": 50,
+        "attack": 65,
         "defense": 40,
-        "speed": 30,
+        "speed": 38,
         "special_attack": 40,
         "special_defense": 40
     },
@@ -27,7 +27,7 @@
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_FAST",
     "egg_groups": [ "EGG_GROUP_BUG", "EGG_GROUP_BUG" ],
-    "abilities": [ "ABILITY_SWARM", "ABILITY_INSOMNIA" ],
+    "abilities": [ "ABILITY_TECHNICIAN", "ABILITY_POISON_POINT" ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_GREEN",
     "flip_sprite": false,

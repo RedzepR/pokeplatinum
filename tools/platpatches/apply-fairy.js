@@ -2,6 +2,7 @@
 
 const assert = require("node:assert/strict");
 const fs = require("node:fs");
+const path = require("node:path");
 const core = require("./src/core.js");
 const fairy = require("./src/patches/fairy-type.js")(core);
 
@@ -18,19 +19,48 @@ function validate(rom) {
         "Missing compiled Fairy chart");
     const personal = core.findFileByPath(rom, "poketool/personal/pl_personal.narc");
     const narc = rom.slice(personal.start, personal.end);
-    // Gen VI retypes available in Platinum, plus the restored test species.
-    // https://bulbapedia.bulbagarden.net/wiki/Fairy_(type)#Changed_types
-    for (const [species, type1, type2] of [
-        [35, 9, 9], [36, 9, 9], [39, 0, 9], [40, 0, 9],
-        [122, 14, 9], [173, 9, 9], [174, 0, 9], [175, 9, 9],
-        [176, 9, 2], [183, 11, 9], [184, 11, 9], [209, 9, 9],
-        [210, 9, 9], [280, 14, 9], [281, 14, 9], [282, 14, 9],
-        [298, 0, 9], [303, 8, 9], [439, 14, 9], [468, 9, 2],
-        [390, 10, 10],
-    ]) {
-        const member = core.narcMemberBytes(narc, species);
-        assert.deepEqual(Array.from(member.slice(6, 8)), [type1, type2],
-            `Incorrect personal-data types for species ${species}`);
+    // Verify source-driven data so intentional balance retypes remain valid.
+    const root = path.resolve(__dirname, "../..");
+    function enumValues(filename) {
+        const values = {};
+        let next = 0;
+        for (const raw of fs.readFileSync(path.join(root, filename), "utf8").trim().split(/\r?\n/)) {
+            const [name, alias] = raw.split("=").map(value => value.trim());
+            const value = alias ? values[alias] : next;
+            assert(Number.isInteger(value), `Unknown enum alias: ${raw}`);
+            values[name] = value;
+            next = value + 1;
+        }
+        return values;
+    }
+    const typeIds = enumValues("generated/pokemon_types.txt");
+    const abilityIds = enumValues("generated/abilities.txt");
+    const species = fs.readFileSync(path.join(root, "generated/species.txt"), "utf8").trim().split(/\r?\n/);
+    const entries = [];
+    for (let id = 1; id <= 493; id++) {
+        entries.push([id, species[id].replace(/^SPECIES_/, "").toLowerCase() + "/data.json"]);
+    }
+    const alternateForms = [
+        [496, "deoxys/attack"], [497, "deoxys/defense"], [498, "deoxys/speed"],
+        [499, "wormadam/sandy"], [500, "wormadam/trash"], [501, "giratina/origin"],
+        [502, "shaymin/sky"], [503, "rotom/heat"], [504, "rotom/wash"],
+        [505, "rotom/frost"], [506, "rotom/fan"], [507, "rotom/mow"],
+    ];
+    for (const [id, directory] of alternateForms) {
+        const [name, form] = directory.split("/");
+        entries.push([id, `${name}/forms/${form}/data.json`]);
+    }
+    for (const [id, filename] of entries) {
+        const data = JSON.parse(fs.readFileSync(path.join(root, "res/pokemon", filename), "utf8"));
+        const member = core.narcMemberBytes(narc, id);
+        const stats = data.base_stats;
+        assert.deepEqual(Array.from(member.slice(0, 6)),
+            [stats.hp, stats.attack, stats.defense, stats.speed, stats.special_attack, stats.special_defense],
+            `Incorrect personal-data stats: ${filename}`);
+        assert.deepEqual(Array.from(member.slice(6, 8)), data.types.map(type => typeIds[type]),
+            `Incorrect personal-data types: ${filename}`);
+        assert.deepEqual(Array.from(member.slice(22, 24)), data.abilities.map(ability => abilityIds[ability]),
+            `Incorrect personal-data abilities: ${filename}`);
     }
 }
 
@@ -52,7 +82,7 @@ function main() {
         }
     }
     for (const line of log) console.log(line);
-    console.log("Verified compiled Fairy chart, all 20 Fairy retypes, and pure Fire Chimchar.");
+    console.log("Verified compiled Fairy chart and source stats, types and abilities for all 505 ordinary species/form entries.");
 }
 
 try {

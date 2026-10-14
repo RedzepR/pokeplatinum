@@ -1,13 +1,13 @@
 {
     "base_stats": {
-        "hp": 65,
+        "hp": 70,
         "attack": 95,
         "defense": 57,
-        "speed": 93,
-        "special_attack": 100,
+        "speed": 98,
+        "special_attack": 105,
         "special_defense": 85
     },
-    "types": [ "TYPE_FIRE", "TYPE_FIRE" ],
+    "types": [ "TYPE_FIRE", "TYPE_POISON" ],
     "catch_rate": 45,
     "base_exp_reward": 167,
     "ev_yields": {
@@ -27,7 +27,7 @@
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_MEDIUM_FAST",
     "egg_groups": [ "EGG_GROUP_HUMAN_LIKE", "EGG_GROUP_HUMAN_LIKE" ],
-    "abilities": [ "ABILITY_FLAME_BODY", "ABILITY_NONE" ],
+    "abilities": [ "ABILITY_FLAME_BODY", "ABILITY_IRON_FIST" ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_RED",
     "flip_sprite": false,

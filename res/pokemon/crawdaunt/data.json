@@ -1,9 +1,9 @@
 {
     "base_stats": {
-        "hp": 63,
-        "attack": 120,
-        "defense": 85,
-        "speed": 55,
+        "hp": 73,
+        "attack": 125,
+        "defense": 100,
+        "speed": 65,
         "special_attack": 90,
         "special_defense": 55
     },
@@ -27,7 +27,7 @@
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_FLUCTUATING",
     "egg_groups": [ "EGG_GROUP_WATER_1", "EGG_GROUP_WATER_3" ],
-    "abilities": [ "ABILITY_HYPER_CUTTER", "ABILITY_SHELL_ARMOR" ],
+    "abilities": [ "ABILITY_ADAPTABILITY", "ABILITY_SHELL_ARMOR" ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_RED",
     "flip_sprite": false,

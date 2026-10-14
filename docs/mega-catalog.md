@@ -7,6 +7,8 @@
 [Parental Bond, Sharpness, Contrary and Aura Guard](parental-sharpness-contrary-aura.md). Each has
 its matching stone, front/back sprites, base stats, types, weight and ability.
 The battle button and trainer auto-evolution rules are shared across forms.
+The current types, stats and abilities include the approved balance proposal in
+`exports/pokemon-data-proposed.json`; the table below reflects those overrides.
 Mega Victreebel uses [Regenerator](regenerator.md) instead of its source ability,
 Innards Out, at the user’s request.
 
@@ -17,33 +19,33 @@ Innards Out, at the user’s request.
 | Mega Venusaur | Thick Fat | Grass/Poison | Venusaurite (118) | 80/100/123/122/120/80 |
 | Mega Charizard X | Tough Claws | Fire/Dragon | Charizardite X (116) | 78/130/111/130/85/100 |
 | Mega Charizard Y | Drought | Fire/Flying | Charizardite Y (117) | 78/104/78/159/115/100 |
-| Mega Blastoise | Mega Launcher | Water | Blastoisinite (489) | 79/103/120/135/115/78 |
+| Mega Blastoise | Mega Launcher | Water/Steel | Blastoisinite (489) | 79/103/120/135/115/78 |
 | Mega Beedrill | Adaptability | Bug/Poison | Beedrillite (119) | 65/150/40/15/80/145 |
-| Mega Pidgeot | No Guard | Normal/Flying | Pidgeotite (120) | 83/80/80/135/80/121 |
+| Mega Pidgeot | No Guard | Ice/Flying | Pidgeotite (120) | 83/80/80/135/80/121 |
 | Mega Raichu X | Sheer Force | Electric | Raichunite X (493) | 60/135/95/90/95/110 |
 | Mega Raichu Y | No Guard | Electric | Raichunite Y (121) | 60/100/55/160/80/130 |
 | Mega Clefable | Magic Bounce | Fairy/Flying | Clefablite (496) | 95/80/93/135/110/70 |
-| Mega Alakazam | Trace | Psychic | Alakazite (122) | 55/50/65/175/105/150 |
-| Mega Victreebel | Regenerator (custom) | Grass/Poison | Victreebelite (506) | 80/125/85/135/95/70 |
+| Mega Alakazam | Adaptability | Psychic | Alakazite (122) | 65/50/65/175/105/150 |
+| Mega Victreebel | Regenerator | Grass/Poison | Victreebelite (506) | 80/125/85/135/95/70 |
 | Mega Slowbro | Shell Armor | Water/Psychic | Slowbronite (123) | 95/75/180/130/80/30 |
 | Mega Gengar | Shadow Tag | Ghost/Poison | Gengarite (124) | 60/65/80/170/95/130 |
-| Mega Kangaskhan | Parental Bond | Normal | Kangaskhanite (502) | 105/125/100/60/100/100 |
+| Mega Kangaskhan | Parental Bond | Normal/Fighting | Kangaskhanite (502) | 105/125/100/60/100/100 |
 | Mega Starmie | Huge Power | Water/Psychic | Starminite (125) | 60/100/105/130/105/120 |
 | Mega Pinsir | Aerilate | Bug/Flying | Pinsirite (483) | 65/155/120/65/90/105 |
-| Mega Gyarados | Mold Breaker | Water/Dark | Gyaradosite (126) | 95/155/109/70/130/81 |
-| Mega Aerodactyl | Tough Claws | Rock/Flying | Aerodactylite (127) | 80/135/85/70/95/150 |
+| Mega Gyarados | Dragonize | Water/Dragon | Gyaradosite (126) | 95/155/109/70/130/81 |
+| Mega Aerodactyl | Tough Claws | Rock/Dragon | Aerodactylite (127) | 80/135/85/70/95/150 |
 | Mega Dragonite | Multiscale | Dragon/Flying | Dragoninite (490) | 91/124/115/145/125/100 |
-| Mega Mewtwo X | Steadfast | Psychic/Fighting | Mewtwonite X (128) | 106/190/100/154/100/130 |
-| Mega Mewtwo Y | Insomnia | Psychic | Mewtwonite Y (129) | 106/150/70/194/120/140 |
+| Mega Mewtwo X | Aura Guard | Psychic/Fighting | Mewtwonite X (128) | 106/190/100/154/100/130 |
+| Mega Mewtwo Y | Adaptability | Psychic | Mewtwonite Y (129) | 106/150/70/194/120/140 |
 | Mega Meganium | Drought | Grass/Fairy | Meganiumite (494) | 80/92/115/143/115/80 |
 | Mega Feraligatr | Dragonize | Water/Dragon | Feraligite (484) | 85/160/125/89/93/78 |
-| Mega Ampharos | Mold Breaker | Electric/Dragon | Ampharosite (130) | 90/95/105/165/110/45 |
-| Mega Steelix | Sand Force | Steel/Ground | Steelixite (497) | 75/125/230/55/95/30 |
+| Mega Ampharos | Thick Fat | Electric/Dragon | Ampharosite (130) | 90/95/105/165/110/45 |
+| Mega Steelix | Sheer Force | Steel/Dragon | Steelixite (497) | 75/125/230/55/95/30 |
 | Mega Scizor | Technician | Bug/Steel | Scizorite (131) | 70/150/140/65/100/75 |
 | Mega Heracross | Skill Link | Bug/Fighting | Heracronite (132) | 80/185/115/40/105/75 |
 | Mega Skarmory | Multiscale | Steel/Flying | Skarmorite (495) | 65/140/110/40/100/110 |
 | Mega Houndoom | Solar Power | Dark/Fire | Houndoominite (133) | 75/90/90/140/90/115 |
-| Mega Tyranitar | Sand Stream | Rock/Dark | Tyranitarite (134) | 100/164/150/95/120/71 |
+| Mega Tyranitar | Solid Rock | Rock/Dark | Tyranitarite (134) | 100/164/150/95/120/71 |
 | Mega Sceptile | Lightning Rod | Grass/Dragon | Sceptilite (468) | 70/110/75/145/85/145 |
 | Mega Blaziken | Speed Boost | Fire/Fighting | Blazikenite (469) | 80/160/80/130/80/100 |
 | Mega Swampert | Swift Swim | Water/Ground | Swampertite (470) | 100/150/110/95/110/70 |
@@ -52,27 +54,27 @@ Innards Out, at the user’s request.
 | Mega Mawile | Huge Power | Steel/Fairy | Mawilite (471) | 50/105/125/55/95/50 |
 | Mega Aggron | Filter | Steel | Aggronite (472) | 70/140/230/60/80/50 |
 | Mega Medicham | Pure Power | Fighting/Psychic | Medichamite (473) | 60/100/85/80/85/100 |
-| Mega Manectric | Intimidate | Electric | Manectite (115) | 70/75/80/135/80/135 |
+| Mega Manectric | Intimidate | Electric/Fire | Manectite (115) | 70/75/80/135/80/135 |
 | Mega Sharpedo | Strong Jaw | Water/Dark | Sharpedonite (491) | 70/140/70/110/65/105 |
 | Mega Camerupt | Sheer Force | Fire/Ground | Cameruptite (492) | 70/120/100/145/105/20 |
 | Mega Altaria | Pixilate | Dragon/Fairy | Altarianite (486) | 75/110/110/110/105/80 |
-| Mega Banette | Prankster | Ghost | Banettite (499) | 64/165/75/93/83/75 |
+| Mega Banette | Prankster | Ghost/Normal | Banettite (499) | 64/165/75/93/83/75 |
 | Mega Chimecho | Levitate | Psychic/Steel | Chimechite (474) | 75/50/110/135/120/65 |
-| Mega Absol | Magic Bounce | Dark | Absolite (500) | 65/150/60/115/60/115 |
+| Mega Absol | Magic Bounce | Dark/Fairy | Absolite (500) | 65/150/60/115/60/115 |
 | Mega Absol Z | Sharpness | Dark/Ghost | Absolite Z (503) | 65/154/60/75/60/151 |
-| Mega Glalie | Refrigerate | Ice | Glalitite (487) | 80/120/80/120/80/100 |
+| Mega Glalie | Refrigerate | Ice/Dark | Glalitite (487) | 80/120/80/120/80/100 |
 | Mega Salamence | Aerilate | Dragon/Flying | Salamencite (488) | 95/145/130/120/90/120 |
-| Mega Metagross | Tough Claws | Steel/Psychic | Metagrossite (475) | 80/145/150/105/110/110 |
+| Mega Metagross | Levitate | Steel/Psychic | Metagrossite (475) | 80/145/150/105/110/110 |
 | Mega Latias | Levitate | Dragon/Psychic | Latiasite (476) | 80/100/120/140/150/110 |
 | Mega Latios | Levitate | Dragon/Psychic | Latiosite (477) | 80/130/100/160/120/110 |
 | Mega Staraptor | Contrary | Fighting/Flying | Staraptite (504) | 85/140/100/60/90/110 |
 | Mega Lopunny | Scrappy | Normal/Fighting | Lopunnite (478) | 65/136/94/54/96/135 |
+| Mega Garchomp | Tough Claws | Dragon/Ground | Garchompite (501) | 108/170/115/120/95/92 |
 | Mega Garchomp Z | Levitate | Dragon | Garchompite Z (479) | 108/130/85/141/85/151 |
-| Mega Garchomp | Sand Force | Dragon/Ground | Garchompite (501) | 108/170/115/120/95/92 |
 | Mega Lucario | Adaptability | Fighting/Steel | Lucarionite (113) | 70/145/88/140/70/112 |
 | Mega Lucario Z | Aura Guard | Fighting/Steel | Lucarionite Z (505) | 70/100/70/164/70/151 |
-| Mega Abomasnow | Snow Warning | Grass/Ice | Abomasite (480) | 90/132/105/132/105/30 |
-| Mega Gallade | Inner Focus | Psychic/Fighting | Galladite (481) | 68/165/95/65/115/110 |
+| Mega Abomasnow | Heatproof | Grass/Ice | Abomasite (480) | 90/132/105/132/105/30 |
+| Mega Gallade | Sharpness | Psychic/Fighting | Galladite (481) | 68/165/95/65/115/110 |
 | Mega Froslass | Snow Warning | Ice/Ghost | Froslassite (482) | 70/80/70/140/100/120 |
 
 ## Excluded forms

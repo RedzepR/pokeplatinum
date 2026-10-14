@@ -2,10 +2,10 @@
     "base_stats": {
         "hp": 65,
         "attack": 50,
-        "defense": 35,
-        "speed": 95,
+        "defense": 55,
+        "speed": 100,
         "special_attack": 115,
-        "special_defense": 95
+        "special_defense": 105
     },
     "types": [ "TYPE_ICE", "TYPE_PSYCHIC" ],
     "catch_rate": 45,
@@ -27,7 +27,7 @@
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_MEDIUM_FAST",
     "egg_groups": [ "EGG_GROUP_HUMAN_LIKE", "EGG_GROUP_HUMAN_LIKE" ],
-    "abilities": [ "ABILITY_OBLIVIOUS", "ABILITY_FOREWARN" ],
+    "abilities": [ "ABILITY_DRY_SKIN", "ABILITY_UNAWARE" ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_RED",
     "flip_sprite": false,

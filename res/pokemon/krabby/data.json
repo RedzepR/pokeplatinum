@@ -1,13 +1,13 @@
 {
     "base_stats": {
-        "hp": 30,
+        "hp": 35,
         "attack": 105,
         "defense": 90,
-        "speed": 50,
+        "speed": 53,
         "special_attack": 25,
-        "special_defense": 25
+        "special_defense": 28
     },
-    "types": [ "TYPE_WATER", "TYPE_WATER" ],
+    "types": [ "TYPE_WATER", "TYPE_GROUND" ],
     "catch_rate": 225,
     "base_exp_reward": 115,
     "ev_yields": {
@@ -27,7 +27,7 @@
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_MEDIUM_FAST",
     "egg_groups": [ "EGG_GROUP_WATER_3", "EGG_GROUP_WATER_3" ],
-    "abilities": [ "ABILITY_HYPER_CUTTER", "ABILITY_SHELL_ARMOR" ],
+    "abilities": [ "ABILITY_SHEER_FORCE", "ABILITY_SHELL_ARMOR" ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_RED",
     "flip_sprite": false,

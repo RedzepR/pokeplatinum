@@ -1,13 +1,13 @@
 {
     "base_stats": {
-        "hp": 70,
-        "attack": 90,
+        "hp": 85,
+        "attack": 110,
         "defense": 110,
         "speed": 95,
         "special_attack": 60,
         "special_defense": 75
     },
-    "types": [ "TYPE_POISON", "TYPE_DARK" ],
+    "types": [ "TYPE_BUG", "TYPE_DARK" ],
     "catch_rate": 45,
     "base_exp_reward": 204,
     "ev_yields": {

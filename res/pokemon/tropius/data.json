@@ -1,13 +1,13 @@
 {
     "base_stats": {
-        "hp": 99,
+        "hp": 124,
         "attack": 68,
         "defense": 83,
-        "speed": 51,
-        "special_attack": 72,
+        "speed": 61,
+        "special_attack": 92,
         "special_defense": 87
     },
-    "types": [ "TYPE_GRASS", "TYPE_FLYING" ],
+    "types": [ "TYPE_GRASS", "TYPE_DRAGON" ],
     "catch_rate": 200,
     "base_exp_reward": 169,
     "ev_yields": {
@@ -27,7 +27,7 @@
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_SLOW",
     "egg_groups": [ "EGG_GROUP_MONSTER", "EGG_GROUP_GRASS" ],
-    "abilities": [ "ABILITY_CHLOROPHYLL", "ABILITY_SOLAR_POWER" ],
+    "abilities": [ "ABILITY_THICK_FAT", "ABILITY_SOLAR_POWER" ],
     "safari_flee_rate": 60,
     "body_color": "MON_COLOR_GREEN",
     "flip_sprite": false,

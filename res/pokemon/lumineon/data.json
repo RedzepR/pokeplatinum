@@ -1,13 +1,13 @@
 {
     "base_stats": {
-        "hp": 69,
+        "hp": 89,
         "attack": 69,
-        "defense": 76,
+        "defense": 96,
         "speed": 91,
         "special_attack": 69,
-        "special_defense": 86
+        "special_defense": 96
     },
-    "types": [ "TYPE_WATER", "TYPE_WATER" ],
+    "types": [ "TYPE_WATER", "TYPE_ELECTRIC" ],
     "catch_rate": 75,
     "base_exp_reward": 156,
     "ev_yields": {

@@ -7,7 +7,7 @@
         "special_attack": 30,
         "special_defense": 45
     },
-    "types": [ "TYPE_ROCK", "TYPE_GROUND" ],
+    "types": [ "TYPE_ROCK", "TYPE_DRAGON" ],
     "catch_rate": 45,
     "base_exp_reward": 108,
     "ev_yields": {

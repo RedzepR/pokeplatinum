@@ -1,11 +1,11 @@
 {
     "base_stats": {
-        "hp": 60,
+        "hp": 85,
         "attack": 70,
-        "defense": 105,
+        "defense": 110,
         "speed": 75,
-        "special_attack": 70,
-        "special_defense": 120
+        "special_attack": 80,
+        "special_defense": 125
     },
     "types": [ "TYPE_GROUND", "TYPE_PSYCHIC" ],
     "catch_rate": 90,
@@ -27,7 +27,7 @@
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_MEDIUM_FAST",
     "egg_groups": [ "EGG_GROUP_MINERAL", "EGG_GROUP_MINERAL" ],
-    "abilities": [ "ABILITY_LEVITATE", "ABILITY_NONE" ],
+    "abilities": [ "ABILITY_LEVITATE", "ABILITY_SAND_STREAM" ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_BLACK",
     "flip_sprite": false,

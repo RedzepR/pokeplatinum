@@ -2,10 +2,10 @@
     "base_stats": {
         "hp": 40,
         "attack": 30,
-        "defense": 32,
-        "speed": 65,
-        "special_attack": 50,
-        "special_defense": 52
+        "defense": 37,
+        "speed": 70,
+        "special_attack": 53,
+        "special_defense": 62
     },
     "types": [ "TYPE_BUG", "TYPE_WATER" ],
     "catch_rate": 200,
@@ -27,7 +27,7 @@
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_MEDIUM_FAST",
     "egg_groups": [ "EGG_GROUP_WATER_1", "EGG_GROUP_BUG" ],
-    "abilities": [ "ABILITY_SWIFT_SWIM", "ABILITY_NONE" ],
+    "abilities": [ "ABILITY_SWIFT_SWIM", "ABILITY_SWIFT_SWIM" ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_BLUE",
     "flip_sprite": false,

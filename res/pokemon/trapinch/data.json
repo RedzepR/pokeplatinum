@@ -1,13 +1,13 @@
 {
     "base_stats": {
         "hp": 45,
-        "attack": 100,
+        "attack": 109,
         "defense": 45,
-        "speed": 10,
-        "special_attack": 45,
+        "speed": 14,
+        "special_attack": 52,
         "special_defense": 45
     },
-    "types": [ "TYPE_GROUND", "TYPE_GROUND" ],
+    "types": [ "TYPE_GROUND", "TYPE_BUG" ],
     "catch_rate": 255,
     "base_exp_reward": 73,
     "ev_yields": {
@@ -27,7 +27,7 @@
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_MEDIUM_SLOW",
     "egg_groups": [ "EGG_GROUP_BUG", "EGG_GROUP_BUG" ],
-    "abilities": [ "ABILITY_HYPER_CUTTER", "ABILITY_ARENA_TRAP" ],
+    "abilities": [ "ABILITY_TINTED_LENS", "ABILITY_ARENA_TRAP" ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_BROWN",
     "flip_sprite": false,

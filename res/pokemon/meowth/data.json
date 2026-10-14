@@ -1,13 +1,13 @@
 {
     "base_stats": {
         "hp": 40,
-        "attack": 45,
-        "defense": 35,
+        "attack": 49,
+        "defense": 38,
         "speed": 90,
-        "special_attack": 40,
-        "special_defense": 40
+        "special_attack": 44,
+        "special_defense": 43
     },
-    "types": [ "TYPE_NORMAL", "TYPE_NORMAL" ],
+    "types": [ "TYPE_NORMAL", "TYPE_DARK" ],
     "catch_rate": 255,
     "base_exp_reward": 69,
     "ev_yields": {
@@ -27,7 +27,7 @@
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_MEDIUM_FAST",
     "egg_groups": [ "EGG_GROUP_FIELD", "EGG_GROUP_FIELD" ],
-    "abilities": [ "ABILITY_PICKUP", "ABILITY_TECHNICIAN" ],
+    "abilities": [ "ABILITY_TECHNICIAN", "ABILITY_PICKUP" ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_YELLOW",
     "flip_sprite": false,

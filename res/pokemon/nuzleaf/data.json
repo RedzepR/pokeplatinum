@@ -1,11 +1,11 @@
 {
     "base_stats": {
         "hp": 70,
-        "attack": 70,
+        "attack": 75,
         "defense": 40,
-        "speed": 60,
-        "special_attack": 60,
-        "special_defense": 40
+        "speed": 65,
+        "special_attack": 65,
+        "special_defense": 43
     },
     "types": [ "TYPE_GRASS", "TYPE_DARK" ],
     "catch_rate": 120,
@@ -27,7 +27,7 @@
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_MEDIUM_SLOW",
     "egg_groups": [ "EGG_GROUP_FIELD", "EGG_GROUP_GRASS" ],
-    "abilities": [ "ABILITY_CHLOROPHYLL", "ABILITY_EARLY_BIRD" ],
+    "abilities": [ "ABILITY_CHLOROPHYLL", "ABILITY_TECHNICIAN" ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_BROWN",
     "flip_sprite": false,

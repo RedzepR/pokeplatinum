@@ -1,11 +1,11 @@
 {
     "base_stats": {
-        "hp": 70,
+        "hp": 85,
         "attack": 43,
-        "defense": 53,
+        "defense": 58,
         "speed": 40,
         "special_attack": 43,
-        "special_defense": 53
+        "special_defense": 58
     },
     "types": [ "TYPE_POISON", "TYPE_POISON" ],
     "catch_rate": 225,
@@ -27,7 +27,7 @@
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_FLUCTUATING",
     "egg_groups": [ "EGG_GROUP_AMORPHOUS", "EGG_GROUP_AMORPHOUS" ],
-    "abilities": [ "ABILITY_LIQUID_OOZE", "ABILITY_STICKY_HOLD" ],
+    "abilities": [ "ABILITY_GLUTTONY", "ABILITY_REGENERATOR" ],
     "safari_flee_rate": 120,
     "body_color": "MON_COLOR_GREEN",
     "flip_sprite": false,

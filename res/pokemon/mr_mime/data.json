@@ -1,10 +1,10 @@
 {
     "base_stats": {
-        "hp": 40,
-        "attack": 45,
-        "defense": 65,
+        "hp": 80,
+        "attack": 65,
+        "defense": 75,
         "speed": 90,
-        "special_attack": 100,
+        "special_attack": 110,
         "special_defense": 120
     },
     "types": [ "TYPE_PSYCHIC", "TYPE_FAIRY" ],
@@ -27,7 +27,7 @@
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_MEDIUM_FAST",
     "egg_groups": [ "EGG_GROUP_HUMAN_LIKE", "EGG_GROUP_HUMAN_LIKE" ],
-    "abilities": [ "ABILITY_SOUNDPROOF", "ABILITY_FILTER" ],
+    "abilities": [ "ABILITY_TECHNICIAN", "ABILITY_FILTER" ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_PINK",
     "flip_sprite": false,

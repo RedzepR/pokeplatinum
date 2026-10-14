@@ -1,13 +1,13 @@
 {
     "base_stats": {
-        "hp": 72,
-        "attack": 60,
-        "defense": 30,
+        "hp": 80,
+        "attack": 63,
+        "defense": 35,
         "speed": 25,
         "special_attack": 20,
-        "special_defense": 30
+        "special_defense": 43
     },
-    "types": [ "TYPE_FIGHTING", "TYPE_FIGHTING" ],
+    "types": [ "TYPE_FIGHTING", "TYPE_NORMAL" ],
     "catch_rate": 180,
     "base_exp_reward": 87,
     "ev_yields": {

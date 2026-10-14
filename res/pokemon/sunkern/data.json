@@ -1,10 +1,10 @@
 {
     "base_stats": {
-        "hp": 30,
+        "hp": 40,
         "attack": 30,
         "defense": 30,
-        "speed": 30,
-        "special_attack": 30,
+        "speed": 43,
+        "special_attack": 33,
         "special_defense": 30
     },
     "types": [ "TYPE_GRASS", "TYPE_GRASS" ],

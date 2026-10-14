@@ -1,10 +1,10 @@
 {
     "base_stats": {
-        "hp": 64,
+        "hp": 65,
         "attack": 51,
-        "defense": 23,
-        "speed": 28,
-        "special_attack": 51,
+        "defense": 25,
+        "speed": 31,
+        "special_attack": 53,
         "special_defense": 23
     },
     "types": [ "TYPE_NORMAL", "TYPE_NORMAL" ],
@@ -27,7 +27,7 @@
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_MEDIUM_SLOW",
     "egg_groups": [ "EGG_GROUP_MONSTER", "EGG_GROUP_FIELD" ],
-    "abilities": [ "ABILITY_SOUNDPROOF", "ABILITY_NONE" ],
+    "abilities": [ "ABILITY_NO_GUARD", "ABILITY_SOUNDPROOF" ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_PINK",
     "flip_sprite": false,

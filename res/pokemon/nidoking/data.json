@@ -1,11 +1,11 @@
 {
     "base_stats": {
-        "hp": 81,
-        "attack": 102,
-        "defense": 77,
-        "speed": 85,
-        "special_attack": 85,
-        "special_defense": 75
+        "hp": 84,
+        "attack": 105,
+        "defense": 80,
+        "speed": 88,
+        "special_attack": 88,
+        "special_defense": 78
     },
     "types": [ "TYPE_POISON", "TYPE_GROUND" ],
     "catch_rate": 45,
@@ -27,7 +27,7 @@
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_MEDIUM_SLOW",
     "egg_groups": [ "EGG_GROUP_MONSTER", "EGG_GROUP_FIELD" ],
-    "abilities": [ "ABILITY_POISON_POINT", "ABILITY_RIVALRY" ],
+    "abilities": [ "ABILITY_SHEER_FORCE", "ABILITY_POISON_POINT" ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_PURPLE",
     "flip_sprite": false,

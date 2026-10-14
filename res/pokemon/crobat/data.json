@@ -1,10 +1,10 @@
 {
     "base_stats": {
         "hp": 85,
-        "attack": 90,
+        "attack": 95,
         "defense": 80,
         "speed": 130,
-        "special_attack": 70,
+        "special_attack": 75,
         "special_defense": 80
     },
     "types": [ "TYPE_POISON", "TYPE_FLYING" ],
@@ -27,7 +27,7 @@
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_MEDIUM_FAST",
     "egg_groups": [ "EGG_GROUP_FLYING", "EGG_GROUP_FLYING" ],
-    "abilities": [ "ABILITY_INNER_FOCUS", "ABILITY_NONE" ],
+    "abilities": [ "ABILITY_INTIMIDATE", "ABILITY_INNER_FOCUS" ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_PURPLE",
     "flip_sprite": false,

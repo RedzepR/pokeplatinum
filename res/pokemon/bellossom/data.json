@@ -1,13 +1,13 @@
 {
     "base_stats": {
-        "hp": 75,
+        "hp": 80,
         "attack": 80,
-        "defense": 95,
-        "speed": 50,
-        "special_attack": 90,
-        "special_defense": 100
+        "defense": 100,
+        "speed": 60,
+        "special_attack": 105,
+        "special_defense": 105
     },
-    "types": [ "TYPE_GRASS", "TYPE_GRASS" ],
+    "types": [ "TYPE_GRASS", "TYPE_FAIRY" ],
     "catch_rate": 45,
     "base_exp_reward": 184,
     "ev_yields": {
@@ -27,7 +27,7 @@
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_MEDIUM_SLOW",
     "egg_groups": [ "EGG_GROUP_GRASS", "EGG_GROUP_GRASS" ],
-    "abilities": [ "ABILITY_CHLOROPHYLL", "ABILITY_NONE" ],
+    "abilities": [ "ABILITY_CHLOROPHYLL", "ABILITY_PIXILATE" ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_GREEN",
     "flip_sprite": false,

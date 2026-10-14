@@ -1,11 +1,11 @@
 {
     "base_stats": {
-        "hp": 110,
+        "hp": 130,
         "attack": 80,
-        "defense": 90,
+        "defense": 100,
         "speed": 65,
-        "special_attack": 95,
-        "special_defense": 90
+        "special_attack": 100,
+        "special_defense": 100
     },
     "types": [ "TYPE_ICE", "TYPE_WATER" ],
     "catch_rate": 45,
@@ -27,7 +27,7 @@
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_MEDIUM_SLOW",
     "egg_groups": [ "EGG_GROUP_WATER_1", "EGG_GROUP_FIELD" ],
-    "abilities": [ "ABILITY_THICK_FAT", "ABILITY_ICE_BODY" ],
+    "abilities": [ "ABILITY_THICK_FAT", "ABILITY_SNOW_WARNING" ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_BLUE",
     "flip_sprite": false,

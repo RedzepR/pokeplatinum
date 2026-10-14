@@ -1,6 +1,6 @@
 {
     "base_stats": {
-        "hp": 190,
+        "hp": 225,
         "attack": 33,
         "defense": 58,
         "speed": 33,
@@ -27,7 +27,7 @@
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_MEDIUM_FAST",
     "egg_groups": [ "EGG_GROUP_AMORPHOUS", "EGG_GROUP_AMORPHOUS" ],
-    "abilities": [ "ABILITY_SHADOW_TAG", "ABILITY_NONE" ],
+    "abilities": [ "ABILITY_SHADOW_TAG", "ABILITY_UNAWARE" ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_BLUE",
     "flip_sprite": false,

@@ -1,13 +1,13 @@
 {
     "base_stats": {
         "hp": 80,
-        "attack": 100,
+        "attack": 125,
         "defense": 80,
-        "speed": 100,
-        "special_attack": 80,
+        "speed": 110,
+        "special_attack": 100,
         "special_defense": 80
     },
-    "types": [ "TYPE_GROUND", "TYPE_DRAGON" ],
+    "types": [ "TYPE_BUG", "TYPE_DRAGON" ],
     "catch_rate": 45,
     "base_exp_reward": 197,
     "ev_yields": {
@@ -27,7 +27,7 @@
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_MEDIUM_SLOW",
     "egg_groups": [ "EGG_GROUP_BUG", "EGG_GROUP_BUG" ],
-    "abilities": [ "ABILITY_LEVITATE", "ABILITY_LEVITATE" ],
+    "abilities": [ "ABILITY_TINTED_LENS", "ABILITY_LEVITATE" ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_GREEN",
     "flip_sprite": false,

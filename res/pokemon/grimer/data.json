@@ -1,13 +1,13 @@
 {
     "base_stats": {
         "hp": 80,
-        "attack": 80,
-        "defense": 50,
+        "attack": 86,
+        "defense": 53,
         "speed": 25,
         "special_attack": 40,
-        "special_defense": 50
+        "special_defense": 53
     },
-    "types": [ "TYPE_POISON", "TYPE_POISON" ],
+    "types": [ "TYPE_POISON", "TYPE_DARK" ],
     "catch_rate": 190,
     "base_exp_reward": 90,
     "ev_yields": {
@@ -27,7 +27,7 @@
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_MEDIUM_FAST",
     "egg_groups": [ "EGG_GROUP_AMORPHOUS", "EGG_GROUP_AMORPHOUS" ],
-    "abilities": [ "ABILITY_STENCH", "ABILITY_STICKY_HOLD" ],
+    "abilities": [ "ABILITY_POISON_POINT", "ABILITY_HUSTLE" ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_PURPLE",
     "flip_sprite": false,

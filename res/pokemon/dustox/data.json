@@ -1,11 +1,11 @@
 {
     "base_stats": {
-        "hp": 60,
+        "hp": 85,
         "attack": 50,
-        "defense": 70,
-        "speed": 65,
+        "defense": 80,
+        "speed": 75,
         "special_attack": 50,
-        "special_defense": 90
+        "special_defense": 110
     },
     "types": [ "TYPE_BUG", "TYPE_POISON" ],
     "catch_rate": 45,
@@ -27,7 +27,7 @@
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_MEDIUM_FAST",
     "egg_groups": [ "EGG_GROUP_BUG", "EGG_GROUP_BUG" ],
-    "abilities": [ "ABILITY_SHIELD_DUST", "ABILITY_NONE" ],
+    "abilities": [ "ABILITY_LEVITATE", "ABILITY_COMPOUND_EYES" ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_GREEN",
     "flip_sprite": false,

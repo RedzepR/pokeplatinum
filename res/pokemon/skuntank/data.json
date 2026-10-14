@@ -1,11 +1,11 @@
 {
     "base_stats": {
-        "hp": 103,
+        "hp": 113,
         "attack": 93,
         "defense": 67,
         "speed": 84,
-        "special_attack": 71,
-        "special_defense": 61
+        "special_attack": 91,
+        "special_defense": 81
     },
     "types": [ "TYPE_POISON", "TYPE_DARK" ],
     "catch_rate": 60,

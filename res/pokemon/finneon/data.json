@@ -1,11 +1,11 @@
 {
     "base_stats": {
-        "hp": 49,
+        "hp": 59,
         "attack": 49,
-        "defense": 56,
+        "defense": 66,
         "speed": 66,
         "special_attack": 49,
-        "special_defense": 61
+        "special_defense": 66
     },
     "types": [ "TYPE_WATER", "TYPE_WATER" ],
     "catch_rate": 190,

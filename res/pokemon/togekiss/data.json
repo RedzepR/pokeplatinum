@@ -1,9 +1,9 @@
 {
     "base_stats": {
-        "hp": 85,
+        "hp": 90,
         "attack": 50,
-        "defense": 95,
-        "speed": 80,
+        "defense": 100,
+        "speed": 85,
         "special_attack": 120,
         "special_defense": 115
     },
@@ -27,7 +27,7 @@
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_FAST",
     "egg_groups": [ "EGG_GROUP_FLYING", "EGG_GROUP_FAIRY" ],
-    "abilities": [ "ABILITY_HUSTLE", "ABILITY_SERENE_GRACE" ],
+    "abilities": [ "ABILITY_SERENE_GRACE", "ABILITY_SNIPER" ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_WHITE",
     "flip_sprite": true,

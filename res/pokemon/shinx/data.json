@@ -2,10 +2,10 @@
     "base_stats": {
         "hp": 45,
         "attack": 65,
-        "defense": 34,
-        "speed": 45,
+        "defense": 35,
+        "speed": 48,
         "special_attack": 40,
-        "special_defense": 34
+        "special_defense": 35
     },
     "types": [ "TYPE_ELECTRIC", "TYPE_ELECTRIC" ],
     "catch_rate": 235,

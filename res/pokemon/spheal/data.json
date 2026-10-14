@@ -1,11 +1,11 @@
 {
     "base_stats": {
-        "hp": 70,
+        "hp": 76,
         "attack": 40,
-        "defense": 50,
+        "defense": 53,
         "speed": 25,
-        "special_attack": 55,
-        "special_defense": 50
+        "special_attack": 57,
+        "special_defense": 53
     },
     "types": [ "TYPE_ICE", "TYPE_WATER" ],
     "catch_rate": 255,

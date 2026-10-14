@@ -1,11 +1,11 @@
 {
     "base_stats": {
         "hp": 61,
-        "attack": 90,
-        "defense": 45,
+        "attack": 95,
+        "defense": 55,
         "speed": 160,
         "special_attack": 50,
-        "special_defense": 50
+        "special_defense": 60
     },
     "types": [ "TYPE_BUG", "TYPE_FLYING" ],
     "catch_rate": 120,
@@ -27,7 +27,7 @@
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_ERRATIC",
     "egg_groups": [ "EGG_GROUP_BUG", "EGG_GROUP_BUG" ],
-    "abilities": [ "ABILITY_SPEED_BOOST", "ABILITY_NONE" ],
+    "abilities": [ "ABILITY_SPEED_BOOST", "ABILITY_TINTED_LENS" ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_YELLOW",
     "flip_sprite": false,

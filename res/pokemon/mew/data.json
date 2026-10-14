@@ -27,7 +27,7 @@
     "base_friendship": 100,
     "exp_rate": "EXP_RATE_MEDIUM_SLOW",
     "egg_groups": [ "EGG_GROUP_UNDISCOVERED", "EGG_GROUP_UNDISCOVERED" ],
-    "abilities": [ "ABILITY_SYNCHRONIZE", "ABILITY_NONE" ],
+    "abilities": [ "ABILITY_ADAPTABILITY", "ABILITY_COLOR_CHANGE" ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_PINK",
     "flip_sprite": false,

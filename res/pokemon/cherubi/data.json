@@ -1,11 +1,11 @@
 {
     "base_stats": {
-        "hp": 45,
-        "attack": 35,
-        "defense": 45,
-        "speed": 35,
-        "special_attack": 62,
-        "special_defense": 53
+        "hp": 49,
+        "attack": 38,
+        "defense": 49,
+        "speed": 39,
+        "special_attack": 66,
+        "special_defense": 57
     },
     "types": [ "TYPE_GRASS", "TYPE_GRASS" ],
     "catch_rate": 190,
@@ -27,7 +27,7 @@
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_MEDIUM_FAST",
     "egg_groups": [ "EGG_GROUP_FAIRY", "EGG_GROUP_GRASS" ],
-    "abilities": [ "ABILITY_CHLOROPHYLL", "ABILITY_NONE" ],
+    "abilities": [ "ABILITY_CHLOROPHYLL", "ABILITY_CHLOROPHYLL" ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_PINK",
     "flip_sprite": false,

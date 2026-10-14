@@ -1,13 +1,13 @@
 {
     "base_stats": {
-        "hp": 65,
-        "attack": 83,
+        "hp": 70,
+        "attack": 88,
         "defense": 57,
-        "speed": 105,
+        "speed": 108,
         "special_attack": 95,
         "special_defense": 85
     },
-    "types": [ "TYPE_ELECTRIC", "TYPE_ELECTRIC" ],
+    "types": [ "TYPE_ELECTRIC", "TYPE_FIGHTING" ],
     "catch_rate": 45,
     "base_exp_reward": 156,
     "ev_yields": {
@@ -27,7 +27,7 @@
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_MEDIUM_FAST",
     "egg_groups": [ "EGG_GROUP_HUMAN_LIKE", "EGG_GROUP_HUMAN_LIKE" ],
-    "abilities": [ "ABILITY_STATIC", "ABILITY_NONE" ],
+    "abilities": [ "ABILITY_MOTOR_DRIVE", "ABILITY_IRON_FIST" ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_YELLOW",
     "flip_sprite": true,

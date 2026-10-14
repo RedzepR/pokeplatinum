@@ -38,7 +38,8 @@
       "eligible": true,
       "species_name": "Manectric",
       "types": [
-        "Electric"
+        "Electric",
+        "Fire"
       ],
       "stats": {
         "hp": 70,
@@ -187,7 +188,7 @@
       "eligible": true,
       "species_name": "Pidgeot",
       "types": [
-        "Normal",
+        "Ice",
         "Flying"
       ],
       "stats": {
@@ -242,14 +243,14 @@
       "key": "alakazammega",
       "species": 65,
       "name": "Alakazam-Mega",
-      "ability": "Trace",
+      "ability": "Adaptability",
       "eligible": true,
       "species_name": "Alakazam",
       "types": [
         "Psychic"
       ],
       "stats": {
-        "hp": 55,
+        "hp": 65,
         "atk": 50,
         "def": 65,
         "spa": 175,
@@ -259,13 +260,15 @@
       "weight": 480,
       "stone": "Alakazite",
       "item_key": "alakazite",
-      "ability_key": "ABILITY_TRACE",
+      "ability_key": "ABILITY_ADAPTABILITY",
       "species_key": "SPECIES_ALAKAZAM",
       "asset": "mega_alakazam",
       "form": 1,
       "item_id": 122,
       "sprite_index": 502,
-      "directory": "alakazam/forms/mega"
+      "directory": "alakazam/forms/mega",
+      "source_ability": "Trace",
+      "ability_override_reason": "User-approved balance redesign in exports/pokemon-data-proposed.json"
     },
     {
       "key": "slowbromega",
@@ -361,12 +364,12 @@
       "key": "gyaradosmega",
       "species": 130,
       "name": "Gyarados-Mega",
-      "ability": "Mold Breaker",
+      "ability": "Dragonize",
       "eligible": true,
       "species_name": "Gyarados",
       "types": [
         "Water",
-        "Dark"
+        "Dragon"
       ],
       "stats": {
         "hp": 95,
@@ -379,13 +382,15 @@
       "weight": 3050,
       "stone": "Gyaradosite",
       "item_key": "gyaradosite",
-      "ability_key": "ABILITY_MOLD_BREAKER",
+      "ability_key": "ABILITY_DRAGONIZE",
       "species_key": "SPECIES_GYARADOS",
       "asset": "mega_gyarados",
       "form": 1,
       "item_id": 126,
       "sprite_index": 506,
-      "directory": "gyarados/forms/mega"
+      "directory": "gyarados/forms/mega",
+      "source_ability": "Mold Breaker",
+      "ability_override_reason": "User-approved balance redesign in exports/pokemon-data-proposed.json"
     },
     {
       "key": "aerodactylmega",
@@ -396,7 +401,7 @@
       "species_name": "Aerodactyl",
       "types": [
         "Rock",
-        "Flying"
+        "Dragon"
       ],
       "stats": {
         "hp": 80,
@@ -421,7 +426,7 @@
       "key": "mewtwomegax",
       "species": 150,
       "name": "Mewtwo-Mega-X",
-      "ability": "Steadfast",
+      "ability": "Aura Guard",
       "eligible": true,
       "species_name": "Mewtwo",
       "types": [
@@ -439,19 +444,21 @@
       "weight": 1270,
       "stone": "Mewtwonite X",
       "item_key": "mewtwonite_x",
-      "ability_key": "ABILITY_STEADFAST",
+      "ability_key": "ABILITY_AURA_GUARD",
       "species_key": "SPECIES_MEWTWO",
       "asset": "mega_mewtwo_x",
       "form": 1,
       "item_id": 128,
       "sprite_index": 508,
-      "directory": "mewtwo/forms/mega_x"
+      "directory": "mewtwo/forms/mega_x",
+      "source_ability": "Steadfast",
+      "ability_override_reason": "User-approved balance redesign in exports/pokemon-data-proposed.json"
     },
     {
       "key": "mewtwomegay",
       "species": 150,
       "name": "Mewtwo-Mega-Y",
-      "ability": "Insomnia",
+      "ability": "Adaptability",
       "eligible": true,
       "species_name": "Mewtwo",
       "types": [
@@ -468,19 +475,21 @@
       "weight": 330,
       "stone": "Mewtwonite Y",
       "item_key": "mewtwonite_y",
-      "ability_key": "ABILITY_INSOMNIA",
+      "ability_key": "ABILITY_ADAPTABILITY",
       "species_key": "SPECIES_MEWTWO",
       "asset": "mega_mewtwo_y",
       "form": 2,
       "item_id": 129,
       "sprite_index": 509,
-      "directory": "mewtwo/forms/mega_y"
+      "directory": "mewtwo/forms/mega_y",
+      "source_ability": "Insomnia",
+      "ability_override_reason": "User-approved balance redesign in exports/pokemon-data-proposed.json"
     },
     {
       "key": "ampharosmega",
       "species": 181,
       "name": "Ampharos-Mega",
-      "ability": "Mold Breaker",
+      "ability": "Thick Fat",
       "eligible": true,
       "species_name": "Ampharos",
       "types": [
@@ -498,13 +507,15 @@
       "weight": 615,
       "stone": "Ampharosite",
       "item_key": "ampharosite",
-      "ability_key": "ABILITY_MOLD_BREAKER",
+      "ability_key": "ABILITY_THICK_FAT",
       "species_key": "SPECIES_AMPHAROS",
       "asset": "mega_ampharos",
       "form": 1,
       "item_id": 130,
       "sprite_index": 510,
-      "directory": "ampharos/forms/mega"
+      "directory": "ampharos/forms/mega",
+      "source_ability": "Mold Breaker",
+      "ability_override_reason": "User-approved balance redesign in exports/pokemon-data-proposed.json"
     },
     {
       "key": "scizormega",
@@ -600,7 +611,7 @@
       "key": "tyranitarmega",
       "species": 248,
       "name": "Tyranitar-Mega",
-      "ability": "Sand Stream",
+      "ability": "Solid Rock",
       "eligible": true,
       "species_name": "Tyranitar",
       "types": [
@@ -618,13 +629,15 @@
       "weight": 2550,
       "stone": "Tyranitarite",
       "item_key": "tyranitarite",
-      "ability_key": "ABILITY_SAND_STREAM",
+      "ability_key": "ABILITY_SOLID_ROCK",
       "species_key": "SPECIES_TYRANITAR",
       "asset": "mega_tyranitar",
       "form": 1,
       "item_id": 134,
       "sprite_index": 514,
-      "directory": "tyranitar/forms/mega"
+      "directory": "tyranitar/forms/mega",
+      "source_ability": "Sand Stream",
+      "ability_override_reason": "User-approved balance redesign in exports/pokemon-data-proposed.json"
     },
     {
       "key": "sceptilemega",
@@ -839,7 +852,7 @@
       "key": "metagrossmega",
       "species": 376,
       "name": "Metagross-Mega",
-      "ability": "Tough Claws",
+      "ability": "Levitate",
       "eligible": true,
       "species_name": "Metagross",
       "types": [
@@ -857,13 +870,15 @@
       "weight": 9429,
       "stone": "Metagrossite",
       "item_key": "metagrossite",
-      "ability_key": "ABILITY_TOUGH_CLAWS",
+      "ability_key": "ABILITY_LEVITATE",
       "species_key": "SPECIES_METAGROSS",
       "asset": "mega_metagross",
       "form": 1,
       "item_id": 475,
       "sprite_index": 522,
-      "directory": "metagross/forms/mega"
+      "directory": "metagross/forms/mega",
+      "source_ability": "Tough Claws",
+      "ability_override_reason": "User-approved balance redesign in exports/pokemon-data-proposed.json"
     },
     {
       "key": "latiasmega",
@@ -988,7 +1003,7 @@
       "key": "abomasnowmega",
       "species": 460,
       "name": "Abomasnow-Mega",
-      "ability": "Snow Warning",
+      "ability": "Heatproof",
       "eligible": true,
       "species_name": "Abomasnow",
       "types": [
@@ -1006,19 +1021,21 @@
       "weight": 1850,
       "stone": "Abomasite",
       "item_key": "abomasite",
-      "ability_key": "ABILITY_SNOW_WARNING",
+      "ability_key": "ABILITY_HEATPROOF",
       "species_key": "SPECIES_ABOMASNOW",
       "asset": "mega_abomasnow",
       "form": 1,
       "item_id": 480,
       "sprite_index": 527,
-      "directory": "abomasnow/forms/mega"
+      "directory": "abomasnow/forms/mega",
+      "source_ability": "Snow Warning",
+      "ability_override_reason": "User-approved balance redesign in exports/pokemon-data-proposed.json"
     },
     {
       "key": "gallademega",
       "species": 475,
       "name": "Gallade-Mega",
-      "ability": "Inner Focus",
+      "ability": "Sharpness",
       "eligible": true,
       "species_name": "Gallade",
       "types": [
@@ -1036,13 +1053,15 @@
       "weight": 564,
       "stone": "Galladite",
       "item_key": "galladite",
-      "ability_key": "ABILITY_INNER_FOCUS",
+      "ability_key": "ABILITY_SHARPNESS",
       "species_key": "SPECIES_GALLADE",
       "asset": "mega_gallade",
       "form": 1,
       "item_id": 481,
       "sprite_index": 528,
-      "directory": "gallade/forms/mega"
+      "directory": "gallade/forms/mega",
+      "source_ability": "Inner Focus",
+      "ability_override_reason": "User-approved balance redesign in exports/pokemon-data-proposed.json"
     },
     {
       "key": "froslassmega",
@@ -1202,7 +1221,8 @@
       "eligible": true,
       "species_name": "Glalie",
       "types": [
-        "Ice"
+        "Ice",
+        "Dark"
       ],
       "stats": {
         "hp": 80,
@@ -1261,7 +1281,8 @@
       "eligible": true,
       "species_name": "Blastoise",
       "types": [
-        "Water"
+        "Water",
+        "Steel"
       ],
       "stats": {
         "hp": 79,
@@ -1501,12 +1522,12 @@
       "key": "steelixmega",
       "species": 208,
       "name": "Steelix-Mega",
-      "ability": "Sand Force",
+      "ability": "Sheer Force",
       "eligible": true,
       "species_name": "Steelix",
       "types": [
         "Steel",
-        "Ground"
+        "Dragon"
       ],
       "stats": {
         "hp": 75,
@@ -1519,13 +1540,15 @@
       "weight": 7400,
       "stone": "Steelixite",
       "item_key": "steelixite",
-      "ability_key": "ABILITY_SAND_FORCE",
+      "ability_key": "ABILITY_SHEER_FORCE",
       "species_key": "SPECIES_STEELIX",
       "asset": "mega_steelix",
       "form": 1,
       "item_id": 497,
       "sprite_index": 544,
-      "directory": "steelix/forms/mega"
+      "directory": "steelix/forms/mega",
+      "source_ability": "Sand Force",
+      "ability_override_reason": "User-approved balance redesign in exports/pokemon-data-proposed.json"
     },
     {
       "key": "sableyemega",
@@ -1565,7 +1588,8 @@
       "eligible": true,
       "species_name": "Banette",
       "types": [
-        "Ghost"
+        "Ghost",
+        "Normal"
       ],
       "stats": {
         "hp": 64,
@@ -1594,7 +1618,8 @@
       "eligible": true,
       "species_name": "Absol",
       "types": [
-        "Dark"
+        "Dark",
+        "Fairy"
       ],
       "stats": {
         "hp": 65,
@@ -1619,7 +1644,7 @@
       "key": "garchompmega",
       "species": 445,
       "name": "Garchomp-Mega",
-      "ability": "Sand Force",
+      "ability": "Tough Claws",
       "eligible": true,
       "species_name": "Garchomp",
       "types": [
@@ -1637,13 +1662,15 @@
       "weight": 950,
       "stone": "Garchompite",
       "item_key": "garchompite",
-      "ability_key": "ABILITY_SAND_FORCE",
+      "ability_key": "ABILITY_TOUGH_CLAWS",
       "species_key": "SPECIES_GARCHOMP",
       "asset": "mega_garchomp",
       "form": 1,
       "item_id": 501,
       "sprite_index": 548,
-      "directory": "garchomp/forms/mega"
+      "directory": "garchomp/forms/mega",
+      "source_ability": "Sand Force",
+      "ability_override_reason": "User-approved balance redesign in exports/pokemon-data-proposed.json"
     },
     {
       "key": "kangaskhanmega",
@@ -1653,7 +1680,8 @@
       "eligible": true,
       "species_name": "Kangaskhan",
       "types": [
-        "Normal"
+        "Normal",
+        "Fighting"
       ],
       "stats": {
         "hp": 105,
@@ -1818,7 +1846,7 @@
         "spe": 115
       },
       "weight": 3920,
-      "reason": "Excluded at the user\u2019s request"
+      "reason": "Excluded at the user’s request"
     },
     {
       "key": "heatranmega",

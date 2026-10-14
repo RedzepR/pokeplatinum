@@ -7,7 +7,7 @@
         "special_attack": 54,
         "special_defense": 96
     },
-    "types": [ "TYPE_NORMAL", "TYPE_NORMAL" ],
+    "types": [ "TYPE_NORMAL", "TYPE_FIGHTING" ],
     "catch_rate": 60,
     "base_exp_reward": 178,
     "ev_yields": {
@@ -27,7 +27,7 @@
     "base_friendship": 140,
     "exp_rate": "EXP_RATE_MEDIUM_FAST",
     "egg_groups": [ "EGG_GROUP_FIELD", "EGG_GROUP_HUMAN_LIKE" ],
-    "abilities": [ "ABILITY_CUTE_CHARM", "ABILITY_KLUTZ" ],
+    "abilities": [ "ABILITY_TECHNICIAN", "ABILITY_KLUTZ" ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_BROWN",
     "flip_sprite": false,

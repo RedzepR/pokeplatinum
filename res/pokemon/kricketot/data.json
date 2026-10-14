@@ -2,10 +2,10 @@
     "base_stats": {
         "hp": 37,
         "attack": 25,
-        "defense": 41,
-        "speed": 25,
-        "special_attack": 25,
-        "special_defense": 41
+        "defense": 45,
+        "speed": 27,
+        "special_attack": 39,
+        "special_defense": 45
     },
     "types": [ "TYPE_BUG", "TYPE_BUG" ],
     "catch_rate": 255,
@@ -27,7 +27,7 @@
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_MEDIUM_SLOW",
     "egg_groups": [ "EGG_GROUP_BUG", "EGG_GROUP_BUG" ],
-    "abilities": [ "ABILITY_SHED_SKIN", "ABILITY_NONE" ],
+    "abilities": [ "ABILITY_SHED_SKIN", "ABILITY_FRISK" ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_RED",
     "flip_sprite": false,

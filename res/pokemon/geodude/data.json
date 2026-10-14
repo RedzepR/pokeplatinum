@@ -1,11 +1,11 @@
 {
     "base_stats": {
-        "hp": 40,
+        "hp": 44,
         "attack": 80,
         "defense": 100,
         "speed": 20,
         "special_attack": 30,
-        "special_defense": 30
+        "special_defense": 31
     },
     "types": [ "TYPE_ROCK", "TYPE_GROUND" ],
     "catch_rate": 255,
@@ -27,7 +27,7 @@
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_MEDIUM_SLOW",
     "egg_groups": [ "EGG_GROUP_MINERAL", "EGG_GROUP_MINERAL" ],
-    "abilities": [ "ABILITY_ROCK_HEAD", "ABILITY_STURDY" ],
+    "abilities": [ "ABILITY_STURDY", "ABILITY_GALVANIZE" ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_BROWN",
     "flip_sprite": false,

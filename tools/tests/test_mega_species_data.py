@@ -85,7 +85,7 @@ for row in json.loads((ROOT / 'res/pokemon/mega_forms.json').read_text())['forms
         checks.append(f'assert(SpeciesData_GetFormValue({species}, {form}, SPECIES_DATA_{param}) == {value});')
     for param, stat in [('HP', 'hp'), ('ATK', 'atk'), ('DEF', 'def'), ('SPEED', 'spe'), ('SP_ATK', 'spa'), ('SP_DEF', 'spd')]:
         checks.append(f'assert(SpeciesData_GetFormValue({species}, {form}, SPECIES_DATA_BASE_{param}) == {row["stats"][stat]});')
-checks += ['assert(MegaEvolution_GetAbility(SPECIES_RAICHU, 1) == ABILITY_SHEER_FORCE);', 'assert(MegaEvolution_GetAbility(SPECIES_RAICHU, 2) == ABILITY_NO_GUARD);', 'assert(MegaEvolution_GetAbility(SPECIES_GARCHOMP, 1) == ABILITY_SAND_FORCE);', 'assert(MegaEvolution_GetAbility(SPECIES_GARCHOMP, 2) == ABILITY_LEVITATE);', 'assert(MegaEvolution_GetSpriteIndex(SPECIES_CHARIZARD, 0) == -1);']
+checks += ['assert(MegaEvolution_GetAbility(SPECIES_RAICHU, 1) == ABILITY_SHEER_FORCE);', 'assert(MegaEvolution_GetAbility(SPECIES_RAICHU, 2) == ABILITY_NO_GUARD);', 'assert(MegaEvolution_GetAbility(SPECIES_GARCHOMP, 1) == ABILITY_TOUGH_CLAWS);', 'assert(MegaEvolution_GetAbility(SPECIES_GARCHOMP, 2) == ABILITY_LEVITATE);', 'assert(MegaEvolution_GetSpriteIndex(SPECIES_CHARIZARD, 0) == -1);']
 code = code.replace('    return 0;\n}', '\n'.join(checks) + '\n    return 0;\n}')
 with tempfile.TemporaryDirectory(prefix='mega-species-') as work:
     path = Path(work)

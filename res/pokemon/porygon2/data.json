@@ -1,13 +1,13 @@
 {
     "base_stats": {
-        "hp": 85,
-        "attack": 80,
+        "hp": 88,
+        "attack": 85,
         "defense": 90,
-        "speed": 60,
+        "speed": 63,
         "special_attack": 105,
         "special_defense": 95
     },
-    "types": [ "TYPE_NORMAL", "TYPE_NORMAL" ],
+    "types": [ "TYPE_ELECTRIC", "TYPE_PSYCHIC" ],
     "catch_rate": 45,
     "base_exp_reward": 180,
     "ev_yields": {

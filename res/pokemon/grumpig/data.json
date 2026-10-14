@@ -1,13 +1,13 @@
 {
     "base_stats": {
-        "hp": 80,
+        "hp": 95,
         "attack": 45,
-        "defense": 65,
-        "speed": 80,
-        "special_attack": 90,
+        "defense": 70,
+        "speed": 90,
+        "special_attack": 95,
         "special_defense": 110
     },
-    "types": [ "TYPE_PSYCHIC", "TYPE_PSYCHIC" ],
+    "types": [ "TYPE_PSYCHIC", "TYPE_GROUND" ],
     "catch_rate": 60,
     "base_exp_reward": 164,
     "ev_yields": {
@@ -27,7 +27,7 @@
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_FAST",
     "egg_groups": [ "EGG_GROUP_FIELD", "EGG_GROUP_FIELD" ],
-    "abilities": [ "ABILITY_THICK_FAT", "ABILITY_OWN_TEMPO" ],
+    "abilities": [ "ABILITY_THICK_FAT", "ABILITY_MAGIC_GUARD" ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_PURPLE",
     "flip_sprite": false,

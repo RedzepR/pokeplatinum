@@ -7,7 +7,7 @@
         "special_attack": 100,
         "special_defense": 100
     },
-    "types": [ "TYPE_PSYCHIC", "TYPE_GRASS" ],
+    "types": [ "TYPE_FAIRY", "TYPE_GRASS" ],
     "catch_rate": 45,
     "base_exp_reward": 64,
     "ev_yields": {
@@ -27,7 +27,7 @@
     "base_friendship": 100,
     "exp_rate": "EXP_RATE_MEDIUM_SLOW",
     "egg_groups": [ "EGG_GROUP_UNDISCOVERED", "EGG_GROUP_UNDISCOVERED" ],
-    "abilities": [ "ABILITY_NATURAL_CURE", "ABILITY_NONE" ],
+    "abilities": [ "ABILITY_NATURAL_CURE", "ABILITY_EFFECT_SPORE" ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_GREEN",
     "flip_sprite": false,

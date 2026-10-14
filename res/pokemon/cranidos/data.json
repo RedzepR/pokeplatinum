@@ -1,13 +1,13 @@
 {
     "base_stats": {
-        "hp": 67,
+        "hp": 72,
         "attack": 125,
-        "defense": 40,
-        "speed": 58,
+        "defense": 43,
+        "speed": 63,
         "special_attack": 30,
-        "special_defense": 30
+        "special_defense": 33
     },
-    "types": [ "TYPE_ROCK", "TYPE_ROCK" ],
+    "types": [ "TYPE_ROCK", "TYPE_DRAGON" ],
     "catch_rate": 45,
     "base_exp_reward": 99,
     "ev_yields": {
@@ -27,7 +27,7 @@
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_ERRATIC",
     "egg_groups": [ "EGG_GROUP_MONSTER", "EGG_GROUP_MONSTER" ],
-    "abilities": [ "ABILITY_MOLD_BREAKER", "ABILITY_NONE" ],
+    "abilities": [ "ABILITY_MOLD_BREAKER", "ABILITY_DRAGONIZE" ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_BLUE",
     "flip_sprite": false,
