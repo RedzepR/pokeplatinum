@@ -7,7 +7,10 @@
         "special_attack": 60,
         "special_defense": 65
     },
-    "types": [ "TYPE_WATER", "TYPE_WATER" ],
+    "types": [
+        "TYPE_WATER",
+        "TYPE_WATER"
+    ],
     "catch_rate": 190,
     "base_exp_reward": 73,
     "ev_yields": {
@@ -26,27 +29,69 @@
     "hatch_cycles": 20,
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_MEDIUM_FAST",
-    "egg_groups": [ "EGG_GROUP_WATER_1", "EGG_GROUP_AMORPHOUS" ],
-    "abilities": [ "ABILITY_UNAWARE", "ABILITY_STORM_DRAIN" ],
+    "egg_groups": [
+        "EGG_GROUP_WATER_1",
+        "EGG_GROUP_AMORPHOUS"
+    ],
+    "abilities": [
+        "ABILITY_UNAWARE",
+        "ABILITY_STORM_DRAIN"
+    ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_PURPLE",
     "flip_sprite": false,
     "icon_palette": [
-        [ "base", 0 ],
-        [ "east_sea", 0 ]
+        [
+            "base",
+            0
+        ],
+        [
+            "east_sea",
+            0
+        ]
     ],
     "learnset": {
         "by_level": [
-            [ 1, "MOVE_MUD_SLAP" ],
-            [ 2, "MOVE_MUD_SPORT" ],
-            [ 4, "MOVE_HARDEN" ],
-            [ 7, "MOVE_WATER_PULSE" ],
-            [ 11, "MOVE_MUD_BOMB" ],
-            [ 16, "MOVE_HIDDEN_POWER" ],
-            [ 22, "MOVE_RAIN_DANCE" ],
-            [ 29, "MOVE_BODY_SLAM" ],
-            [ 37, "MOVE_MUDDY_WATER" ],
-            [ 46, "MOVE_RECOVER" ]
+            [
+                1,
+                "MOVE_MUD_SLAP"
+            ],
+            [
+                2,
+                "MOVE_MUD_SPORT"
+            ],
+            [
+                4,
+                "MOVE_HARDEN"
+            ],
+            [
+                7,
+                "MOVE_WATER_PULSE"
+            ],
+            [
+                11,
+                "MOVE_MUD_BOMB"
+            ],
+            [
+                16,
+                "MOVE_HIDDEN_POWER"
+            ],
+            [
+                22,
+                "MOVE_RAIN_DANCE"
+            ],
+            [
+                29,
+                "MOVE_BODY_SLAM"
+            ],
+            [
+                37,
+                "MOVE_MUDDY_WATER"
+            ],
+            [
+                46,
+                "MOVE_RECOVER"
+            ]
         ],
         "by_tm": [
             "TM03",
@@ -97,7 +142,7 @@
     "evolutions": [
         [
             "EVO_LEVEL",
-            30,
+            25,
             "SPECIES_GASTRODON"
         ]
     ],

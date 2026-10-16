@@ -7,7 +7,10 @@
         "special_attack": 60,
         "special_defense": 45
     },
-    "types": [ "TYPE_GRASS", "TYPE_PSYCHIC" ],
+    "types": [
+        "TYPE_GRASS",
+        "TYPE_PSYCHIC"
+    ],
     "catch_rate": 90,
     "base_exp_reward": 98,
     "ev_yields": {
@@ -26,28 +29,76 @@
     "hatch_cycles": 20,
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_SLOW",
-    "egg_groups": [ "EGG_GROUP_GRASS", "EGG_GROUP_GRASS" ],
-    "abilities": [ "ABILITY_CHLOROPHYLL", "ABILITY_FILTER" ],
+    "egg_groups": [
+        "EGG_GROUP_GRASS",
+        "EGG_GROUP_GRASS"
+    ],
+    "abilities": [
+        "ABILITY_CHLOROPHYLL",
+        "ABILITY_FILTER"
+    ],
     "safari_flee_rate": 120,
     "body_color": "MON_COLOR_PINK",
     "flip_sprite": false,
     "icon_palette": 0,
     "learnset": {
         "by_level": [
-            [ 1, "MOVE_BARRAGE" ],
-            [ 1, "MOVE_UPROAR" ],
-            [ 1, "MOVE_HYPNOSIS" ],
-            [ 7, "MOVE_REFLECT" ],
-            [ 11, "MOVE_LEECH_SEED" ],
-            [ 17, "MOVE_BULLET_SEED" ],
-            [ 19, "MOVE_STUN_SPORE" ],
-            [ 21, "MOVE_POISON_POWDER" ],
-            [ 23, "MOVE_SLEEP_POWDER" ],
-            [ 27, "MOVE_CONFUSION" ],
-            [ 33, "MOVE_WORRY_SEED" ],
-            [ 37, "MOVE_NATURAL_GIFT" ],
-            [ 43, "MOVE_SOLAR_BEAM" ],
-            [ 47, "MOVE_PSYCHIC" ]
+            [
+                1,
+                "MOVE_BARRAGE"
+            ],
+            [
+                1,
+                "MOVE_UPROAR"
+            ],
+            [
+                1,
+                "MOVE_HYPNOSIS"
+            ],
+            [
+                7,
+                "MOVE_REFLECT"
+            ],
+            [
+                11,
+                "MOVE_LEECH_SEED"
+            ],
+            [
+                17,
+                "MOVE_BULLET_SEED"
+            ],
+            [
+                19,
+                "MOVE_STUN_SPORE"
+            ],
+            [
+                21,
+                "MOVE_POISON_POWDER"
+            ],
+            [
+                23,
+                "MOVE_SLEEP_POWDER"
+            ],
+            [
+                27,
+                "MOVE_CONFUSION"
+            ],
+            [
+                33,
+                "MOVE_WORRY_SEED"
+            ],
+            [
+                37,
+                "MOVE_NATURAL_GIFT"
+            ],
+            [
+                43,
+                "MOVE_SOLAR_BEAM"
+            ],
+            [
+                47,
+                "MOVE_PSYCHIC"
+            ]
         ],
         "by_tm": [
             "TM06",
@@ -111,6 +162,11 @@
         [
             "EVO_USE_ITEM",
             "ITEM_LEAF_STONE",
+            "SPECIES_EXEGGUTOR"
+        ],
+        [
+            "EVO_LEVEL",
+            32,
             "SPECIES_EXEGGUTOR"
         ]
     ],

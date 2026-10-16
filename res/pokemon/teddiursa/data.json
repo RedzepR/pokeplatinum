@@ -7,7 +7,10 @@
         "special_attack": 50,
         "special_defense": 55
     },
-    "types": [ "TYPE_NORMAL", "TYPE_NORMAL" ],
+    "types": [
+        "TYPE_NORMAL",
+        "TYPE_NORMAL"
+    ],
     "catch_rate": 120,
     "base_exp_reward": 124,
     "ev_yields": {
@@ -26,28 +29,76 @@
     "hatch_cycles": 20,
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_MEDIUM_FAST",
-    "egg_groups": [ "EGG_GROUP_FIELD", "EGG_GROUP_FIELD" ],
-    "abilities": [ "ABILITY_PICKUP", "ABILITY_QUICK_FEET" ],
+    "egg_groups": [
+        "EGG_GROUP_FIELD",
+        "EGG_GROUP_FIELD"
+    ],
+    "abilities": [
+        "ABILITY_PICKUP",
+        "ABILITY_QUICK_FEET"
+    ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_BROWN",
     "flip_sprite": true,
     "icon_palette": 0,
     "learnset": {
         "by_level": [
-            [ 1, "MOVE_COVET" ],
-            [ 1, "MOVE_SCRATCH" ],
-            [ 1, "MOVE_LEER" ],
-            [ 1, "MOVE_LICK" ],
-            [ 1, "MOVE_FAKE_TEARS" ],
-            [ 8, "MOVE_FURY_SWIPES" ],
-            [ 15, "MOVE_FAINT_ATTACK" ],
-            [ 22, "MOVE_SWEET_SCENT" ],
-            [ 29, "MOVE_SLASH" ],
-            [ 36, "MOVE_CHARM" ],
-            [ 43, "MOVE_REST" ],
-            [ 43, "MOVE_SNORE" ],
-            [ 50, "MOVE_THRASH" ],
-            [ 57, "MOVE_FLING" ]
+            [
+                1,
+                "MOVE_COVET"
+            ],
+            [
+                1,
+                "MOVE_SCRATCH"
+            ],
+            [
+                1,
+                "MOVE_LEER"
+            ],
+            [
+                1,
+                "MOVE_LICK"
+            ],
+            [
+                1,
+                "MOVE_FAKE_TEARS"
+            ],
+            [
+                8,
+                "MOVE_FURY_SWIPES"
+            ],
+            [
+                15,
+                "MOVE_FAINT_ATTACK"
+            ],
+            [
+                22,
+                "MOVE_SWEET_SCENT"
+            ],
+            [
+                29,
+                "MOVE_SLASH"
+            ],
+            [
+                36,
+                "MOVE_CHARM"
+            ],
+            [
+                43,
+                "MOVE_REST"
+            ],
+            [
+                43,
+                "MOVE_SNORE"
+            ],
+            [
+                50,
+                "MOVE_THRASH"
+            ],
+            [
+                57,
+                "MOVE_FLING"
+            ]
         ],
         "by_tm": [
             "TM01",
@@ -120,7 +171,7 @@
     "evolutions": [
         [
             "EVO_LEVEL",
-            30,
+            26,
             "SPECIES_URSARING"
         ]
     ],

@@ -7,7 +7,10 @@
         "special_attack": 73,
         "special_defense": 25
     },
-    "types": [ "TYPE_WATER", "TYPE_WATER" ],
+    "types": [
+        "TYPE_WATER",
+        "TYPE_WATER"
+    ],
     "catch_rate": 225,
     "base_exp_reward": 83,
     "ev_yields": {
@@ -26,26 +29,68 @@
     "hatch_cycles": 20,
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_MEDIUM_FAST",
-    "egg_groups": [ "EGG_GROUP_WATER_1", "EGG_GROUP_DRAGON" ],
-    "abilities": [ "ABILITY_SWIFT_SWIM", "ABILITY_SNIPER" ],
+    "egg_groups": [
+        "EGG_GROUP_WATER_1",
+        "EGG_GROUP_DRAGON"
+    ],
+    "abilities": [
+        "ABILITY_SWIFT_SWIM",
+        "ABILITY_SNIPER"
+    ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_BLUE",
     "flip_sprite": false,
     "icon_palette": 0,
     "learnset": {
         "by_level": [
-            [ 1, "MOVE_BUBBLE" ],
-            [ 4, "MOVE_SMOKE_SCREEN" ],
-            [ 8, "MOVE_LEER" ],
-            [ 11, "MOVE_WATER_GUN" ],
-            [ 14, "MOVE_FOCUS_ENERGY" ],
-            [ 18, "MOVE_BUBBLE_BEAM" ],
-            [ 23, "MOVE_AGILITY" ],
-            [ 26, "MOVE_TWISTER" ],
-            [ 30, "MOVE_BRINE" ],
-            [ 35, "MOVE_HYDRO_PUMP" ],
-            [ 38, "MOVE_DRAGON_DANCE" ],
-            [ 42, "MOVE_DRAGON_PULSE" ]
+            [
+                1,
+                "MOVE_BUBBLE"
+            ],
+            [
+                4,
+                "MOVE_SMOKE_SCREEN"
+            ],
+            [
+                8,
+                "MOVE_LEER"
+            ],
+            [
+                11,
+                "MOVE_WATER_GUN"
+            ],
+            [
+                14,
+                "MOVE_FOCUS_ENERGY"
+            ],
+            [
+                18,
+                "MOVE_BUBBLE_BEAM"
+            ],
+            [
+                23,
+                "MOVE_AGILITY"
+            ],
+            [
+                26,
+                "MOVE_TWISTER"
+            ],
+            [
+                30,
+                "MOVE_BRINE"
+            ],
+            [
+                35,
+                "MOVE_HYDRO_PUMP"
+            ],
+            [
+                38,
+                "MOVE_DRAGON_DANCE"
+            ],
+            [
+                42,
+                "MOVE_DRAGON_PULSE"
+            ]
         ],
         "by_tm": [
             "TM03",
@@ -99,7 +144,7 @@
     "evolutions": [
         [
             "EVO_LEVEL",
-            32,
+            24,
             "SPECIES_SEADRA"
         ]
     ],

@@ -7,7 +7,10 @@
         "special_attack": 55,
         "special_defense": 65
     },
-    "types": [ "TYPE_FIRE", "TYPE_FIRE" ],
+    "types": [
+        "TYPE_FIRE",
+        "TYPE_FIRE"
+    ],
     "catch_rate": 190,
     "base_exp_reward": 63,
     "ev_yields": {
@@ -26,29 +29,80 @@
     "hatch_cycles": 20,
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_MEDIUM_FAST",
-    "egg_groups": [ "EGG_GROUP_FIELD", "EGG_GROUP_FIELD" ],
-    "abilities": [ "ABILITY_DROUGHT", "ABILITY_FLASH_FIRE" ],
+    "egg_groups": [
+        "EGG_GROUP_FIELD",
+        "EGG_GROUP_FIELD"
+    ],
+    "abilities": [
+        "ABILITY_DROUGHT",
+        "ABILITY_FLASH_FIRE"
+    ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_BROWN",
     "flip_sprite": false,
     "icon_palette": 2,
     "learnset": {
         "by_level": [
-            [ 1, "MOVE_EMBER" ],
-            [ 4, "MOVE_TAIL_WHIP" ],
-            [ 7, "MOVE_ROAR" ],
-            [ 11, "MOVE_QUICK_ATTACK" ],
-            [ 14, "MOVE_WILL_O_WISP" ],
-            [ 17, "MOVE_CONFUSE_RAY" ],
-            [ 21, "MOVE_IMPRISON" ],
-            [ 24, "MOVE_FLAMETHROWER" ],
-            [ 27, "MOVE_SAFEGUARD" ],
-            [ 31, "MOVE_PAYBACK" ],
-            [ 34, "MOVE_FIRE_SPIN" ],
-            [ 37, "MOVE_CAPTIVATE" ],
-            [ 41, "MOVE_GRUDGE" ],
-            [ 44, "MOVE_EXTRASENSORY" ],
-            [ 47, "MOVE_FIRE_BLAST" ]
+            [
+                1,
+                "MOVE_EMBER"
+            ],
+            [
+                4,
+                "MOVE_TAIL_WHIP"
+            ],
+            [
+                7,
+                "MOVE_ROAR"
+            ],
+            [
+                11,
+                "MOVE_QUICK_ATTACK"
+            ],
+            [
+                14,
+                "MOVE_WILL_O_WISP"
+            ],
+            [
+                17,
+                "MOVE_CONFUSE_RAY"
+            ],
+            [
+                21,
+                "MOVE_IMPRISON"
+            ],
+            [
+                24,
+                "MOVE_FLAMETHROWER"
+            ],
+            [
+                27,
+                "MOVE_SAFEGUARD"
+            ],
+            [
+                31,
+                "MOVE_PAYBACK"
+            ],
+            [
+                34,
+                "MOVE_FIRE_SPIN"
+            ],
+            [
+                37,
+                "MOVE_CAPTIVATE"
+            ],
+            [
+                41,
+                "MOVE_GRUDGE"
+            ],
+            [
+                44,
+                "MOVE_EXTRASENSORY"
+            ],
+            [
+                47,
+                "MOVE_FIRE_BLAST"
+            ]
         ],
         "by_tm": [
             "TM05",
@@ -106,6 +160,11 @@
         [
             "EVO_USE_ITEM",
             "ITEM_FIRE_STONE",
+            "SPECIES_NINETALES"
+        ],
+        [
+            "EVO_LEVEL",
+            32,
             "SPECIES_NINETALES"
         ]
     ],

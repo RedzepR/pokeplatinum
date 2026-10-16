@@ -7,7 +7,10 @@
         "special_attack": 30,
         "special_defense": 55
     },
-    "types": [ "TYPE_POISON", "TYPE_BUG" ],
+    "types": [
+        "TYPE_POISON",
+        "TYPE_BUG"
+    ],
     "catch_rate": 120,
     "base_exp_reward": 114,
     "ev_yields": {
@@ -26,26 +29,68 @@
     "hatch_cycles": 20,
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_SLOW",
-    "egg_groups": [ "EGG_GROUP_BUG", "EGG_GROUP_WATER_3" ],
-    "abilities": [ "ABILITY_BATTLE_ARMOR", "ABILITY_SNIPER" ],
+    "egg_groups": [
+        "EGG_GROUP_BUG",
+        "EGG_GROUP_WATER_3"
+    ],
+    "abilities": [
+        "ABILITY_BATTLE_ARMOR",
+        "ABILITY_SNIPER"
+    ],
     "safari_flee_rate": 120,
     "body_color": "MON_COLOR_PURPLE",
     "flip_sprite": false,
     "icon_palette": 0,
     "learnset": {
         "by_level": [
-            [ 1, "MOVE_BITE" ],
-            [ 1, "MOVE_POISON_STING" ],
-            [ 1, "MOVE_LEER" ],
-            [ 6, "MOVE_KNOCK_OFF" ],
-            [ 12, "MOVE_PIN_MISSILE" ],
-            [ 17, "MOVE_ACUPRESSURE" ],
-            [ 23, "MOVE_SCARY_FACE" ],
-            [ 28, "MOVE_TOXIC_SPIKES" ],
-            [ 34, "MOVE_BUG_BITE" ],
-            [ 39, "MOVE_POISON_FANG" ],
-            [ 45, "MOVE_CRUNCH" ],
-            [ 50, "MOVE_CROSS_POISON" ]
+            [
+                1,
+                "MOVE_BITE"
+            ],
+            [
+                1,
+                "MOVE_POISON_STING"
+            ],
+            [
+                1,
+                "MOVE_LEER"
+            ],
+            [
+                6,
+                "MOVE_KNOCK_OFF"
+            ],
+            [
+                12,
+                "MOVE_PIN_MISSILE"
+            ],
+            [
+                17,
+                "MOVE_ACUPRESSURE"
+            ],
+            [
+                23,
+                "MOVE_SCARY_FACE"
+            ],
+            [
+                28,
+                "MOVE_TOXIC_SPIKES"
+            ],
+            [
+                34,
+                "MOVE_BUG_BITE"
+            ],
+            [
+                39,
+                "MOVE_POISON_FANG"
+            ],
+            [
+                45,
+                "MOVE_CRUNCH"
+            ],
+            [
+                50,
+                "MOVE_CROSS_POISON"
+            ]
         ],
         "by_tm": [
             "TM06",
@@ -110,7 +155,7 @@
     "evolutions": [
         [
             "EVO_LEVEL",
-            40,
+            28,
             "SPECIES_DRAPION"
         ]
     ],

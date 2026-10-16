@@ -7,7 +7,10 @@
         "special_attack": 100,
         "special_defense": 55
     },
-    "types": [ "TYPE_GRASS", "TYPE_GRASS" ],
+    "types": [
+        "TYPE_GRASS",
+        "TYPE_GRASS"
+    ],
     "catch_rate": 45,
     "base_exp_reward": 166,
     "ev_yields": {
@@ -26,31 +29,88 @@
     "hatch_cycles": 20,
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_MEDIUM_FAST",
-    "egg_groups": [ "EGG_GROUP_GRASS", "EGG_GROUP_GRASS" ],
-    "abilities": [ "ABILITY_CHLOROPHYLL", "ABILITY_REGENERATOR" ],
+    "egg_groups": [
+        "EGG_GROUP_GRASS",
+        "EGG_GROUP_GRASS"
+    ],
+    "abilities": [
+        "ABILITY_CHLOROPHYLL",
+        "ABILITY_REGENERATOR"
+    ],
     "safari_flee_rate": 90,
     "body_color": "MON_COLOR_BLUE",
     "flip_sprite": false,
     "icon_palette": 0,
     "learnset": {
         "by_level": [
-            [ 1, "MOVE_INGRAIN" ],
-            [ 1, "MOVE_CONSTRICT" ],
-            [ 5, "MOVE_SLEEP_POWDER" ],
-            [ 8, "MOVE_ABSORB" ],
-            [ 12, "MOVE_GROWTH" ],
-            [ 15, "MOVE_POISON_POWDER" ],
-            [ 19, "MOVE_VINE_WHIP" ],
-            [ 22, "MOVE_BIND" ],
-            [ 26, "MOVE_MEGA_DRAIN" ],
-            [ 29, "MOVE_STUN_SPORE" ],
-            [ 33, "MOVE_ANCIENT_POWER" ],
-            [ 36, "MOVE_KNOCK_OFF" ],
-            [ 40, "MOVE_NATURAL_GIFT" ],
-            [ 43, "MOVE_SLAM" ],
-            [ 47, "MOVE_TICKLE" ],
-            [ 50, "MOVE_WRING_OUT" ],
-            [ 54, "MOVE_POWER_WHIP" ]
+            [
+                1,
+                "MOVE_INGRAIN"
+            ],
+            [
+                1,
+                "MOVE_CONSTRICT"
+            ],
+            [
+                5,
+                "MOVE_SLEEP_POWDER"
+            ],
+            [
+                8,
+                "MOVE_ABSORB"
+            ],
+            [
+                12,
+                "MOVE_GROWTH"
+            ],
+            [
+                15,
+                "MOVE_POISON_POWDER"
+            ],
+            [
+                19,
+                "MOVE_VINE_WHIP"
+            ],
+            [
+                22,
+                "MOVE_BIND"
+            ],
+            [
+                26,
+                "MOVE_MEGA_DRAIN"
+            ],
+            [
+                29,
+                "MOVE_STUN_SPORE"
+            ],
+            [
+                33,
+                "MOVE_ANCIENT_POWER"
+            ],
+            [
+                36,
+                "MOVE_KNOCK_OFF"
+            ],
+            [
+                40,
+                "MOVE_NATURAL_GIFT"
+            ],
+            [
+                43,
+                "MOVE_SLAM"
+            ],
+            [
+                47,
+                "MOVE_TICKLE"
+            ],
+            [
+                50,
+                "MOVE_WRING_OUT"
+            ],
+            [
+                54,
+                "MOVE_POWER_WHIP"
+            ]
         ],
         "by_tm": [
             "TM06",
@@ -110,6 +170,11 @@
         [
             "EVO_LEVEL_KNOW_MOVE",
             "MOVE_ANCIENT_POWER",
+            "SPECIES_TANGROWTH"
+        ],
+        [
+            "EVO_LEVEL",
+            37,
             "SPECIES_TANGROWTH"
         ]
     ],

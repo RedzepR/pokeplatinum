@@ -1,0 +1,2733 @@
+{
+  "input": "exports/evolution-data-reviewed.json",
+  "input_sha256": "4955ef15044f377c5ea4a9eabcdc8eda5bae5ae8d7ab8eb6d931e9d8336885af",
+  "species_count": 493,
+  "rule_count": 315,
+  "changes": [
+    {
+      "species": "nidorina",
+      "before": [
+        [
+          "EVO_USE_ITEM",
+          "ITEM_MOON_STONE",
+          "SPECIES_NIDOQUEEN"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_USE_ITEM",
+          "ITEM_MOON_STONE",
+          "SPECIES_NIDOQUEEN"
+        ],
+        [
+          "EVO_LEVEL",
+          34,
+          "SPECIES_NIDOQUEEN"
+        ]
+      ]
+    },
+    {
+      "species": "nidorino",
+      "before": [
+        [
+          "EVO_USE_ITEM",
+          "ITEM_MOON_STONE",
+          "SPECIES_NIDOKING"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_USE_ITEM",
+          "ITEM_MOON_STONE",
+          "SPECIES_NIDOKING"
+        ],
+        [
+          "EVO_LEVEL",
+          34,
+          "SPECIES_NIDOKING"
+        ]
+      ]
+    },
+    {
+      "species": "clefairy",
+      "before": [
+        [
+          "EVO_USE_ITEM",
+          "ITEM_MOON_STONE",
+          "SPECIES_CLEFABLE"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_USE_ITEM",
+          "ITEM_MOON_STONE",
+          "SPECIES_CLEFABLE"
+        ],
+        [
+          "EVO_LEVEL",
+          28,
+          "SPECIES_CLEFABLE"
+        ]
+      ]
+    },
+    {
+      "species": "vulpix",
+      "before": [
+        [
+          "EVO_USE_ITEM",
+          "ITEM_FIRE_STONE",
+          "SPECIES_NINETALES"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_USE_ITEM",
+          "ITEM_FIRE_STONE",
+          "SPECIES_NINETALES"
+        ],
+        [
+          "EVO_LEVEL",
+          32,
+          "SPECIES_NINETALES"
+        ]
+      ]
+    },
+    {
+      "species": "jigglypuff",
+      "before": [
+        [
+          "EVO_USE_ITEM",
+          "ITEM_MOON_STONE",
+          "SPECIES_WIGGLYTUFF"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_USE_ITEM",
+          "ITEM_MOON_STONE",
+          "SPECIES_WIGGLYTUFF"
+        ],
+        [
+          "EVO_LEVEL",
+          26,
+          "SPECIES_WIGGLYTUFF"
+        ]
+      ]
+    },
+    {
+      "species": "golbat",
+      "before": [
+        [
+          "EVO_LEVEL_HAPPINESS",
+          "SPECIES_CROBAT"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL_HAPPINESS",
+          "SPECIES_CROBAT"
+        ],
+        [
+          "EVO_LEVEL",
+          35,
+          "SPECIES_CROBAT"
+        ]
+      ]
+    },
+    {
+      "species": "gloom",
+      "before": [
+        [
+          "EVO_USE_ITEM",
+          "ITEM_LEAF_STONE",
+          "SPECIES_VILEPLUME"
+        ],
+        [
+          "EVO_USE_ITEM",
+          "ITEM_SUN_STONE",
+          "SPECIES_BELLOSSOM"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_USE_ITEM",
+          "ITEM_LEAF_STONE",
+          "SPECIES_VILEPLUME"
+        ],
+        [
+          "EVO_USE_ITEM",
+          "ITEM_SUN_STONE",
+          "SPECIES_BELLOSSOM"
+        ],
+        [
+          "EVO_LEVEL_PID_LOW",
+          30,
+          "SPECIES_VILEPLUME"
+        ],
+        [
+          "EVO_LEVEL_PID_HIGH",
+          30,
+          "SPECIES_BELLOSSOM"
+        ]
+      ]
+    },
+    {
+      "species": "venonat",
+      "before": [
+        [
+          "EVO_LEVEL",
+          31,
+          "SPECIES_VENOMOTH"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          27,
+          "SPECIES_VENOMOTH"
+        ]
+      ]
+    },
+    {
+      "species": "psyduck",
+      "before": [
+        [
+          "EVO_LEVEL",
+          33,
+          "SPECIES_GOLDUCK"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          25,
+          "SPECIES_GOLDUCK"
+        ]
+      ]
+    },
+    {
+      "species": "mankey",
+      "before": [
+        [
+          "EVO_LEVEL",
+          28,
+          "SPECIES_PRIMEAPE"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          30,
+          "SPECIES_PRIMEAPE"
+        ]
+      ]
+    },
+    {
+      "species": "growlithe",
+      "before": [
+        [
+          "EVO_USE_ITEM",
+          "ITEM_FIRE_STONE",
+          "SPECIES_ARCANINE"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_USE_ITEM",
+          "ITEM_FIRE_STONE",
+          "SPECIES_ARCANINE"
+        ],
+        [
+          "EVO_LEVEL",
+          38,
+          "SPECIES_ARCANINE"
+        ]
+      ]
+    },
+    {
+      "species": "poliwag",
+      "before": [
+        [
+          "EVO_LEVEL",
+          25,
+          "SPECIES_POLIWHIRL"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          21,
+          "SPECIES_POLIWHIRL"
+        ]
+      ]
+    },
+    {
+      "species": "poliwhirl",
+      "before": [
+        [
+          "EVO_USE_ITEM",
+          "ITEM_WATER_STONE",
+          "SPECIES_POLIWRATH"
+        ],
+        [
+          "EVO_TRADE_WITH_HELD_ITEM",
+          "ITEM_KINGS_ROCK",
+          "SPECIES_POLITOED"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_USE_ITEM",
+          "ITEM_WATER_STONE",
+          "SPECIES_POLIWRATH"
+        ],
+        [
+          "EVO_LEVEL_WITH_HELD_ITEM_DAY",
+          "ITEM_KINGS_ROCK",
+          "SPECIES_POLITOED"
+        ],
+        [
+          "EVO_LEVEL_WITH_HELD_ITEM_NIGHT",
+          "ITEM_KINGS_ROCK",
+          "SPECIES_POLITOED"
+        ],
+        [
+          "EVO_LEVEL_PID_LOW",
+          34,
+          "SPECIES_POLIWRATH"
+        ],
+        [
+          "EVO_LEVEL_PID_HIGH",
+          34,
+          "SPECIES_POLITOED"
+        ]
+      ]
+    },
+    {
+      "species": "kadabra",
+      "before": [
+        [
+          "EVO_TRADE",
+          "SPECIES_ALAKAZAM"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          34,
+          "SPECIES_ALAKAZAM"
+        ]
+      ]
+    },
+    {
+      "species": "machop",
+      "before": [
+        [
+          "EVO_LEVEL",
+          28,
+          "SPECIES_MACHOKE"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          24,
+          "SPECIES_MACHOKE"
+        ]
+      ]
+    },
+    {
+      "species": "machoke",
+      "before": [
+        [
+          "EVO_TRADE",
+          "SPECIES_MACHAMP"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          34,
+          "SPECIES_MACHAMP"
+        ]
+      ]
+    },
+    {
+      "species": "weepinbell",
+      "before": [
+        [
+          "EVO_USE_ITEM",
+          "ITEM_LEAF_STONE",
+          "SPECIES_VICTREEBEL"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_USE_ITEM",
+          "ITEM_LEAF_STONE",
+          "SPECIES_VICTREEBEL"
+        ],
+        [
+          "EVO_LEVEL",
+          32,
+          "SPECIES_VICTREEBEL"
+        ]
+      ]
+    },
+    {
+      "species": "tentacool",
+      "before": [
+        [
+          "EVO_LEVEL",
+          30,
+          "SPECIES_TENTACRUEL"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          28,
+          "SPECIES_TENTACRUEL"
+        ]
+      ]
+    },
+    {
+      "species": "graveler",
+      "before": [
+        [
+          "EVO_TRADE",
+          "SPECIES_GOLEM"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          34,
+          "SPECIES_GOLEM"
+        ]
+      ]
+    },
+    {
+      "species": "ponyta",
+      "before": [
+        [
+          "EVO_LEVEL",
+          40,
+          "SPECIES_RAPIDASH"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          28,
+          "SPECIES_RAPIDASH"
+        ]
+      ]
+    },
+    {
+      "species": "slowpoke",
+      "before": [
+        [
+          "EVO_LEVEL",
+          37,
+          "SPECIES_SLOWBRO"
+        ],
+        [
+          "EVO_TRADE_WITH_HELD_ITEM",
+          "ITEM_KINGS_ROCK",
+          "SPECIES_SLOWKING"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL_PID_LOW",
+          28,
+          "SPECIES_SLOWBRO"
+        ],
+        [
+          "EVO_LEVEL_WITH_HELD_ITEM_DAY",
+          "ITEM_KINGS_ROCK",
+          "SPECIES_SLOWKING"
+        ],
+        [
+          "EVO_LEVEL_WITH_HELD_ITEM_NIGHT",
+          "ITEM_KINGS_ROCK",
+          "SPECIES_SLOWKING"
+        ],
+        [
+          "EVO_LEVEL_PID_HIGH",
+          28,
+          "SPECIES_SLOWKING"
+        ]
+      ]
+    },
+    {
+      "species": "magnemite",
+      "before": [
+        [
+          "EVO_LEVEL",
+          30,
+          "SPECIES_MAGNETON"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          25,
+          "SPECIES_MAGNETON"
+        ]
+      ]
+    },
+    {
+      "species": "magneton",
+      "before": [
+        [
+          "EVO_LEVEL_MAGNETIC_FIELD",
+          "SPECIES_MAGNEZONE"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL_MAGNETIC_FIELD",
+          "SPECIES_MAGNEZONE"
+        ],
+        [
+          "EVO_LEVEL",
+          36,
+          "SPECIES_MAGNEZONE"
+        ]
+      ]
+    },
+    {
+      "species": "doduo",
+      "before": [
+        [
+          "EVO_LEVEL",
+          31,
+          "SPECIES_DODRIO"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          27,
+          "SPECIES_DODRIO"
+        ]
+      ]
+    },
+    {
+      "species": "seel",
+      "before": [
+        [
+          "EVO_LEVEL",
+          34,
+          "SPECIES_DEWGONG"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          24,
+          "SPECIES_DEWGONG"
+        ]
+      ]
+    },
+    {
+      "species": "grimer",
+      "before": [
+        [
+          "EVO_LEVEL",
+          38,
+          "SPECIES_MUK"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          28,
+          "SPECIES_MUK"
+        ]
+      ]
+    },
+    {
+      "species": "shellder",
+      "before": [
+        [
+          "EVO_USE_ITEM",
+          "ITEM_WATER_STONE",
+          "SPECIES_CLOYSTER"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_USE_ITEM",
+          "ITEM_WATER_STONE",
+          "SPECIES_CLOYSTER"
+        ],
+        [
+          "EVO_LEVEL",
+          30,
+          "SPECIES_CLOYSTER"
+        ]
+      ]
+    },
+    {
+      "species": "haunter",
+      "before": [
+        [
+          "EVO_TRADE",
+          "SPECIES_GENGAR"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_TRADE",
+          "SPECIES_GENGAR"
+        ],
+        [
+          "EVO_LEVEL",
+          38,
+          "SPECIES_GENGAR"
+        ]
+      ]
+    },
+    {
+      "species": "onix",
+      "before": [
+        [
+          "EVO_TRADE_WITH_HELD_ITEM",
+          "ITEM_METAL_COAT",
+          "SPECIES_STEELIX"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL_WITH_HELD_ITEM_DAY",
+          "ITEM_METAL_COAT",
+          "SPECIES_STEELIX"
+        ],
+        [
+          "EVO_LEVEL_WITH_HELD_ITEM_NIGHT",
+          "ITEM_METAL_COAT",
+          "SPECIES_STEELIX"
+        ],
+        [
+          "EVO_LEVEL",
+          35,
+          "SPECIES_STEELIX"
+        ]
+      ]
+    },
+    {
+      "species": "voltorb",
+      "before": [
+        [
+          "EVO_LEVEL",
+          30,
+          "SPECIES_ELECTRODE"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          28,
+          "SPECIES_ELECTRODE"
+        ]
+      ]
+    },
+    {
+      "species": "exeggcute",
+      "before": [
+        [
+          "EVO_USE_ITEM",
+          "ITEM_LEAF_STONE",
+          "SPECIES_EXEGGUTOR"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_USE_ITEM",
+          "ITEM_LEAF_STONE",
+          "SPECIES_EXEGGUTOR"
+        ],
+        [
+          "EVO_LEVEL",
+          32,
+          "SPECIES_EXEGGUTOR"
+        ]
+      ]
+    },
+    {
+      "species": "lickitung",
+      "before": [
+        [
+          "EVO_LEVEL_KNOW_MOVE",
+          "MOVE_ROLLOUT",
+          "SPECIES_LICKILICKY"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL_KNOW_MOVE",
+          "MOVE_ROLLOUT",
+          "SPECIES_LICKILICKY"
+        ],
+        [
+          "EVO_LEVEL",
+          35,
+          "SPECIES_LICKILICKY"
+        ]
+      ]
+    },
+    {
+      "species": "koffing",
+      "before": [
+        [
+          "EVO_LEVEL",
+          35,
+          "SPECIES_WEEZING"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          28,
+          "SPECIES_WEEZING"
+        ]
+      ]
+    },
+    {
+      "species": "rhyhorn",
+      "before": [
+        [
+          "EVO_LEVEL",
+          42,
+          "SPECIES_RHYDON"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          30,
+          "SPECIES_RHYDON"
+        ]
+      ]
+    },
+    {
+      "species": "rhydon",
+      "before": [
+        [
+          "EVO_TRADE_WITH_HELD_ITEM",
+          "ITEM_PROTECTOR",
+          "SPECIES_RHYPERIOR"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL_WITH_HELD_ITEM_DAY",
+          "ITEM_PROTECTOR",
+          "SPECIES_RHYPERIOR"
+        ],
+        [
+          "EVO_LEVEL_WITH_HELD_ITEM_NIGHT",
+          "ITEM_PROTECTOR",
+          "SPECIES_RHYPERIOR"
+        ],
+        [
+          "EVO_LEVEL",
+          42,
+          "SPECIES_RHYPERIOR"
+        ]
+      ]
+    },
+    {
+      "species": "chansey",
+      "before": [
+        [
+          "EVO_LEVEL_HAPPINESS",
+          "SPECIES_BLISSEY"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL_HAPPINESS",
+          "SPECIES_BLISSEY"
+        ],
+        [
+          "EVO_LEVEL",
+          40,
+          "SPECIES_BLISSEY"
+        ]
+      ]
+    },
+    {
+      "species": "tangela",
+      "before": [
+        [
+          "EVO_LEVEL_KNOW_MOVE",
+          "MOVE_ANCIENT_POWER",
+          "SPECIES_TANGROWTH"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL_KNOW_MOVE",
+          "MOVE_ANCIENT_POWER",
+          "SPECIES_TANGROWTH"
+        ],
+        [
+          "EVO_LEVEL",
+          37,
+          "SPECIES_TANGROWTH"
+        ]
+      ]
+    },
+    {
+      "species": "horsea",
+      "before": [
+        [
+          "EVO_LEVEL",
+          32,
+          "SPECIES_SEADRA"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          24,
+          "SPECIES_SEADRA"
+        ]
+      ]
+    },
+    {
+      "species": "seadra",
+      "before": [
+        [
+          "EVO_TRADE_WITH_HELD_ITEM",
+          "ITEM_DRAGON_SCALE",
+          "SPECIES_KINGDRA"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL_WITH_HELD_ITEM_DAY",
+          "ITEM_DRAGON_SCALE",
+          "SPECIES_KINGDRA"
+        ],
+        [
+          "EVO_LEVEL_WITH_HELD_ITEM_NIGHT",
+          "ITEM_DRAGON_SCALE",
+          "SPECIES_KINGDRA"
+        ],
+        [
+          "EVO_LEVEL",
+          42,
+          "SPECIES_KINGDRA"
+        ]
+      ]
+    },
+    {
+      "species": "goldeen",
+      "before": [
+        [
+          "EVO_LEVEL",
+          33,
+          "SPECIES_SEAKING"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          20,
+          "SPECIES_SEAKING"
+        ]
+      ]
+    },
+    {
+      "species": "staryu",
+      "before": [
+        [
+          "EVO_USE_ITEM",
+          "ITEM_WATER_STONE",
+          "SPECIES_STARMIE"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_USE_ITEM",
+          "ITEM_WATER_STONE",
+          "SPECIES_STARMIE"
+        ],
+        [
+          "EVO_LEVEL",
+          32,
+          "SPECIES_STARMIE"
+        ]
+      ]
+    },
+    {
+      "species": "scyther",
+      "before": [
+        [
+          "EVO_TRADE_WITH_HELD_ITEM",
+          "ITEM_METAL_COAT",
+          "SPECIES_SCIZOR"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL_WITH_HELD_ITEM_DAY",
+          "ITEM_METAL_COAT",
+          "SPECIES_SCIZOR"
+        ],
+        [
+          "EVO_LEVEL_WITH_HELD_ITEM_NIGHT",
+          "ITEM_METAL_COAT",
+          "SPECIES_SCIZOR"
+        ],
+        [
+          "EVO_LEVEL",
+          38,
+          "SPECIES_SCIZOR"
+        ]
+      ]
+    },
+    {
+      "species": "electabuzz",
+      "before": [
+        [
+          "EVO_TRADE_WITH_HELD_ITEM",
+          "ITEM_ELECTIRIZER",
+          "SPECIES_ELECTIVIRE"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL_WITH_HELD_ITEM_DAY",
+          "ITEM_ELECTIRIZER",
+          "SPECIES_ELECTIVIRE"
+        ],
+        [
+          "EVO_LEVEL_WITH_HELD_ITEM_NIGHT",
+          "ITEM_ELECTIRIZER",
+          "SPECIES_ELECTIVIRE"
+        ],
+        [
+          "EVO_LEVEL",
+          40,
+          "SPECIES_ELECTIVIRE"
+        ]
+      ]
+    },
+    {
+      "species": "magmar",
+      "before": [
+        [
+          "EVO_TRADE_WITH_HELD_ITEM",
+          "ITEM_MAGMARIZER",
+          "SPECIES_MAGMORTAR"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL_WITH_HELD_ITEM_DAY",
+          "ITEM_MAGMARIZER",
+          "SPECIES_MAGMORTAR"
+        ],
+        [
+          "EVO_LEVEL_WITH_HELD_ITEM_NIGHT",
+          "ITEM_MAGMARIZER",
+          "SPECIES_MAGMORTAR"
+        ],
+        [
+          "EVO_LEVEL",
+          40,
+          "SPECIES_MAGMORTAR"
+        ]
+      ]
+    },
+    {
+      "species": "eevee",
+      "before": [
+        [
+          "EVO_LEVEL_MOSS_ROCK",
+          "SPECIES_LEAFEON"
+        ],
+        [
+          "EVO_LEVEL_ICE_ROCK",
+          "SPECIES_GLACEON"
+        ],
+        [
+          "EVO_USE_ITEM",
+          "ITEM_THUNDERSTONE",
+          "SPECIES_JOLTEON"
+        ],
+        [
+          "EVO_USE_ITEM",
+          "ITEM_WATER_STONE",
+          "SPECIES_VAPOREON"
+        ],
+        [
+          "EVO_USE_ITEM",
+          "ITEM_FIRE_STONE",
+          "SPECIES_FLAREON"
+        ],
+        [
+          "EVO_LEVEL_HAPPINESS_DAY",
+          "SPECIES_ESPEON"
+        ],
+        [
+          "EVO_LEVEL_HAPPINESS_NIGHT",
+          "SPECIES_UMBREON"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL_MOSS_ROCK",
+          "SPECIES_LEAFEON"
+        ],
+        [
+          "EVO_LEVEL_ICE_ROCK",
+          "SPECIES_GLACEON"
+        ],
+        [
+          "EVO_USE_ITEM",
+          "ITEM_THUNDERSTONE",
+          "SPECIES_JOLTEON"
+        ],
+        [
+          "EVO_USE_ITEM",
+          "ITEM_WATER_STONE",
+          "SPECIES_VAPOREON"
+        ],
+        [
+          "EVO_USE_ITEM",
+          "ITEM_FIRE_STONE",
+          "SPECIES_FLAREON"
+        ],
+        [
+          "EVO_USE_ITEM",
+          "ITEM_SUN_STONE",
+          "SPECIES_ESPEON"
+        ],
+        [
+          "EVO_USE_ITEM",
+          "ITEM_MOON_STONE",
+          "SPECIES_UMBREON"
+        ]
+      ]
+    },
+    {
+      "species": "porygon",
+      "before": [
+        [
+          "EVO_TRADE_WITH_HELD_ITEM",
+          "ITEM_UPGRADE",
+          "SPECIES_PORYGON2"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL_WITH_HELD_ITEM_DAY",
+          "ITEM_UPGRADE",
+          "SPECIES_PORYGON2"
+        ],
+        [
+          "EVO_LEVEL_WITH_HELD_ITEM_NIGHT",
+          "ITEM_UPGRADE",
+          "SPECIES_PORYGON2"
+        ],
+        [
+          "EVO_LEVEL",
+          30,
+          "SPECIES_PORYGON2"
+        ]
+      ]
+    },
+    {
+      "species": "omanyte",
+      "before": [
+        [
+          "EVO_LEVEL",
+          40,
+          "SPECIES_OMASTAR"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          30,
+          "SPECIES_OMASTAR"
+        ]
+      ]
+    },
+    {
+      "species": "kabuto",
+      "before": [
+        [
+          "EVO_LEVEL",
+          40,
+          "SPECIES_KABUTOPS"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          30,
+          "SPECIES_KABUTOPS"
+        ]
+      ]
+    },
+    {
+      "species": "dratini",
+      "before": [
+        [
+          "EVO_LEVEL",
+          30,
+          "SPECIES_DRAGONAIR"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          24,
+          "SPECIES_DRAGONAIR"
+        ]
+      ]
+    },
+    {
+      "species": "dragonair",
+      "before": [
+        [
+          "EVO_LEVEL",
+          55,
+          "SPECIES_DRAGONITE"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          50,
+          "SPECIES_DRAGONITE"
+        ]
+      ]
+    },
+    {
+      "species": "ledyba",
+      "before": [
+        [
+          "EVO_LEVEL",
+          18,
+          "SPECIES_LEDIAN"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          14,
+          "SPECIES_LEDIAN"
+        ]
+      ]
+    },
+    {
+      "species": "chinchou",
+      "before": [
+        [
+          "EVO_LEVEL",
+          27,
+          "SPECIES_LANTURN"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          24,
+          "SPECIES_LANTURN"
+        ]
+      ]
+    },
+    {
+      "species": "pichu",
+      "before": [
+        [
+          "EVO_LEVEL_HAPPINESS",
+          "SPECIES_PIKACHU"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          12,
+          "SPECIES_PIKACHU"
+        ]
+      ]
+    },
+    {
+      "species": "cleffa",
+      "before": [
+        [
+          "EVO_LEVEL_HAPPINESS",
+          "SPECIES_CLEFAIRY"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          12,
+          "SPECIES_CLEFAIRY"
+        ]
+      ]
+    },
+    {
+      "species": "igglybuff",
+      "before": [
+        [
+          "EVO_LEVEL_HAPPINESS",
+          "SPECIES_JIGGLYPUFF"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          12,
+          "SPECIES_JIGGLYPUFF"
+        ]
+      ]
+    },
+    {
+      "species": "togepi",
+      "before": [
+        [
+          "EVO_LEVEL_HAPPINESS",
+          "SPECIES_TOGETIC"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          20,
+          "SPECIES_TOGETIC"
+        ]
+      ]
+    },
+    {
+      "species": "togetic",
+      "before": [
+        [
+          "EVO_USE_ITEM",
+          "ITEM_SHINY_STONE",
+          "SPECIES_TOGEKISS"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_USE_ITEM",
+          "ITEM_SHINY_STONE",
+          "SPECIES_TOGEKISS"
+        ],
+        [
+          "EVO_LEVEL",
+          35,
+          "SPECIES_TOGEKISS"
+        ]
+      ]
+    },
+    {
+      "species": "natu",
+      "before": [
+        [
+          "EVO_LEVEL",
+          25,
+          "SPECIES_XATU"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          22,
+          "SPECIES_XATU"
+        ]
+      ]
+    },
+    {
+      "species": "aipom",
+      "before": [
+        [
+          "EVO_LEVEL_KNOW_MOVE",
+          "MOVE_DOUBLE_HIT",
+          "SPECIES_AMBIPOM"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL_KNOW_MOVE",
+          "MOVE_DOUBLE_HIT",
+          "SPECIES_AMBIPOM"
+        ],
+        [
+          "EVO_LEVEL",
+          32,
+          "SPECIES_AMBIPOM"
+        ]
+      ]
+    },
+    {
+      "species": "sunkern",
+      "before": [
+        [
+          "EVO_USE_ITEM",
+          "ITEM_SUN_STONE",
+          "SPECIES_SUNFLORA"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_USE_ITEM",
+          "ITEM_SUN_STONE",
+          "SPECIES_SUNFLORA"
+        ],
+        [
+          "EVO_LEVEL",
+          24,
+          "SPECIES_SUNFLORA"
+        ]
+      ]
+    },
+    {
+      "species": "yanma",
+      "before": [
+        [
+          "EVO_LEVEL_KNOW_MOVE",
+          "MOVE_ANCIENT_POWER",
+          "SPECIES_YANMEGA"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL_KNOW_MOVE",
+          "MOVE_ANCIENT_POWER",
+          "SPECIES_YANMEGA"
+        ],
+        [
+          "EVO_LEVEL",
+          30,
+          "SPECIES_YANMEGA"
+        ]
+      ]
+    },
+    {
+      "species": "murkrow",
+      "before": [
+        [
+          "EVO_USE_ITEM",
+          "ITEM_DUSK_STONE",
+          "SPECIES_HONCHKROW"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_USE_ITEM",
+          "ITEM_DUSK_STONE",
+          "SPECIES_HONCHKROW"
+        ],
+        [
+          "EVO_LEVEL",
+          32,
+          "SPECIES_HONCHKROW"
+        ]
+      ]
+    },
+    {
+      "species": "misdreavus",
+      "before": [
+        [
+          "EVO_USE_ITEM",
+          "ITEM_DUSK_STONE",
+          "SPECIES_MISMAGIUS"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_USE_ITEM",
+          "ITEM_DUSK_STONE",
+          "SPECIES_MISMAGIUS"
+        ],
+        [
+          "EVO_LEVEL",
+          28,
+          "SPECIES_MISMAGIUS"
+        ]
+      ]
+    },
+    {
+      "species": "pineco",
+      "before": [
+        [
+          "EVO_LEVEL",
+          31,
+          "SPECIES_FORRETRESS"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          22,
+          "SPECIES_FORRETRESS"
+        ]
+      ]
+    },
+    {
+      "species": "gligar",
+      "before": [
+        [
+          "EVO_LEVEL_WITH_HELD_ITEM_NIGHT",
+          "ITEM_RAZOR_FANG",
+          "SPECIES_GLISCOR"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL_WITH_HELD_ITEM_NIGHT",
+          "ITEM_RAZOR_FANG",
+          "SPECIES_GLISCOR"
+        ],
+        [
+          "EVO_LEVEL_WITH_HELD_ITEM_DAY",
+          "ITEM_RAZOR_FANG",
+          "SPECIES_GLISCOR"
+        ],
+        [
+          "EVO_LEVEL",
+          34,
+          "SPECIES_GLISCOR"
+        ]
+      ]
+    },
+    {
+      "species": "sneasel",
+      "before": [
+        [
+          "EVO_LEVEL_WITH_HELD_ITEM_NIGHT",
+          "ITEM_RAZOR_CLAW",
+          "SPECIES_WEAVILE"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL_WITH_HELD_ITEM_NIGHT",
+          "ITEM_RAZOR_CLAW",
+          "SPECIES_WEAVILE"
+        ],
+        [
+          "EVO_LEVEL_WITH_HELD_ITEM_DAY",
+          "ITEM_RAZOR_CLAW",
+          "SPECIES_WEAVILE"
+        ],
+        [
+          "EVO_LEVEL",
+          34,
+          "SPECIES_WEAVILE"
+        ]
+      ]
+    },
+    {
+      "species": "teddiursa",
+      "before": [
+        [
+          "EVO_LEVEL",
+          30,
+          "SPECIES_URSARING"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          26,
+          "SPECIES_URSARING"
+        ]
+      ]
+    },
+    {
+      "species": "slugma",
+      "before": [
+        [
+          "EVO_LEVEL",
+          38,
+          "SPECIES_MAGCARGO"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          24,
+          "SPECIES_MAGCARGO"
+        ]
+      ]
+    },
+    {
+      "species": "swinub",
+      "before": [
+        [
+          "EVO_LEVEL",
+          33,
+          "SPECIES_PILOSWINE"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          24,
+          "SPECIES_PILOSWINE"
+        ]
+      ]
+    },
+    {
+      "species": "piloswine",
+      "before": [
+        [
+          "EVO_LEVEL_KNOW_MOVE",
+          "MOVE_ANCIENT_POWER",
+          "SPECIES_MAMOSWINE"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL_KNOW_MOVE",
+          "MOVE_ANCIENT_POWER",
+          "SPECIES_MAMOSWINE"
+        ],
+        [
+          "EVO_LEVEL",
+          35,
+          "SPECIES_MAMOSWINE"
+        ]
+      ]
+    },
+    {
+      "species": "porygon2",
+      "before": [
+        [
+          "EVO_TRADE_WITH_HELD_ITEM",
+          "ITEM_DUBIOUS_DISC",
+          "SPECIES_PORYGON_Z"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL_WITH_HELD_ITEM_DAY",
+          "ITEM_DUBIOUS_DISC",
+          "SPECIES_PORYGON_Z"
+        ],
+        [
+          "EVO_LEVEL_WITH_HELD_ITEM_NIGHT",
+          "ITEM_DUBIOUS_DISC",
+          "SPECIES_PORYGON_Z"
+        ],
+        [
+          "EVO_LEVEL",
+          42,
+          "SPECIES_PORYGON_Z"
+        ]
+      ]
+    },
+    {
+      "species": "smoochum",
+      "before": [
+        [
+          "EVO_LEVEL",
+          30,
+          "SPECIES_JYNX"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          22,
+          "SPECIES_JYNX"
+        ]
+      ]
+    },
+    {
+      "species": "elekid",
+      "before": [
+        [
+          "EVO_LEVEL",
+          30,
+          "SPECIES_ELECTABUZZ"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          22,
+          "SPECIES_ELECTABUZZ"
+        ]
+      ]
+    },
+    {
+      "species": "magby",
+      "before": [
+        [
+          "EVO_LEVEL",
+          30,
+          "SPECIES_MAGMAR"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          22,
+          "SPECIES_MAGMAR"
+        ]
+      ]
+    },
+    {
+      "species": "larvitar",
+      "before": [
+        [
+          "EVO_LEVEL",
+          30,
+          "SPECIES_PUPITAR"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          24,
+          "SPECIES_PUPITAR"
+        ]
+      ]
+    },
+    {
+      "species": "pupitar",
+      "before": [
+        [
+          "EVO_LEVEL",
+          55,
+          "SPECIES_TYRANITAR"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          50,
+          "SPECIES_TYRANITAR"
+        ]
+      ]
+    },
+    {
+      "species": "lombre",
+      "before": [
+        [
+          "EVO_USE_ITEM",
+          "ITEM_WATER_STONE",
+          "SPECIES_LUDICOLO"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_USE_ITEM",
+          "ITEM_WATER_STONE",
+          "SPECIES_LUDICOLO"
+        ],
+        [
+          "EVO_LEVEL",
+          30,
+          "SPECIES_LUDICOLO"
+        ]
+      ]
+    },
+    {
+      "species": "nuzleaf",
+      "before": [
+        [
+          "EVO_USE_ITEM",
+          "ITEM_LEAF_STONE",
+          "SPECIES_SHIFTRY"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_USE_ITEM",
+          "ITEM_LEAF_STONE",
+          "SPECIES_SHIFTRY"
+        ],
+        [
+          "EVO_LEVEL",
+          30,
+          "SPECIES_SHIFTRY"
+        ]
+      ]
+    },
+    {
+      "species": "ralts",
+      "before": [
+        [
+          "EVO_LEVEL",
+          20,
+          "SPECIES_KIRLIA"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          14,
+          "SPECIES_KIRLIA"
+        ]
+      ]
+    },
+    {
+      "species": "kirlia",
+      "before": [
+        [
+          "EVO_LEVEL",
+          30,
+          "SPECIES_GARDEVOIR"
+        ],
+        [
+          "EVO_USE_ITEM_MALE",
+          "ITEM_DAWN_STONE",
+          "SPECIES_GALLADE"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          30,
+          "SPECIES_GARDEVOIR"
+        ],
+        [
+          "EVO_USE_ITEM",
+          "ITEM_DAWN_STONE",
+          "SPECIES_GALLADE"
+        ]
+      ]
+    },
+    {
+      "species": "whismur",
+      "before": [
+        [
+          "EVO_LEVEL",
+          20,
+          "SPECIES_LOUDRED"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          18,
+          "SPECIES_LOUDRED"
+        ]
+      ]
+    },
+    {
+      "species": "loudred",
+      "before": [
+        [
+          "EVO_LEVEL",
+          40,
+          "SPECIES_EXPLOUD"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          33,
+          "SPECIES_EXPLOUD"
+        ]
+      ]
+    },
+    {
+      "species": "azurill",
+      "before": [
+        [
+          "EVO_LEVEL_HAPPINESS",
+          "SPECIES_MARILL"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          10,
+          "SPECIES_MARILL"
+        ]
+      ]
+    },
+    {
+      "species": "nosepass",
+      "before": [
+        [
+          "EVO_LEVEL_MAGNETIC_FIELD",
+          "SPECIES_PROBOPASS"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL_MAGNETIC_FIELD",
+          "SPECIES_PROBOPASS"
+        ],
+        [
+          "EVO_LEVEL",
+          30,
+          "SPECIES_PROBOPASS"
+        ]
+      ]
+    },
+    {
+      "species": "skitty",
+      "before": [
+        [
+          "EVO_USE_ITEM",
+          "ITEM_MOON_STONE",
+          "SPECIES_DELCATTY"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_USE_ITEM",
+          "ITEM_MOON_STONE",
+          "SPECIES_DELCATTY"
+        ],
+        [
+          "EVO_LEVEL",
+          24,
+          "SPECIES_DELCATTY"
+        ]
+      ]
+    },
+    {
+      "species": "aron",
+      "before": [
+        [
+          "EVO_LEVEL",
+          32,
+          "SPECIES_LAIRON"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          21,
+          "SPECIES_LAIRON"
+        ]
+      ]
+    },
+    {
+      "species": "lairon",
+      "before": [
+        [
+          "EVO_LEVEL",
+          42,
+          "SPECIES_AGGRON"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          34,
+          "SPECIES_AGGRON"
+        ]
+      ]
+    },
+    {
+      "species": "meditite",
+      "before": [
+        [
+          "EVO_LEVEL",
+          37,
+          "SPECIES_MEDICHAM"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          28,
+          "SPECIES_MEDICHAM"
+        ]
+      ]
+    },
+    {
+      "species": "roselia",
+      "before": [
+        [
+          "EVO_USE_ITEM",
+          "ITEM_SHINY_STONE",
+          "SPECIES_ROSERADE"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_USE_ITEM",
+          "ITEM_SHINY_STONE",
+          "SPECIES_ROSERADE"
+        ],
+        [
+          "EVO_LEVEL",
+          31,
+          "SPECIES_ROSERADE"
+        ]
+      ]
+    },
+    {
+      "species": "gulpin",
+      "before": [
+        [
+          "EVO_LEVEL",
+          26,
+          "SPECIES_SWALOT"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          24,
+          "SPECIES_SWALOT"
+        ]
+      ]
+    },
+    {
+      "species": "carvanha",
+      "before": [
+        [
+          "EVO_LEVEL",
+          30,
+          "SPECIES_SHARPEDO"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          28,
+          "SPECIES_SHARPEDO"
+        ]
+      ]
+    },
+    {
+      "species": "wailmer",
+      "before": [
+        [
+          "EVO_LEVEL",
+          40,
+          "SPECIES_WAILORD"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          30,
+          "SPECIES_WAILORD"
+        ]
+      ]
+    },
+    {
+      "species": "numel",
+      "before": [
+        [
+          "EVO_LEVEL",
+          33,
+          "SPECIES_CAMERUPT"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          25,
+          "SPECIES_CAMERUPT"
+        ]
+      ]
+    },
+    {
+      "species": "spoink",
+      "before": [
+        [
+          "EVO_LEVEL",
+          32,
+          "SPECIES_GRUMPIG"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          26,
+          "SPECIES_GRUMPIG"
+        ]
+      ]
+    },
+    {
+      "species": "trapinch",
+      "before": [
+        [
+          "EVO_LEVEL",
+          35,
+          "SPECIES_VIBRAVA"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          30,
+          "SPECIES_VIBRAVA"
+        ]
+      ]
+    },
+    {
+      "species": "vibrava",
+      "before": [
+        [
+          "EVO_LEVEL",
+          45,
+          "SPECIES_FLYGON"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          38,
+          "SPECIES_FLYGON"
+        ]
+      ]
+    },
+    {
+      "species": "cacnea",
+      "before": [
+        [
+          "EVO_LEVEL",
+          32,
+          "SPECIES_CACTURNE"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          28,
+          "SPECIES_CACTURNE"
+        ]
+      ]
+    },
+    {
+      "species": "swablu",
+      "before": [
+        [
+          "EVO_LEVEL",
+          35,
+          "SPECIES_ALTARIA"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          30,
+          "SPECIES_ALTARIA"
+        ]
+      ]
+    },
+    {
+      "species": "barboach",
+      "before": [
+        [
+          "EVO_LEVEL",
+          30,
+          "SPECIES_WHISCASH"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          24,
+          "SPECIES_WHISCASH"
+        ]
+      ]
+    },
+    {
+      "species": "corphish",
+      "before": [
+        [
+          "EVO_LEVEL",
+          30,
+          "SPECIES_CRAWDAUNT"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          28,
+          "SPECIES_CRAWDAUNT"
+        ]
+      ]
+    },
+    {
+      "species": "baltoy",
+      "before": [
+        [
+          "EVO_LEVEL",
+          36,
+          "SPECIES_CLAYDOL"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          29,
+          "SPECIES_CLAYDOL"
+        ]
+      ]
+    },
+    {
+      "species": "lileep",
+      "before": [
+        [
+          "EVO_LEVEL",
+          40,
+          "SPECIES_CRADILY"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          30,
+          "SPECIES_CRADILY"
+        ]
+      ]
+    },
+    {
+      "species": "anorith",
+      "before": [
+        [
+          "EVO_LEVEL",
+          40,
+          "SPECIES_ARMALDO"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          30,
+          "SPECIES_ARMALDO"
+        ]
+      ]
+    },
+    {
+      "species": "feebas",
+      "before": [
+        [
+          "EVO_LEVEL_BEAUTY",
+          170,
+          "SPECIES_MILOTIC"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL_BEAUTY",
+          170,
+          "SPECIES_MILOTIC"
+        ],
+        [
+          "EVO_LEVEL",
+          20,
+          "SPECIES_MILOTIC"
+        ]
+      ]
+    },
+    {
+      "species": "shuppet",
+      "before": [
+        [
+          "EVO_LEVEL",
+          37,
+          "SPECIES_BANETTE"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          28,
+          "SPECIES_BANETTE"
+        ]
+      ]
+    },
+    {
+      "species": "duskull",
+      "before": [
+        [
+          "EVO_LEVEL",
+          37,
+          "SPECIES_DUSCLOPS"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          31,
+          "SPECIES_DUSCLOPS"
+        ]
+      ]
+    },
+    {
+      "species": "dusclops",
+      "before": [
+        [
+          "EVO_TRADE_WITH_HELD_ITEM",
+          "ITEM_REAPER_CLOTH",
+          "SPECIES_DUSKNOIR"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL_WITH_HELD_ITEM_DAY",
+          "ITEM_REAPER_CLOTH",
+          "SPECIES_DUSKNOIR"
+        ],
+        [
+          "EVO_LEVEL_WITH_HELD_ITEM_NIGHT",
+          "ITEM_REAPER_CLOTH",
+          "SPECIES_DUSKNOIR"
+        ],
+        [
+          "EVO_LEVEL",
+          39,
+          "SPECIES_DUSKNOIR"
+        ]
+      ]
+    },
+    {
+      "species": "snorunt",
+      "before": [
+        [
+          "EVO_LEVEL",
+          42,
+          "SPECIES_GLALIE"
+        ],
+        [
+          "EVO_USE_ITEM_FEMALE",
+          "ITEM_DAWN_STONE",
+          "SPECIES_FROSLASS"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          28,
+          "SPECIES_GLALIE"
+        ],
+        [
+          "EVO_USE_ITEM",
+          "ITEM_DAWN_STONE",
+          "SPECIES_FROSLASS"
+        ]
+      ]
+    },
+    {
+      "species": "spheal",
+      "before": [
+        [
+          "EVO_LEVEL",
+          32,
+          "SPECIES_SEALEO"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          22,
+          "SPECIES_SEALEO"
+        ]
+      ]
+    },
+    {
+      "species": "sealeo",
+      "before": [
+        [
+          "EVO_LEVEL",
+          44,
+          "SPECIES_WALREIN"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          34,
+          "SPECIES_WALREIN"
+        ]
+      ]
+    },
+    {
+      "species": "clamperl",
+      "before": [
+        [
+          "EVO_TRADE_WITH_HELD_ITEM",
+          "ITEM_DEEPSEATOOTH",
+          "SPECIES_HUNTAIL"
+        ],
+        [
+          "EVO_TRADE_WITH_HELD_ITEM",
+          "ITEM_DEEPSEASCALE",
+          "SPECIES_GOREBYSS"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL_WITH_HELD_ITEM_DAY",
+          "ITEM_DEEPSEATOOTH",
+          "SPECIES_HUNTAIL"
+        ],
+        [
+          "EVO_LEVEL_WITH_HELD_ITEM_NIGHT",
+          "ITEM_DEEPSEASCALE",
+          "SPECIES_GOREBYSS"
+        ],
+        [
+          "EVO_LEVEL_PID_LOW",
+          30,
+          "SPECIES_GOREBYSS"
+        ],
+        [
+          "EVO_LEVEL_PID_HIGH",
+          30,
+          "SPECIES_HUNTAIL"
+        ]
+      ]
+    },
+    {
+      "species": "bagon",
+      "before": [
+        [
+          "EVO_LEVEL",
+          30,
+          "SPECIES_SHELGON"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          24,
+          "SPECIES_SHELGON"
+        ]
+      ]
+    },
+    {
+      "species": "staravia",
+      "before": [
+        [
+          "EVO_LEVEL",
+          34,
+          "SPECIES_STARAPTOR"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          32,
+          "SPECIES_STARAPTOR"
+        ]
+      ]
+    },
+    {
+      "species": "luxio",
+      "before": [
+        [
+          "EVO_LEVEL",
+          30,
+          "SPECIES_LUXRAY"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          28,
+          "SPECIES_LUXRAY"
+        ]
+      ]
+    },
+    {
+      "species": "budew",
+      "before": [
+        [
+          "EVO_LEVEL_HAPPINESS_DAY",
+          "SPECIES_ROSELIA"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          15,
+          "SPECIES_ROSELIA"
+        ]
+      ]
+    },
+    {
+      "species": "buizel",
+      "before": [
+        [
+          "EVO_LEVEL",
+          26,
+          "SPECIES_FLOATZEL"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          23,
+          "SPECIES_FLOATZEL"
+        ]
+      ]
+    },
+    {
+      "species": "cherubi",
+      "before": [
+        [
+          "EVO_LEVEL",
+          25,
+          "SPECIES_CHERRIM"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          20,
+          "SPECIES_CHERRIM"
+        ]
+      ]
+    },
+    {
+      "species": "shellos",
+      "before": [
+        [
+          "EVO_LEVEL",
+          30,
+          "SPECIES_GASTRODON"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          25,
+          "SPECIES_GASTRODON"
+        ]
+      ]
+    },
+    {
+      "species": "buneary",
+      "before": [
+        [
+          "EVO_LEVEL_HAPPINESS",
+          "SPECIES_LOPUNNY"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL_HAPPINESS",
+          "SPECIES_LOPUNNY"
+        ],
+        [
+          "EVO_LEVEL",
+          28,
+          "SPECIES_LOPUNNY"
+        ]
+      ]
+    },
+    {
+      "species": "glameow",
+      "before": [
+        [
+          "EVO_LEVEL",
+          38,
+          "SPECIES_PURUGLY"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          27,
+          "SPECIES_PURUGLY"
+        ]
+      ]
+    },
+    {
+      "species": "chingling",
+      "before": [
+        [
+          "EVO_LEVEL_HAPPINESS_NIGHT",
+          "SPECIES_CHIMECHO"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL_HAPPINESS",
+          "SPECIES_CHIMECHO"
+        ],
+        [
+          "EVO_LEVEL",
+          15,
+          "SPECIES_CHIMECHO"
+        ]
+      ]
+    },
+    {
+      "species": "stunky",
+      "before": [
+        [
+          "EVO_LEVEL",
+          34,
+          "SPECIES_SKUNTANK"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          28,
+          "SPECIES_SKUNTANK"
+        ]
+      ]
+    },
+    {
+      "species": "bronzor",
+      "before": [
+        [
+          "EVO_LEVEL",
+          33,
+          "SPECIES_BRONZONG"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          27,
+          "SPECIES_BRONZONG"
+        ]
+      ]
+    },
+    {
+      "species": "bonsly",
+      "before": [
+        [
+          "EVO_LEVEL_KNOW_MOVE",
+          "MOVE_MIMIC",
+          "SPECIES_SUDOWOODO"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL_KNOW_MOVE",
+          "MOVE_MIMIC",
+          "SPECIES_SUDOWOODO"
+        ],
+        [
+          "EVO_LEVEL",
+          18,
+          "SPECIES_SUDOWOODO"
+        ]
+      ]
+    },
+    {
+      "species": "mime_jr",
+      "before": [
+        [
+          "EVO_LEVEL_KNOW_MOVE",
+          "MOVE_MIMIC",
+          "SPECIES_MR_MIME"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL_KNOW_MOVE",
+          "MOVE_MIMIC",
+          "SPECIES_MR_MIME"
+        ],
+        [
+          "EVO_LEVEL",
+          18,
+          "SPECIES_MR_MIME"
+        ]
+      ]
+    },
+    {
+      "species": "happiny",
+      "before": [
+        [
+          "EVO_LEVEL_WITH_HELD_ITEM_DAY",
+          "ITEM_OVAL_STONE",
+          "SPECIES_CHANSEY"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL_WITH_HELD_ITEM_DAY",
+          "ITEM_OVAL_STONE",
+          "SPECIES_CHANSEY"
+        ],
+        [
+          "EVO_LEVEL",
+          18,
+          "SPECIES_CHANSEY"
+        ]
+      ]
+    },
+    {
+      "species": "munchlax",
+      "before": [
+        [
+          "EVO_LEVEL_HAPPINESS",
+          "SPECIES_SNORLAX"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL_HAPPINESS",
+          "SPECIES_SNORLAX"
+        ],
+        [
+          "EVO_LEVEL",
+          24,
+          "SPECIES_SNORLAX"
+        ]
+      ]
+    },
+    {
+      "species": "riolu",
+      "before": [
+        [
+          "EVO_LEVEL_HAPPINESS_DAY",
+          "SPECIES_LUCARIO"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL_HAPPINESS_DAY",
+          "SPECIES_LUCARIO"
+        ],
+        [
+          "EVO_LEVEL",
+          25,
+          "SPECIES_LUCARIO"
+        ]
+      ]
+    },
+    {
+      "species": "hippopotas",
+      "before": [
+        [
+          "EVO_LEVEL",
+          34,
+          "SPECIES_HIPPOWDON"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          30,
+          "SPECIES_HIPPOWDON"
+        ]
+      ]
+    },
+    {
+      "species": "skorupi",
+      "before": [
+        [
+          "EVO_LEVEL",
+          40,
+          "SPECIES_DRAPION"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          28,
+          "SPECIES_DRAPION"
+        ]
+      ]
+    },
+    {
+      "species": "croagunk",
+      "before": [
+        [
+          "EVO_LEVEL",
+          37,
+          "SPECIES_TOXICROAK"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          24,
+          "SPECIES_TOXICROAK"
+        ]
+      ]
+    },
+    {
+      "species": "finneon",
+      "before": [
+        [
+          "EVO_LEVEL",
+          31,
+          "SPECIES_LUMINEON"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          23,
+          "SPECIES_LUMINEON"
+        ]
+      ]
+    },
+    {
+      "species": "mantyke",
+      "before": [
+        [
+          "EVO_LEVEL_SPECIES_IN_PARTY",
+          "SPECIES_REMORAID",
+          "SPECIES_MANTINE"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL_SPECIES_IN_PARTY",
+          "SPECIES_REMORAID",
+          "SPECIES_MANTINE"
+        ],
+        [
+          "EVO_LEVEL",
+          30,
+          "SPECIES_MANTINE"
+        ]
+      ]
+    },
+    {
+      "species": "snover",
+      "before": [
+        [
+          "EVO_LEVEL",
+          40,
+          "SPECIES_ABOMASNOW"
+        ]
+      ],
+      "after": [
+        [
+          "EVO_LEVEL",
+          30,
+          "SPECIES_ABOMASNOW"
+        ]
+      ]
+    },
+    {
+      "species": "phione",
+      "before": [],
+      "after": [
+        [
+          "EVO_LEVEL",
+          30,
+          "SPECIES_MANAPHY"
+        ]
+      ]
+    }
+  ],
+  "rom": "build/mega-gen1-4/pokeplatinum-mega-gen1-4.nds",
+  "rom_sha256": "61350d51aed550c27e6ecea7211309b3a709a3eb3182a7138c467add7049fb28",
+  "verification": [
+    "make rom passed",
+    "493 species / 315 evolution rules checked against rebuilt ROM",
+    "Pokemon balance data verification passed",
+    "All 519 moves and 493 learnsets verification passed",
+    "Only evolutions changed in the 135 species source files"
+  ]
+}

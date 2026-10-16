@@ -7,7 +7,10 @@
         "special_attack": 70,
         "special_defense": 70
     },
-    "types": [ "TYPE_DRAGON", "TYPE_DRAGON" ],
+    "types": [
+        "TYPE_DRAGON",
+        "TYPE_DRAGON"
+    ],
     "catch_rate": 45,
     "base_exp_reward": 144,
     "ev_yields": {
@@ -26,29 +29,80 @@
     "hatch_cycles": 40,
     "base_friendship": 35,
     "exp_rate": "EXP_RATE_SLOW",
-    "egg_groups": [ "EGG_GROUP_WATER_1", "EGG_GROUP_DRAGON" ],
-    "abilities": [ "ABILITY_SHED_SKIN", "ABILITY_MARVEL_SCALE" ],
+    "egg_groups": [
+        "EGG_GROUP_WATER_1",
+        "EGG_GROUP_DRAGON"
+    ],
+    "abilities": [
+        "ABILITY_SHED_SKIN",
+        "ABILITY_MARVEL_SCALE"
+    ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_BLUE",
     "flip_sprite": false,
     "icon_palette": 0,
     "learnset": {
         "by_level": [
-            [ 1, "MOVE_WRAP" ],
-            [ 1, "MOVE_LEER" ],
-            [ 1, "MOVE_THUNDER_WAVE" ],
-            [ 1, "MOVE_TWISTER" ],
-            [ 5, "MOVE_THUNDER_WAVE" ],
-            [ 11, "MOVE_TWISTER" ],
-            [ 15, "MOVE_DRAGON_RAGE" ],
-            [ 21, "MOVE_SLAM" ],
-            [ 25, "MOVE_AGILITY" ],
-            [ 33, "MOVE_AQUA_TAIL" ],
-            [ 39, "MOVE_DRAGON_RUSH" ],
-            [ 47, "MOVE_SAFEGUARD" ],
-            [ 53, "MOVE_DRAGON_DANCE" ],
-            [ 61, "MOVE_OUTRAGE" ],
-            [ 67, "MOVE_HYPER_BEAM" ]
+            [
+                1,
+                "MOVE_WRAP"
+            ],
+            [
+                1,
+                "MOVE_LEER"
+            ],
+            [
+                1,
+                "MOVE_THUNDER_WAVE"
+            ],
+            [
+                1,
+                "MOVE_TWISTER"
+            ],
+            [
+                5,
+                "MOVE_THUNDER_WAVE"
+            ],
+            [
+                11,
+                "MOVE_TWISTER"
+            ],
+            [
+                15,
+                "MOVE_DRAGON_RAGE"
+            ],
+            [
+                21,
+                "MOVE_SLAM"
+            ],
+            [
+                25,
+                "MOVE_AGILITY"
+            ],
+            [
+                33,
+                "MOVE_AQUA_TAIL"
+            ],
+            [
+                39,
+                "MOVE_DRAGON_RUSH"
+            ],
+            [
+                47,
+                "MOVE_SAFEGUARD"
+            ],
+            [
+                53,
+                "MOVE_DRAGON_DANCE"
+            ],
+            [
+                61,
+                "MOVE_OUTRAGE"
+            ],
+            [
+                67,
+                "MOVE_HYPER_BEAM"
+            ]
         ],
         "by_tm": [
             "TM03",
@@ -98,7 +152,7 @@
     "evolutions": [
         [
             "EVO_LEVEL",
-            55,
+            50,
             "SPECIES_DRAGONITE"
         ]
     ],

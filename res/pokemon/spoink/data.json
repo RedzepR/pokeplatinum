@@ -7,7 +7,10 @@
         "special_attack": 73,
         "special_defense": 80
     },
-    "types": [ "TYPE_PSYCHIC", "TYPE_PSYCHIC" ],
+    "types": [
+        "TYPE_PSYCHIC",
+        "TYPE_PSYCHIC"
+    ],
     "catch_rate": 255,
     "base_exp_reward": 89,
     "ev_yields": {
@@ -26,28 +29,76 @@
     "hatch_cycles": 20,
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_FAST",
-    "egg_groups": [ "EGG_GROUP_FIELD", "EGG_GROUP_FIELD" ],
-    "abilities": [ "ABILITY_THICK_FAT", "ABILITY_MAGIC_GUARD" ],
+    "egg_groups": [
+        "EGG_GROUP_FIELD",
+        "EGG_GROUP_FIELD"
+    ],
+    "abilities": [
+        "ABILITY_THICK_FAT",
+        "ABILITY_MAGIC_GUARD"
+    ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_BLACK",
     "flip_sprite": false,
     "icon_palette": 0,
     "learnset": {
         "by_level": [
-            [ 1, "MOVE_SPLASH" ],
-            [ 7, "MOVE_PSYWAVE" ],
-            [ 10, "MOVE_ODOR_SLEUTH" ],
-            [ 14, "MOVE_PSYBEAM" ],
-            [ 15, "MOVE_PSYCH_UP" ],
-            [ 18, "MOVE_CONFUSE_RAY" ],
-            [ 21, "MOVE_MAGIC_COAT" ],
-            [ 26, "MOVE_ZEN_HEADBUTT" ],
-            [ 29, "MOVE_REST" ],
-            [ 29, "MOVE_SNORE" ],
-            [ 34, "MOVE_PAYBACK" ],
-            [ 41, "MOVE_PSYCHIC" ],
-            [ 46, "MOVE_POWER_GEM" ],
-            [ 48, "MOVE_BOUNCE" ]
+            [
+                1,
+                "MOVE_SPLASH"
+            ],
+            [
+                7,
+                "MOVE_PSYWAVE"
+            ],
+            [
+                10,
+                "MOVE_ODOR_SLEUTH"
+            ],
+            [
+                14,
+                "MOVE_PSYBEAM"
+            ],
+            [
+                15,
+                "MOVE_PSYCH_UP"
+            ],
+            [
+                18,
+                "MOVE_CONFUSE_RAY"
+            ],
+            [
+                21,
+                "MOVE_MAGIC_COAT"
+            ],
+            [
+                26,
+                "MOVE_ZEN_HEADBUTT"
+            ],
+            [
+                29,
+                "MOVE_REST"
+            ],
+            [
+                29,
+                "MOVE_SNORE"
+            ],
+            [
+                34,
+                "MOVE_PAYBACK"
+            ],
+            [
+                41,
+                "MOVE_PSYCHIC"
+            ],
+            [
+                46,
+                "MOVE_POWER_GEM"
+            ],
+            [
+                48,
+                "MOVE_BOUNCE"
+            ]
         ],
         "by_tm": [
             "TM04",
@@ -112,7 +163,7 @@
     "evolutions": [
         [
             "EVO_LEVEL",
-            32,
+            26,
             "SPECIES_GRUMPIG"
         ]
     ],

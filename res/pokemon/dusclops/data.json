@@ -7,7 +7,10 @@
         "special_attack": 60,
         "special_defense": 130
     },
-    "types": [ "TYPE_GHOST", "TYPE_DARK" ],
+    "types": [
+        "TYPE_GHOST",
+        "TYPE_DARK"
+    ],
     "catch_rate": 90,
     "base_exp_reward": 179,
     "ev_yields": {
@@ -26,34 +29,100 @@
     "hatch_cycles": 25,
     "base_friendship": 35,
     "exp_rate": "EXP_RATE_FAST",
-    "egg_groups": [ "EGG_GROUP_AMORPHOUS", "EGG_GROUP_AMORPHOUS" ],
-    "abilities": [ "ABILITY_PRESSURE", "ABILITY_FRISK" ],
+    "egg_groups": [
+        "EGG_GROUP_AMORPHOUS",
+        "EGG_GROUP_AMORPHOUS"
+    ],
+    "abilities": [
+        "ABILITY_PRESSURE",
+        "ABILITY_FRISK"
+    ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_BLACK",
     "flip_sprite": false,
     "icon_palette": 0,
     "learnset": {
         "by_level": [
-            [ 1, "MOVE_FIRE_PUNCH" ],
-            [ 1, "MOVE_ICE_PUNCH" ],
-            [ 1, "MOVE_THUNDER_PUNCH" ],
-            [ 1, "MOVE_GRAVITY" ],
-            [ 1, "MOVE_BIND" ],
-            [ 1, "MOVE_LEER" ],
-            [ 1, "MOVE_NIGHT_SHADE" ],
-            [ 1, "MOVE_DISABLE" ],
-            [ 6, "MOVE_DISABLE" ],
-            [ 9, "MOVE_FORESIGHT" ],
-            [ 14, "MOVE_ASTONISH" ],
-            [ 17, "MOVE_CONFUSE_RAY" ],
-            [ 22, "MOVE_SHADOW_SNEAK" ],
-            [ 25, "MOVE_PURSUIT" ],
-            [ 30, "MOVE_CURSE" ],
-            [ 33, "MOVE_WILL_O_WISP" ],
-            [ 37, "MOVE_SHADOW_PUNCH" ],
-            [ 43, "MOVE_MEAN_LOOK" ],
-            [ 51, "MOVE_PAYBACK" ],
-            [ 61, "MOVE_FUTURE_SIGHT" ]
+            [
+                1,
+                "MOVE_FIRE_PUNCH"
+            ],
+            [
+                1,
+                "MOVE_ICE_PUNCH"
+            ],
+            [
+                1,
+                "MOVE_THUNDER_PUNCH"
+            ],
+            [
+                1,
+                "MOVE_GRAVITY"
+            ],
+            [
+                1,
+                "MOVE_BIND"
+            ],
+            [
+                1,
+                "MOVE_LEER"
+            ],
+            [
+                1,
+                "MOVE_NIGHT_SHADE"
+            ],
+            [
+                1,
+                "MOVE_DISABLE"
+            ],
+            [
+                6,
+                "MOVE_DISABLE"
+            ],
+            [
+                9,
+                "MOVE_FORESIGHT"
+            ],
+            [
+                14,
+                "MOVE_ASTONISH"
+            ],
+            [
+                17,
+                "MOVE_CONFUSE_RAY"
+            ],
+            [
+                22,
+                "MOVE_SHADOW_SNEAK"
+            ],
+            [
+                25,
+                "MOVE_PURSUIT"
+            ],
+            [
+                30,
+                "MOVE_CURSE"
+            ],
+            [
+                33,
+                "MOVE_WILL_O_WISP"
+            ],
+            [
+                37,
+                "MOVE_SHADOW_PUNCH"
+            ],
+            [
+                43,
+                "MOVE_MEAN_LOOK"
+            ],
+            [
+                51,
+                "MOVE_PAYBACK"
+            ],
+            [
+                61,
+                "MOVE_FUTURE_SIGHT"
+            ]
         ],
         "by_tm": [
             "TM01",
@@ -119,8 +188,18 @@
     },
     "evolutions": [
         [
-            "EVO_TRADE_WITH_HELD_ITEM",
+            "EVO_LEVEL_WITH_HELD_ITEM_DAY",
             "ITEM_REAPER_CLOTH",
+            "SPECIES_DUSKNOIR"
+        ],
+        [
+            "EVO_LEVEL_WITH_HELD_ITEM_NIGHT",
+            "ITEM_REAPER_CLOTH",
+            "SPECIES_DUSKNOIR"
+        ],
+        [
+            "EVO_LEVEL",
+            39,
             "SPECIES_DUSKNOIR"
         ]
     ],

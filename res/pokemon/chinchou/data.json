@@ -7,7 +7,10 @@
         "special_attack": 61,
         "special_defense": 59
     },
-    "types": [ "TYPE_WATER", "TYPE_ELECTRIC" ],
+    "types": [
+        "TYPE_WATER",
+        "TYPE_ELECTRIC"
+    ],
     "catch_rate": 190,
     "base_exp_reward": 90,
     "ev_yields": {
@@ -26,28 +29,76 @@
     "hatch_cycles": 20,
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_SLOW",
-    "egg_groups": [ "EGG_GROUP_WATER_2", "EGG_GROUP_WATER_2" ],
-    "abilities": [ "ABILITY_VOLT_ABSORB", "ABILITY_WATER_ABSORB" ],
+    "egg_groups": [
+        "EGG_GROUP_WATER_2",
+        "EGG_GROUP_WATER_2"
+    ],
+    "abilities": [
+        "ABILITY_VOLT_ABSORB",
+        "ABILITY_WATER_ABSORB"
+    ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_BLUE",
     "flip_sprite": false,
     "icon_palette": 2,
     "learnset": {
         "by_level": [
-            [ 1, "MOVE_BUBBLE" ],
-            [ 1, "MOVE_SUPERSONIC" ],
-            [ 6, "MOVE_THUNDER_WAVE" ],
-            [ 9, "MOVE_FLAIL" ],
-            [ 12, "MOVE_WATER_GUN" ],
-            [ 17, "MOVE_CONFUSE_RAY" ],
-            [ 20, "MOVE_SPARK" ],
-            [ 23, "MOVE_TAKE_DOWN" ],
-            [ 28, "MOVE_BUBBLE_BEAM" ],
-            [ 31, "MOVE_SIGNAL_BEAM" ],
-            [ 34, "MOVE_DISCHARGE" ],
-            [ 39, "MOVE_AQUA_RING" ],
-            [ 42, "MOVE_HYDRO_PUMP" ],
-            [ 45, "MOVE_CHARGE" ]
+            [
+                1,
+                "MOVE_BUBBLE"
+            ],
+            [
+                1,
+                "MOVE_SUPERSONIC"
+            ],
+            [
+                6,
+                "MOVE_THUNDER_WAVE"
+            ],
+            [
+                9,
+                "MOVE_FLAIL"
+            ],
+            [
+                12,
+                "MOVE_WATER_GUN"
+            ],
+            [
+                17,
+                "MOVE_CONFUSE_RAY"
+            ],
+            [
+                20,
+                "MOVE_SPARK"
+            ],
+            [
+                23,
+                "MOVE_TAKE_DOWN"
+            ],
+            [
+                28,
+                "MOVE_BUBBLE_BEAM"
+            ],
+            [
+                31,
+                "MOVE_SIGNAL_BEAM"
+            ],
+            [
+                34,
+                "MOVE_DISCHARGE"
+            ],
+            [
+                39,
+                "MOVE_AQUA_RING"
+            ],
+            [
+                42,
+                "MOVE_HYDRO_PUMP"
+            ],
+            [
+                45,
+                "MOVE_CHARGE"
+            ]
         ],
         "by_tm": [
             "TM03",
@@ -102,7 +153,7 @@
     "evolutions": [
         [
             "EVO_LEVEL",
-            27,
+            24,
             "SPECIES_LANTURN"
         ]
     ],

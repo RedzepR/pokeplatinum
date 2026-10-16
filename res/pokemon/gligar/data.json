@@ -7,7 +7,10 @@
         "special_attack": 35,
         "special_defense": 68
     },
-    "types": [ "TYPE_GROUND", "TYPE_FLYING" ],
+    "types": [
+        "TYPE_GROUND",
+        "TYPE_FLYING"
+    ],
     "catch_rate": 60,
     "base_exp_reward": 108,
     "ev_yields": {
@@ -26,27 +29,72 @@
     "hatch_cycles": 20,
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_MEDIUM_SLOW",
-    "egg_groups": [ "EGG_GROUP_BUG", "EGG_GROUP_BUG" ],
-    "abilities": [ "ABILITY_POISON_HEAL", "ABILITY_DRY_SKIN" ],
+    "egg_groups": [
+        "EGG_GROUP_BUG",
+        "EGG_GROUP_BUG"
+    ],
+    "abilities": [
+        "ABILITY_POISON_HEAL",
+        "ABILITY_DRY_SKIN"
+    ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_PURPLE",
     "flip_sprite": false,
     "icon_palette": 2,
     "learnset": {
         "by_level": [
-            [ 1, "MOVE_POISON_STING" ],
-            [ 5, "MOVE_SAND_ATTACK" ],
-            [ 9, "MOVE_HARDEN" ],
-            [ 12, "MOVE_KNOCK_OFF" ],
-            [ 16, "MOVE_QUICK_ATTACK" ],
-            [ 20, "MOVE_FURY_CUTTER" ],
-            [ 23, "MOVE_FAINT_ATTACK" ],
-            [ 27, "MOVE_SCREECH" ],
-            [ 31, "MOVE_SLASH" ],
-            [ 34, "MOVE_SWORDS_DANCE" ],
-            [ 38, "MOVE_U_TURN" ],
-            [ 42, "MOVE_X_SCISSOR" ],
-            [ 45, "MOVE_GUILLOTINE" ]
+            [
+                1,
+                "MOVE_POISON_STING"
+            ],
+            [
+                5,
+                "MOVE_SAND_ATTACK"
+            ],
+            [
+                9,
+                "MOVE_HARDEN"
+            ],
+            [
+                12,
+                "MOVE_KNOCK_OFF"
+            ],
+            [
+                16,
+                "MOVE_QUICK_ATTACK"
+            ],
+            [
+                20,
+                "MOVE_FURY_CUTTER"
+            ],
+            [
+                23,
+                "MOVE_FAINT_ATTACK"
+            ],
+            [
+                27,
+                "MOVE_SCREECH"
+            ],
+            [
+                31,
+                "MOVE_SLASH"
+            ],
+            [
+                34,
+                "MOVE_SWORDS_DANCE"
+            ],
+            [
+                38,
+                "MOVE_U_TURN"
+            ],
+            [
+                42,
+                "MOVE_X_SCISSOR"
+            ],
+            [
+                45,
+                "MOVE_GUILLOTINE"
+            ]
         ],
         "by_tm": [
             "TM06",
@@ -123,6 +171,16 @@
         [
             "EVO_LEVEL_WITH_HELD_ITEM_NIGHT",
             "ITEM_RAZOR_FANG",
+            "SPECIES_GLISCOR"
+        ],
+        [
+            "EVO_LEVEL_WITH_HELD_ITEM_DAY",
+            "ITEM_RAZOR_FANG",
+            "SPECIES_GLISCOR"
+        ],
+        [
+            "EVO_LEVEL",
+            34,
             "SPECIES_GLISCOR"
         ]
     ],

@@ -7,7 +7,10 @@
         "special_attack": 30,
         "special_defense": 30
     },
-    "types": [ "TYPE_ICE", "TYPE_GROUND" ],
+    "types": [
+        "TYPE_ICE",
+        "TYPE_GROUND"
+    ],
     "catch_rate": 225,
     "base_exp_reward": 78,
     "ev_yields": {
@@ -26,28 +29,76 @@
     "hatch_cycles": 20,
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_SLOW",
-    "egg_groups": [ "EGG_GROUP_FIELD", "EGG_GROUP_FIELD" ],
-    "abilities": [ "ABILITY_THICK_FAT", "ABILITY_SNOW_CLOAK" ],
+    "egg_groups": [
+        "EGG_GROUP_FIELD",
+        "EGG_GROUP_FIELD"
+    ],
+    "abilities": [
+        "ABILITY_THICK_FAT",
+        "ABILITY_SNOW_CLOAK"
+    ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_BROWN",
     "flip_sprite": false,
     "icon_palette": 2,
     "learnset": {
         "by_level": [
-            [ 1, "MOVE_TACKLE" ],
-            [ 1, "MOVE_ODOR_SLEUTH" ],
-            [ 4, "MOVE_MUD_SPORT" ],
-            [ 8, "MOVE_POWDER_SNOW" ],
-            [ 13, "MOVE_MUD_SLAP" ],
-            [ 16, "MOVE_ENDURE" ],
-            [ 20, "MOVE_MUD_BOMB" ],
-            [ 25, "MOVE_ICY_WIND" ],
-            [ 28, "MOVE_ICE_SHARD" ],
-            [ 32, "MOVE_TAKE_DOWN" ],
-            [ 37, "MOVE_EARTHQUAKE" ],
-            [ 40, "MOVE_MIST" ],
-            [ 44, "MOVE_BLIZZARD" ],
-            [ 49, "MOVE_AMNESIA" ]
+            [
+                1,
+                "MOVE_TACKLE"
+            ],
+            [
+                1,
+                "MOVE_ODOR_SLEUTH"
+            ],
+            [
+                4,
+                "MOVE_MUD_SPORT"
+            ],
+            [
+                8,
+                "MOVE_POWDER_SNOW"
+            ],
+            [
+                13,
+                "MOVE_MUD_SLAP"
+            ],
+            [
+                16,
+                "MOVE_ENDURE"
+            ],
+            [
+                20,
+                "MOVE_MUD_BOMB"
+            ],
+            [
+                25,
+                "MOVE_ICY_WIND"
+            ],
+            [
+                28,
+                "MOVE_ICE_SHARD"
+            ],
+            [
+                32,
+                "MOVE_TAKE_DOWN"
+            ],
+            [
+                37,
+                "MOVE_EARTHQUAKE"
+            ],
+            [
+                40,
+                "MOVE_MIST"
+            ],
+            [
+                44,
+                "MOVE_BLIZZARD"
+            ],
+            [
+                49,
+                "MOVE_AMNESIA"
+            ]
         ],
         "by_tm": [
             "TM05",
@@ -107,7 +158,7 @@
     "evolutions": [
         [
             "EVO_LEVEL",
-            33,
+            24,
             "SPECIES_PILOSWINE"
         ]
     ],

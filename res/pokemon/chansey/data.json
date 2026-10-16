@@ -7,7 +7,10 @@
         "special_attack": 55,
         "special_defense": 105
     },
-    "types": [ "TYPE_FAIRY", "TYPE_FAIRY" ],
+    "types": [
+        "TYPE_FAIRY",
+        "TYPE_FAIRY"
+    ],
     "catch_rate": 30,
     "base_exp_reward": 255,
     "ev_yields": {
@@ -26,28 +29,76 @@
     "hatch_cycles": 40,
     "base_friendship": 140,
     "exp_rate": "EXP_RATE_FAST",
-    "egg_groups": [ "EGG_GROUP_FAIRY", "EGG_GROUP_FAIRY" ],
-    "abilities": [ "ABILITY_REGENERATOR", "ABILITY_NATURAL_CURE" ],
+    "egg_groups": [
+        "EGG_GROUP_FAIRY",
+        "EGG_GROUP_FAIRY"
+    ],
+    "abilities": [
+        "ABILITY_REGENERATOR",
+        "ABILITY_NATURAL_CURE"
+    ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_PINK",
     "flip_sprite": false,
     "icon_palette": 0,
     "learnset": {
         "by_level": [
-            [ 1, "MOVE_POUND" ],
-            [ 1, "MOVE_GROWL" ],
-            [ 5, "MOVE_TAIL_WHIP" ],
-            [ 9, "MOVE_REFRESH" ],
-            [ 12, "MOVE_SOFTBOILED" ],
-            [ 16, "MOVE_DOUBLE_SLAP" ],
-            [ 20, "MOVE_MINIMIZE" ],
-            [ 23, "MOVE_SING" ],
-            [ 27, "MOVE_FLING" ],
-            [ 31, "MOVE_DEFENSE_CURL" ],
-            [ 34, "MOVE_LIGHT_SCREEN" ],
-            [ 38, "MOVE_EGG_BOMB" ],
-            [ 42, "MOVE_HEALING_WISH" ],
-            [ 46, "MOVE_DOUBLE_EDGE" ]
+            [
+                1,
+                "MOVE_POUND"
+            ],
+            [
+                1,
+                "MOVE_GROWL"
+            ],
+            [
+                5,
+                "MOVE_TAIL_WHIP"
+            ],
+            [
+                9,
+                "MOVE_REFRESH"
+            ],
+            [
+                12,
+                "MOVE_SOFTBOILED"
+            ],
+            [
+                16,
+                "MOVE_DOUBLE_SLAP"
+            ],
+            [
+                20,
+                "MOVE_MINIMIZE"
+            ],
+            [
+                23,
+                "MOVE_SING"
+            ],
+            [
+                27,
+                "MOVE_FLING"
+            ],
+            [
+                31,
+                "MOVE_DEFENSE_CURL"
+            ],
+            [
+                34,
+                "MOVE_LIGHT_SCREEN"
+            ],
+            [
+                38,
+                "MOVE_EGG_BOMB"
+            ],
+            [
+                42,
+                "MOVE_HEALING_WISH"
+            ],
+            [
+                46,
+                "MOVE_DOUBLE_EDGE"
+            ]
         ],
         "by_tm": [
             "TM01",
@@ -133,7 +184,15 @@
         ]
     },
     "evolutions": [
-        [ "EVO_LEVEL_HAPPINESS", "SPECIES_BLISSEY" ]
+        [
+            "EVO_LEVEL_HAPPINESS",
+            "SPECIES_BLISSEY"
+        ],
+        [
+            "EVO_LEVEL",
+            40,
+            "SPECIES_BLISSEY"
+        ]
     ],
     "offspring": "SPECIES_HAPPINY",
     "footprint": {

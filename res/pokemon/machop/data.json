@@ -7,7 +7,10 @@
         "special_attack": 35,
         "special_defense": 36
     },
-    "types": [ "TYPE_FIGHTING", "TYPE_FIGHTING" ],
+    "types": [
+        "TYPE_FIGHTING",
+        "TYPE_FIGHTING"
+    ],
     "catch_rate": 180,
     "base_exp_reward": 75,
     "ev_yields": {
@@ -26,27 +29,72 @@
     "hatch_cycles": 20,
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_MEDIUM_SLOW",
-    "egg_groups": [ "EGG_GROUP_HUMAN_LIKE", "EGG_GROUP_HUMAN_LIKE" ],
-    "abilities": [ "ABILITY_NO_GUARD", "ABILITY_GUTS" ],
+    "egg_groups": [
+        "EGG_GROUP_HUMAN_LIKE",
+        "EGG_GROUP_HUMAN_LIKE"
+    ],
+    "abilities": [
+        "ABILITY_NO_GUARD",
+        "ABILITY_GUTS"
+    ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_GRAY",
     "flip_sprite": false,
     "icon_palette": 0,
     "learnset": {
         "by_level": [
-            [ 1, "MOVE_LOW_KICK" ],
-            [ 1, "MOVE_LEER" ],
-            [ 7, "MOVE_FOCUS_ENERGY" ],
-            [ 10, "MOVE_KARATE_CHOP" ],
-            [ 13, "MOVE_FORESIGHT" ],
-            [ 19, "MOVE_SEISMIC_TOSS" ],
-            [ 22, "MOVE_REVENGE" ],
-            [ 25, "MOVE_VITAL_THROW" ],
-            [ 31, "MOVE_SUBMISSION" ],
-            [ 34, "MOVE_WAKE_UP_SLAP" ],
-            [ 37, "MOVE_CROSS_CHOP" ],
-            [ 43, "MOVE_SCARY_FACE" ],
-            [ 46, "MOVE_DYNAMIC_PUNCH" ]
+            [
+                1,
+                "MOVE_LOW_KICK"
+            ],
+            [
+                1,
+                "MOVE_LEER"
+            ],
+            [
+                7,
+                "MOVE_FOCUS_ENERGY"
+            ],
+            [
+                10,
+                "MOVE_KARATE_CHOP"
+            ],
+            [
+                13,
+                "MOVE_FORESIGHT"
+            ],
+            [
+                19,
+                "MOVE_SEISMIC_TOSS"
+            ],
+            [
+                22,
+                "MOVE_REVENGE"
+            ],
+            [
+                25,
+                "MOVE_VITAL_THROW"
+            ],
+            [
+                31,
+                "MOVE_SUBMISSION"
+            ],
+            [
+                34,
+                "MOVE_WAKE_UP_SLAP"
+            ],
+            [
+                37,
+                "MOVE_CROSS_CHOP"
+            ],
+            [
+                43,
+                "MOVE_SCARY_FACE"
+            ],
+            [
+                46,
+                "MOVE_DYNAMIC_PUNCH"
+            ]
         ],
         "by_tm": [
             "TM01",
@@ -113,7 +161,7 @@
     "evolutions": [
         [
             "EVO_LEVEL",
-            28,
+            24,
             "SPECIES_MACHOKE"
         ]
     ],

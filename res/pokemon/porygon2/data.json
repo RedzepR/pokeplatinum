@@ -7,7 +7,10 @@
         "special_attack": 105,
         "special_defense": 95
     },
-    "types": [ "TYPE_ELECTRIC", "TYPE_PSYCHIC" ],
+    "types": [
+        "TYPE_ELECTRIC",
+        "TYPE_PSYCHIC"
+    ],
     "catch_rate": 45,
     "base_exp_reward": 180,
     "ev_yields": {
@@ -26,30 +29,84 @@
     "hatch_cycles": 20,
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_MEDIUM_FAST",
-    "egg_groups": [ "EGG_GROUP_MINERAL", "EGG_GROUP_MINERAL" ],
-    "abilities": [ "ABILITY_TRACE", "ABILITY_DOWNLOAD" ],
+    "egg_groups": [
+        "EGG_GROUP_MINERAL",
+        "EGG_GROUP_MINERAL"
+    ],
+    "abilities": [
+        "ABILITY_TRACE",
+        "ABILITY_DOWNLOAD"
+    ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_RED",
     "flip_sprite": false,
     "icon_palette": 0,
     "learnset": {
         "by_level": [
-            [ 1, "MOVE_CONVERSION_2" ],
-            [ 1, "MOVE_TACKLE" ],
-            [ 1, "MOVE_CONVERSION" ],
-            [ 1, "MOVE_DEFENSE_CURL" ],
-            [ 7, "MOVE_PSYBEAM" ],
-            [ 12, "MOVE_AGILITY" ],
-            [ 18, "MOVE_RECOVER" ],
-            [ 23, "MOVE_MAGNET_RISE" ],
-            [ 29, "MOVE_SIGNAL_BEAM" ],
-            [ 34, "MOVE_RECYCLE" ],
-            [ 40, "MOVE_DISCHARGE" ],
-            [ 45, "MOVE_LOCK_ON" ],
-            [ 51, "MOVE_TRI_ATTACK" ],
-            [ 56, "MOVE_MAGIC_COAT" ],
-            [ 62, "MOVE_ZAP_CANNON" ],
-            [ 67, "MOVE_HYPER_BEAM" ]
+            [
+                1,
+                "MOVE_CONVERSION_2"
+            ],
+            [
+                1,
+                "MOVE_TACKLE"
+            ],
+            [
+                1,
+                "MOVE_CONVERSION"
+            ],
+            [
+                1,
+                "MOVE_DEFENSE_CURL"
+            ],
+            [
+                7,
+                "MOVE_PSYBEAM"
+            ],
+            [
+                12,
+                "MOVE_AGILITY"
+            ],
+            [
+                18,
+                "MOVE_RECOVER"
+            ],
+            [
+                23,
+                "MOVE_MAGNET_RISE"
+            ],
+            [
+                29,
+                "MOVE_SIGNAL_BEAM"
+            ],
+            [
+                34,
+                "MOVE_RECYCLE"
+            ],
+            [
+                40,
+                "MOVE_DISCHARGE"
+            ],
+            [
+                45,
+                "MOVE_LOCK_ON"
+            ],
+            [
+                51,
+                "MOVE_TRI_ATTACK"
+            ],
+            [
+                56,
+                "MOVE_MAGIC_COAT"
+            ],
+            [
+                62,
+                "MOVE_ZAP_CANNON"
+            ],
+            [
+                67,
+                "MOVE_HYPER_BEAM"
+            ]
         ],
         "by_tm": [
             "TM06",
@@ -101,8 +158,18 @@
     },
     "evolutions": [
         [
-            "EVO_TRADE_WITH_HELD_ITEM",
+            "EVO_LEVEL_WITH_HELD_ITEM_DAY",
             "ITEM_DUBIOUS_DISC",
+            "SPECIES_PORYGON_Z"
+        ],
+        [
+            "EVO_LEVEL_WITH_HELD_ITEM_NIGHT",
+            "ITEM_DUBIOUS_DISC",
+            "SPECIES_PORYGON_Z"
+        ],
+        [
+            "EVO_LEVEL",
+            42,
             "SPECIES_PORYGON_Z"
         ]
     ],

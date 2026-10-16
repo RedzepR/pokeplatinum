@@ -7,7 +7,10 @@
         "special_attack": 40,
         "special_defense": 53
     },
-    "types": [ "TYPE_POISON", "TYPE_DARK" ],
+    "types": [
+        "TYPE_POISON",
+        "TYPE_DARK"
+    ],
     "catch_rate": 190,
     "base_exp_reward": 90,
     "ev_yields": {
@@ -26,28 +29,76 @@
     "hatch_cycles": 20,
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_MEDIUM_FAST",
-    "egg_groups": [ "EGG_GROUP_AMORPHOUS", "EGG_GROUP_AMORPHOUS" ],
-    "abilities": [ "ABILITY_POISON_POINT", "ABILITY_HUSTLE" ],
+    "egg_groups": [
+        "EGG_GROUP_AMORPHOUS",
+        "EGG_GROUP_AMORPHOUS"
+    ],
+    "abilities": [
+        "ABILITY_POISON_POINT",
+        "ABILITY_HUSTLE"
+    ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_PURPLE",
     "flip_sprite": false,
     "icon_palette": 2,
     "learnset": {
         "by_level": [
-            [ 1, "MOVE_POISON_GAS" ],
-            [ 1, "MOVE_POUND" ],
-            [ 4, "MOVE_HARDEN" ],
-            [ 7, "MOVE_MUD_SLAP" ],
-            [ 12, "MOVE_DISABLE" ],
-            [ 17, "MOVE_MINIMIZE" ],
-            [ 20, "MOVE_SLUDGE" ],
-            [ 23, "MOVE_MUD_BOMB" ],
-            [ 28, "MOVE_FLING" ],
-            [ 33, "MOVE_SCREECH" ],
-            [ 36, "MOVE_SLUDGE_BOMB" ],
-            [ 39, "MOVE_ACID_ARMOR" ],
-            [ 44, "MOVE_GUNK_SHOT" ],
-            [ 49, "MOVE_MEMENTO" ]
+            [
+                1,
+                "MOVE_POISON_GAS"
+            ],
+            [
+                1,
+                "MOVE_POUND"
+            ],
+            [
+                4,
+                "MOVE_HARDEN"
+            ],
+            [
+                7,
+                "MOVE_MUD_SLAP"
+            ],
+            [
+                12,
+                "MOVE_DISABLE"
+            ],
+            [
+                17,
+                "MOVE_MINIMIZE"
+            ],
+            [
+                20,
+                "MOVE_SLUDGE"
+            ],
+            [
+                23,
+                "MOVE_MUD_BOMB"
+            ],
+            [
+                28,
+                "MOVE_FLING"
+            ],
+            [
+                33,
+                "MOVE_SCREECH"
+            ],
+            [
+                36,
+                "MOVE_SLUDGE_BOMB"
+            ],
+            [
+                39,
+                "MOVE_ACID_ARMOR"
+            ],
+            [
+                44,
+                "MOVE_GUNK_SHOT"
+            ],
+            [
+                49,
+                "MOVE_MEMENTO"
+            ]
         ],
         "by_tm": [
             "TM06",
@@ -113,7 +164,7 @@
     "evolutions": [
         [
             "EVO_LEVEL",
-            38,
+            28,
             "SPECIES_MUK"
         ]
     ],

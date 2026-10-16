@@ -7,7 +7,10 @@
         "special_attack": 66,
         "special_defense": 45
     },
-    "types": [ "TYPE_POISON", "TYPE_FIRE" ],
+    "types": [
+        "TYPE_POISON",
+        "TYPE_FIRE"
+    ],
     "catch_rate": 190,
     "base_exp_reward": 114,
     "ev_yields": {
@@ -26,27 +29,72 @@
     "hatch_cycles": 20,
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_MEDIUM_FAST",
-    "egg_groups": [ "EGG_GROUP_AMORPHOUS", "EGG_GROUP_AMORPHOUS" ],
-    "abilities": [ "ABILITY_LEVITATE", "ABILITY_AFTERMATH" ],
+    "egg_groups": [
+        "EGG_GROUP_AMORPHOUS",
+        "EGG_GROUP_AMORPHOUS"
+    ],
+    "abilities": [
+        "ABILITY_LEVITATE",
+        "ABILITY_AFTERMATH"
+    ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_PURPLE",
     "flip_sprite": false,
     "icon_palette": 2,
     "learnset": {
         "by_level": [
-            [ 1, "MOVE_POISON_GAS" ],
-            [ 1, "MOVE_TACKLE" ],
-            [ 6, "MOVE_SMOG" ],
-            [ 10, "MOVE_SMOKE_SCREEN" ],
-            [ 15, "MOVE_ASSURANCE" ],
-            [ 19, "MOVE_SELFDESTRUCT" ],
-            [ 24, "MOVE_SLUDGE" ],
-            [ 28, "MOVE_HAZE" ],
-            [ 33, "MOVE_GYRO_BALL" ],
-            [ 37, "MOVE_EXPLOSION" ],
-            [ 42, "MOVE_SLUDGE_BOMB" ],
-            [ 46, "MOVE_DESTINY_BOND" ],
-            [ 51, "MOVE_MEMENTO" ]
+            [
+                1,
+                "MOVE_POISON_GAS"
+            ],
+            [
+                1,
+                "MOVE_TACKLE"
+            ],
+            [
+                6,
+                "MOVE_SMOG"
+            ],
+            [
+                10,
+                "MOVE_SMOKE_SCREEN"
+            ],
+            [
+                15,
+                "MOVE_ASSURANCE"
+            ],
+            [
+                19,
+                "MOVE_SELFDESTRUCT"
+            ],
+            [
+                24,
+                "MOVE_SLUDGE"
+            ],
+            [
+                28,
+                "MOVE_HAZE"
+            ],
+            [
+                33,
+                "MOVE_GYRO_BALL"
+            ],
+            [
+                37,
+                "MOVE_EXPLOSION"
+            ],
+            [
+                42,
+                "MOVE_SLUDGE_BOMB"
+            ],
+            [
+                46,
+                "MOVE_DESTINY_BOND"
+            ],
+            [
+                51,
+                "MOVE_MEMENTO"
+            ]
         ],
         "by_tm": [
             "TM06",
@@ -105,7 +153,7 @@
     "evolutions": [
         [
             "EVO_LEVEL",
-            35,
+            28,
             "SPECIES_WEEZING"
         ]
     ],

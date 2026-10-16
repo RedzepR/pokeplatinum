@@ -7,7 +7,10 @@
         "special_attack": 65,
         "special_defense": 70
     },
-    "types": [ "TYPE_ROCK", "TYPE_GROUND" ],
+    "types": [
+        "TYPE_ROCK",
+        "TYPE_GROUND"
+    ],
     "catch_rate": 45,
     "base_exp_reward": 144,
     "ev_yields": {
@@ -26,29 +29,80 @@
     "hatch_cycles": 40,
     "base_friendship": 35,
     "exp_rate": "EXP_RATE_SLOW",
-    "egg_groups": [ "EGG_GROUP_MONSTER", "EGG_GROUP_MONSTER" ],
-    "abilities": [ "ABILITY_SHED_SKIN", "ABILITY_SOLID_ROCK" ],
+    "egg_groups": [
+        "EGG_GROUP_MONSTER",
+        "EGG_GROUP_MONSTER"
+    ],
+    "abilities": [
+        "ABILITY_SHED_SKIN",
+        "ABILITY_SOLID_ROCK"
+    ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_GRAY",
     "flip_sprite": false,
     "icon_palette": 0,
     "learnset": {
         "by_level": [
-            [ 1, "MOVE_BITE" ],
-            [ 1, "MOVE_LEER" ],
-            [ 1, "MOVE_SANDSTORM" ],
-            [ 1, "MOVE_SCREECH" ],
-            [ 5, "MOVE_SANDSTORM" ],
-            [ 10, "MOVE_SCREECH" ],
-            [ 14, "MOVE_ROCK_SLIDE" ],
-            [ 19, "MOVE_SCARY_FACE" ],
-            [ 23, "MOVE_THRASH" ],
-            [ 28, "MOVE_DARK_PULSE" ],
-            [ 34, "MOVE_PAYBACK" ],
-            [ 41, "MOVE_CRUNCH" ],
-            [ 47, "MOVE_EARTHQUAKE" ],
-            [ 54, "MOVE_STONE_EDGE" ],
-            [ 60, "MOVE_HYPER_BEAM" ]
+            [
+                1,
+                "MOVE_BITE"
+            ],
+            [
+                1,
+                "MOVE_LEER"
+            ],
+            [
+                1,
+                "MOVE_SANDSTORM"
+            ],
+            [
+                1,
+                "MOVE_SCREECH"
+            ],
+            [
+                5,
+                "MOVE_SANDSTORM"
+            ],
+            [
+                10,
+                "MOVE_SCREECH"
+            ],
+            [
+                14,
+                "MOVE_ROCK_SLIDE"
+            ],
+            [
+                19,
+                "MOVE_SCARY_FACE"
+            ],
+            [
+                23,
+                "MOVE_THRASH"
+            ],
+            [
+                28,
+                "MOVE_DARK_PULSE"
+            ],
+            [
+                34,
+                "MOVE_PAYBACK"
+            ],
+            [
+                41,
+                "MOVE_CRUNCH"
+            ],
+            [
+                47,
+                "MOVE_EARTHQUAKE"
+            ],
+            [
+                54,
+                "MOVE_STONE_EDGE"
+            ],
+            [
+                60,
+                "MOVE_HYPER_BEAM"
+            ]
         ],
         "by_tm": [
             "TM06",
@@ -100,7 +154,7 @@
     "evolutions": [
         [
             "EVO_LEVEL",
-            55,
+            50,
             "SPECIES_TYRANITAR"
         ]
     ],

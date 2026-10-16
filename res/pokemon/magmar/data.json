@@ -7,7 +7,10 @@
         "special_attack": 105,
         "special_defense": 85
     },
-    "types": [ "TYPE_FIRE", "TYPE_POISON" ],
+    "types": [
+        "TYPE_FIRE",
+        "TYPE_POISON"
+    ],
     "catch_rate": 45,
     "base_exp_reward": 167,
     "ev_yields": {
@@ -26,27 +29,72 @@
     "hatch_cycles": 25,
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_MEDIUM_FAST",
-    "egg_groups": [ "EGG_GROUP_HUMAN_LIKE", "EGG_GROUP_HUMAN_LIKE" ],
-    "abilities": [ "ABILITY_FLAME_BODY", "ABILITY_IRON_FIST" ],
+    "egg_groups": [
+        "EGG_GROUP_HUMAN_LIKE",
+        "EGG_GROUP_HUMAN_LIKE"
+    ],
+    "abilities": [
+        "ABILITY_FLAME_BODY",
+        "ABILITY_IRON_FIST"
+    ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_RED",
     "flip_sprite": false,
     "icon_palette": 0,
     "learnset": {
         "by_level": [
-            [ 1, "MOVE_SMOG" ],
-            [ 1, "MOVE_LEER" ],
-            [ 1, "MOVE_EMBER" ],
-            [ 7, "MOVE_EMBER" ],
-            [ 10, "MOVE_SMOKE_SCREEN" ],
-            [ 16, "MOVE_FAINT_ATTACK" ],
-            [ 19, "MOVE_FIRE_SPIN" ],
-            [ 25, "MOVE_CONFUSE_RAY" ],
-            [ 28, "MOVE_FIRE_PUNCH" ],
-            [ 36, "MOVE_LAVA_PLUME" ],
-            [ 41, "MOVE_FLAMETHROWER" ],
-            [ 49, "MOVE_SUNNY_DAY" ],
-            [ 54, "MOVE_FIRE_BLAST" ]
+            [
+                1,
+                "MOVE_SMOG"
+            ],
+            [
+                1,
+                "MOVE_LEER"
+            ],
+            [
+                1,
+                "MOVE_EMBER"
+            ],
+            [
+                7,
+                "MOVE_EMBER"
+            ],
+            [
+                10,
+                "MOVE_SMOKE_SCREEN"
+            ],
+            [
+                16,
+                "MOVE_FAINT_ATTACK"
+            ],
+            [
+                19,
+                "MOVE_FIRE_SPIN"
+            ],
+            [
+                25,
+                "MOVE_CONFUSE_RAY"
+            ],
+            [
+                28,
+                "MOVE_FIRE_PUNCH"
+            ],
+            [
+                36,
+                "MOVE_LAVA_PLUME"
+            ],
+            [
+                41,
+                "MOVE_FLAMETHROWER"
+            ],
+            [
+                49,
+                "MOVE_SUNNY_DAY"
+            ],
+            [
+                54,
+                "MOVE_FIRE_BLAST"
+            ]
         ],
         "by_tm": [
             "TM01",
@@ -94,8 +142,18 @@
     },
     "evolutions": [
         [
-            "EVO_TRADE_WITH_HELD_ITEM",
+            "EVO_LEVEL_WITH_HELD_ITEM_DAY",
             "ITEM_MAGMARIZER",
+            "SPECIES_MAGMORTAR"
+        ],
+        [
+            "EVO_LEVEL_WITH_HELD_ITEM_NIGHT",
+            "ITEM_MAGMARIZER",
+            "SPECIES_MAGMORTAR"
+        ],
+        [
+            "EVO_LEVEL",
+            40,
             "SPECIES_MAGMORTAR"
         ]
     ],

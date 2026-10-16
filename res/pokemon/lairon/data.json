@@ -7,7 +7,10 @@
         "special_attack": 50,
         "special_defense": 50
     },
-    "types": [ "TYPE_STEEL", "TYPE_ROCK" ],
+    "types": [
+        "TYPE_STEEL",
+        "TYPE_ROCK"
+    ],
     "catch_rate": 90,
     "base_exp_reward": 152,
     "ev_yields": {
@@ -26,31 +29,88 @@
     "hatch_cycles": 35,
     "base_friendship": 35,
     "exp_rate": "EXP_RATE_SLOW",
-    "egg_groups": [ "EGG_GROUP_MONSTER", "EGG_GROUP_MONSTER" ],
-    "abilities": [ "ABILITY_STURDY", "ABILITY_ROCK_HEAD" ],
+    "egg_groups": [
+        "EGG_GROUP_MONSTER",
+        "EGG_GROUP_MONSTER"
+    ],
+    "abilities": [
+        "ABILITY_STURDY",
+        "ABILITY_ROCK_HEAD"
+    ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_GRAY",
     "flip_sprite": false,
     "icon_palette": 2,
     "learnset": {
         "by_level": [
-            [ 1, "MOVE_TACKLE" ],
-            [ 1, "MOVE_HARDEN" ],
-            [ 1, "MOVE_MUD_SLAP" ],
-            [ 1, "MOVE_HEADBUTT" ],
-            [ 4, "MOVE_HARDEN" ],
-            [ 8, "MOVE_MUD_SLAP" ],
-            [ 11, "MOVE_HEADBUTT" ],
-            [ 15, "MOVE_METAL_CLAW" ],
-            [ 18, "MOVE_IRON_DEFENSE" ],
-            [ 22, "MOVE_ROAR" ],
-            [ 25, "MOVE_TAKE_DOWN" ],
-            [ 29, "MOVE_IRON_HEAD" ],
-            [ 34, "MOVE_PROTECT" ],
-            [ 40, "MOVE_METAL_SOUND" ],
-            [ 45, "MOVE_IRON_TAIL" ],
-            [ 51, "MOVE_DOUBLE_EDGE" ],
-            [ 56, "MOVE_METAL_BURST" ]
+            [
+                1,
+                "MOVE_TACKLE"
+            ],
+            [
+                1,
+                "MOVE_HARDEN"
+            ],
+            [
+                1,
+                "MOVE_MUD_SLAP"
+            ],
+            [
+                1,
+                "MOVE_HEADBUTT"
+            ],
+            [
+                4,
+                "MOVE_HARDEN"
+            ],
+            [
+                8,
+                "MOVE_MUD_SLAP"
+            ],
+            [
+                11,
+                "MOVE_HEADBUTT"
+            ],
+            [
+                15,
+                "MOVE_METAL_CLAW"
+            ],
+            [
+                18,
+                "MOVE_IRON_DEFENSE"
+            ],
+            [
+                22,
+                "MOVE_ROAR"
+            ],
+            [
+                25,
+                "MOVE_TAKE_DOWN"
+            ],
+            [
+                29,
+                "MOVE_IRON_HEAD"
+            ],
+            [
+                34,
+                "MOVE_PROTECT"
+            ],
+            [
+                40,
+                "MOVE_METAL_SOUND"
+            ],
+            [
+                45,
+                "MOVE_IRON_TAIL"
+            ],
+            [
+                51,
+                "MOVE_DOUBLE_EDGE"
+            ],
+            [
+                56,
+                "MOVE_METAL_BURST"
+            ]
         ],
         "by_tm": [
             "TM03",
@@ -108,7 +168,7 @@
     "evolutions": [
         [
             "EVO_LEVEL",
-            42,
+            34,
             "SPECIES_AGGRON"
         ]
     ],

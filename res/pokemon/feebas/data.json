@@ -7,7 +7,10 @@
         "special_attack": 10,
         "special_defense": 58
     },
-    "types": [ "TYPE_WATER", "TYPE_WATER" ],
+    "types": [
+        "TYPE_WATER",
+        "TYPE_WATER"
+    ],
     "catch_rate": 255,
     "base_exp_reward": 61,
     "ev_yields": {
@@ -26,17 +29,32 @@
     "hatch_cycles": 20,
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_ERRATIC",
-    "egg_groups": [ "EGG_GROUP_WATER_1", "EGG_GROUP_DRAGON" ],
-    "abilities": [ "ABILITY_SWIFT_SWIM", "ABILITY_SWIFT_SWIM" ],
+    "egg_groups": [
+        "EGG_GROUP_WATER_1",
+        "EGG_GROUP_DRAGON"
+    ],
+    "abilities": [
+        "ABILITY_SWIFT_SWIM",
+        "ABILITY_SWIFT_SWIM"
+    ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_BROWN",
     "flip_sprite": false,
     "icon_palette": 2,
     "learnset": {
         "by_level": [
-            [ 1, "MOVE_SPLASH" ],
-            [ 15, "MOVE_TACKLE" ],
-            [ 30, "MOVE_FLAIL" ]
+            [
+                1,
+                "MOVE_SPLASH"
+            ],
+            [
+                15,
+                "MOVE_TACKLE"
+            ],
+            [
+                30,
+                "MOVE_FLAIL"
+            ]
         ],
         "by_tm": [
             "TM03",
@@ -85,6 +103,11 @@
         [
             "EVO_LEVEL_BEAUTY",
             170,
+            "SPECIES_MILOTIC"
+        ],
+        [
+            "EVO_LEVEL",
+            20,
             "SPECIES_MILOTIC"
         ]
     ],

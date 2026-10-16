@@ -7,7 +7,10 @@
         "special_attack": 85,
         "special_defense": 40
     },
-    "types": [ "TYPE_GRASS", "TYPE_GRASS" ],
+    "types": [
+        "TYPE_GRASS",
+        "TYPE_GRASS"
+    ],
     "catch_rate": 190,
     "base_exp_reward": 97,
     "ev_yields": {
@@ -26,30 +29,84 @@
     "hatch_cycles": 20,
     "base_friendship": 35,
     "exp_rate": "EXP_RATE_MEDIUM_SLOW",
-    "egg_groups": [ "EGG_GROUP_GRASS", "EGG_GROUP_HUMAN_LIKE" ],
-    "abilities": [ "ABILITY_SAND_VEIL", "ABILITY_WATER_ABSORB" ],
+    "egg_groups": [
+        "EGG_GROUP_GRASS",
+        "EGG_GROUP_HUMAN_LIKE"
+    ],
+    "abilities": [
+        "ABILITY_SAND_VEIL",
+        "ABILITY_WATER_ABSORB"
+    ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_GREEN",
     "flip_sprite": false,
     "icon_palette": 1,
     "learnset": {
         "by_level": [
-            [ 1, "MOVE_POISON_STING" ],
-            [ 1, "MOVE_LEER" ],
-            [ 5, "MOVE_ABSORB" ],
-            [ 9, "MOVE_GROWTH" ],
-            [ 13, "MOVE_LEECH_SEED" ],
-            [ 17, "MOVE_SAND_ATTACK" ],
-            [ 21, "MOVE_PIN_MISSILE" ],
-            [ 25, "MOVE_INGRAIN" ],
-            [ 29, "MOVE_FAINT_ATTACK" ],
-            [ 33, "MOVE_SPIKES" ],
-            [ 37, "MOVE_SUCKER_PUNCH" ],
-            [ 41, "MOVE_PAYBACK" ],
-            [ 45, "MOVE_NEEDLE_ARM" ],
-            [ 49, "MOVE_COTTON_SPORE" ],
-            [ 53, "MOVE_SANDSTORM" ],
-            [ 57, "MOVE_DESTINY_BOND" ]
+            [
+                1,
+                "MOVE_POISON_STING"
+            ],
+            [
+                1,
+                "MOVE_LEER"
+            ],
+            [
+                5,
+                "MOVE_ABSORB"
+            ],
+            [
+                9,
+                "MOVE_GROWTH"
+            ],
+            [
+                13,
+                "MOVE_LEECH_SEED"
+            ],
+            [
+                17,
+                "MOVE_SAND_ATTACK"
+            ],
+            [
+                21,
+                "MOVE_PIN_MISSILE"
+            ],
+            [
+                25,
+                "MOVE_INGRAIN"
+            ],
+            [
+                29,
+                "MOVE_FAINT_ATTACK"
+            ],
+            [
+                33,
+                "MOVE_SPIKES"
+            ],
+            [
+                37,
+                "MOVE_SUCKER_PUNCH"
+            ],
+            [
+                41,
+                "MOVE_PAYBACK"
+            ],
+            [
+                45,
+                "MOVE_NEEDLE_ARM"
+            ],
+            [
+                49,
+                "MOVE_COTTON_SPORE"
+            ],
+            [
+                53,
+                "MOVE_SANDSTORM"
+            ],
+            [
+                57,
+                "MOVE_DESTINY_BOND"
+            ]
         ],
         "by_tm": [
             "TM01",
@@ -111,7 +168,7 @@
     "evolutions": [
         [
             "EVO_LEVEL",
-            32,
+            28,
             "SPECIES_CACTURNE"
         ]
     ],

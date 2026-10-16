@@ -7,7 +7,10 @@
         "special_attack": 65,
         "special_defense": 55
     },
-    "types": [ "TYPE_PSYCHIC", "TYPE_FAIRY" ],
+    "types": [
+        "TYPE_PSYCHIC",
+        "TYPE_FAIRY"
+    ],
     "catch_rate": 120,
     "base_exp_reward": 140,
     "ev_yields": {
@@ -26,30 +29,84 @@
     "hatch_cycles": 20,
     "base_friendship": 35,
     "exp_rate": "EXP_RATE_SLOW",
-    "egg_groups": [ "EGG_GROUP_AMORPHOUS", "EGG_GROUP_AMORPHOUS" ],
-    "abilities": [ "ABILITY_SYNCHRONIZE", "ABILITY_TRACE" ],
+    "egg_groups": [
+        "EGG_GROUP_AMORPHOUS",
+        "EGG_GROUP_AMORPHOUS"
+    ],
+    "abilities": [
+        "ABILITY_SYNCHRONIZE",
+        "ABILITY_TRACE"
+    ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_WHITE",
     "flip_sprite": false,
     "icon_palette": 1,
     "learnset": {
         "by_level": [
-            [ 1, "MOVE_GROWL" ],
-            [ 1, "MOVE_CONFUSION" ],
-            [ 1, "MOVE_DOUBLE_TEAM" ],
-            [ 1, "MOVE_TELEPORT" ],
-            [ 6, "MOVE_CONFUSION" ],
-            [ 10, "MOVE_DOUBLE_TEAM" ],
-            [ 12, "MOVE_TELEPORT" ],
-            [ 17, "MOVE_LUCKY_CHANT" ],
-            [ 22, "MOVE_MAGICAL_LEAF" ],
-            [ 25, "MOVE_CALM_MIND" ],
-            [ 31, "MOVE_PSYCHIC" ],
-            [ 36, "MOVE_IMPRISON" ],
-            [ 39, "MOVE_FUTURE_SIGHT" ],
-            [ 45, "MOVE_CHARM" ],
-            [ 50, "MOVE_HYPNOSIS" ],
-            [ 53, "MOVE_DREAM_EATER" ]
+            [
+                1,
+                "MOVE_GROWL"
+            ],
+            [
+                1,
+                "MOVE_CONFUSION"
+            ],
+            [
+                1,
+                "MOVE_DOUBLE_TEAM"
+            ],
+            [
+                1,
+                "MOVE_TELEPORT"
+            ],
+            [
+                6,
+                "MOVE_CONFUSION"
+            ],
+            [
+                10,
+                "MOVE_DOUBLE_TEAM"
+            ],
+            [
+                12,
+                "MOVE_TELEPORT"
+            ],
+            [
+                17,
+                "MOVE_LUCKY_CHANT"
+            ],
+            [
+                22,
+                "MOVE_MAGICAL_LEAF"
+            ],
+            [
+                25,
+                "MOVE_CALM_MIND"
+            ],
+            [
+                31,
+                "MOVE_PSYCHIC"
+            ],
+            [
+                36,
+                "MOVE_IMPRISON"
+            ],
+            [
+                39,
+                "MOVE_FUTURE_SIGHT"
+            ],
+            [
+                45,
+                "MOVE_CHARM"
+            ],
+            [
+                50,
+                "MOVE_HYPNOSIS"
+            ],
+            [
+                53,
+                "MOVE_DREAM_EATER"
+            ]
         ],
         "by_tm": [
             "TM04",
@@ -114,7 +171,7 @@
             "SPECIES_GARDEVOIR"
         ],
         [
-            "EVO_USE_ITEM_MALE",
+            "EVO_USE_ITEM",
             "ITEM_DAWN_STONE",
             "SPECIES_GALLADE"
         ]

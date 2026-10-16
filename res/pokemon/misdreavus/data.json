@@ -7,7 +7,10 @@
         "special_attack": 85,
         "special_defense": 85
     },
-    "types": [ "TYPE_GHOST", "TYPE_FAIRY" ],
+    "types": [
+        "TYPE_GHOST",
+        "TYPE_FAIRY"
+    ],
     "catch_rate": 45,
     "base_exp_reward": 147,
     "ev_yields": {
@@ -26,27 +29,72 @@
     "hatch_cycles": 25,
     "base_friendship": 35,
     "exp_rate": "EXP_RATE_FAST",
-    "egg_groups": [ "EGG_GROUP_AMORPHOUS", "EGG_GROUP_AMORPHOUS" ],
-    "abilities": [ "ABILITY_LEVITATE", "ABILITY_MAGIC_GUARD" ],
+    "egg_groups": [
+        "EGG_GROUP_AMORPHOUS",
+        "EGG_GROUP_AMORPHOUS"
+    ],
+    "abilities": [
+        "ABILITY_LEVITATE",
+        "ABILITY_MAGIC_GUARD"
+    ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_GRAY",
     "flip_sprite": false,
     "icon_palette": 0,
     "learnset": {
         "by_level": [
-            [ 1, "MOVE_GROWL" ],
-            [ 1, "MOVE_PSYWAVE" ],
-            [ 5, "MOVE_SPITE" ],
-            [ 10, "MOVE_ASTONISH" ],
-            [ 14, "MOVE_CONFUSE_RAY" ],
-            [ 19, "MOVE_MEAN_LOOK" ],
-            [ 23, "MOVE_PSYBEAM" ],
-            [ 28, "MOVE_PAIN_SPLIT" ],
-            [ 32, "MOVE_PAYBACK" ],
-            [ 37, "MOVE_SHADOW_BALL" ],
-            [ 41, "MOVE_PERISH_SONG" ],
-            [ 46, "MOVE_GRUDGE" ],
-            [ 50, "MOVE_POWER_GEM" ]
+            [
+                1,
+                "MOVE_GROWL"
+            ],
+            [
+                1,
+                "MOVE_PSYWAVE"
+            ],
+            [
+                5,
+                "MOVE_SPITE"
+            ],
+            [
+                10,
+                "MOVE_ASTONISH"
+            ],
+            [
+                14,
+                "MOVE_CONFUSE_RAY"
+            ],
+            [
+                19,
+                "MOVE_MEAN_LOOK"
+            ],
+            [
+                23,
+                "MOVE_PSYBEAM"
+            ],
+            [
+                28,
+                "MOVE_PAIN_SPLIT"
+            ],
+            [
+                32,
+                "MOVE_PAYBACK"
+            ],
+            [
+                37,
+                "MOVE_SHADOW_BALL"
+            ],
+            [
+                41,
+                "MOVE_PERISH_SONG"
+            ],
+            [
+                46,
+                "MOVE_GRUDGE"
+            ],
+            [
+                50,
+                "MOVE_POWER_GEM"
+            ]
         ],
         "by_tm": [
             "TM04",
@@ -117,6 +165,11 @@
         [
             "EVO_USE_ITEM",
             "ITEM_DUSK_STONE",
+            "SPECIES_MISMAGIUS"
+        ],
+        [
+            "EVO_LEVEL",
+            28,
             "SPECIES_MISMAGIUS"
         ]
     ],
