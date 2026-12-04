@@ -1,14 +1,17 @@
 Edit level-up-movesets.csv in Excel, LibreOffice or Google Sheets; save as UTF-8 CSV.
 It contains all 493 Pokemon, in National Dex order, with 499 distinct moveset rows.
-Current moves are prefilled. Replace/remove/add level and move pairs as desired.
+Current moves are prefilled. Replace/remove/add move cells as desired.
 
-Columns 1-4: species_id, pokemon, type, evolution_level.
+Columns 1-4: national_dex, species, type, evolution_level.
 Type shows all distinct type combinations covered by the row.
 Evolution level means the level at which this Pokemon evolves ONWARD, using the
 currently approved evolution rules. Multiple levels are alternatives; non-level
 methods are marked. 'none' means there is no onward evolution.
-These four columns are reference information: editing them does not change game data.
-Keep moveset_key (column 5), every row, and all column headers unchanged.
+Type and evolution_level are reference information; editing them does not change game data.
+Keep national_dex, species, forms (column 5), every row and all headers unchanged.
+The national_dex and forms columns identify each moveset for import.
+Forms is all for a shared species set, or lists the specific forms covered.
+Base means the default form (for example Wormadam Plant Cloak).
 
 Forms with identical current learnsets share a row; importing that row updates all
 its source forms. Separate rows exist for Wormadam, Deoxys and Shaymin where needed.
@@ -16,13 +19,14 @@ Rotom appliances and Giratina forms share their species row. Forms without their
 own source learnset (including Mega forms) use their species moveset automatically.
 The manifest records the exact source files covered by each row.
 
-Columns after moveset_key are level_1, move_1, level_2, move_2, ... level_20, move_20.
+Columns after forms are move_01, move_02, ... move_20.
+Each cell contains LEVEL MOVE, for example 7 Leech Seed or 7 MOVE_LEECH_SEED.
 Use levels 1-100 (1 also means a starting/relearner move). Several moves can share
-a level. Keep edited sets in ascending level order. Leave unused pairs blank.
+a level. Keep edited sets in ascending level order. Leave unused cells blank.
 The engine currently supports at most 20 entries per moveset. Do not add columns.
-Use existing move names such as 'Vine Whip' or exact keys such as MOVE_VINE_WHIP.
+Use existing move names or exact MOVE_ keys, preceded by their level.
 New moves must be implemented in the repository before using them here.
-At least one move is required per row. Blank pairs remove moves, not whole sets.
+At least one move is required per row. Blank cells remove moves, not whole sets.
 Existing unchanged source ordering is accepted for an exact export/import round trip.
 
 Return the completed CSV for import, or validate without writing:

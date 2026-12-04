@@ -11,8 +11,15 @@ SHEET = ROOT / 'exports/level-up-movesets.csv'
 MANIFEST = ROOT / 'exports/level-up-movesets-manifest.json'
 LIMIT = int(re.search(r'#define MAX_LEARNSET_ENTRIES\s+(\d+)',
                      (ROOT / 'include/struct_defs/species.h').read_text())[1])
-FIELDS = ['species_id', 'pokemon', 'type', 'evolution_level', 'moveset_key'] + [
-    field for i in range(1, LIMIT + 1) for field in (f'level_{i}', f'move_{i}')]
+FIELDS = ['national_dex', 'species', 'type', 'evolution_level', 'forms'] + [
+    f'move_{i:02d}' for i in range(1, LIMIT + 1)]
+
+
+def form_label(paths, shared):
+    if shared:
+        return 'all'
+    return ' / '.join('base' if len(Path(p).parts) == 4 else Path(p).parent.name
+                      for p in paths)
 
 
 def read(path):
@@ -37,22 +44,20 @@ def export():
             path, data = group[0]
             key = stem if path == base else stem + '/' + path.parent.name
             manifest[key] = [str(p.relative_to(ROOT)) for p, _ in group]
-            forms = [('base' if p == base else p.parent.name) for p, _ in group]
+            forms = form_label(manifest[key], len(groups) == 1)
             name = read(base).get('pokedex_data', {}).get('en', {}).get('name', stem.replace('_', ' ').title())
-            if len(groups) > 1:
-                name += ' (' + ', '.join(forms) + ')'
             types = list(dict.fromkeys('/'.join(dict.fromkeys(t[5:].title() for t in d['types'])) for _, d in group))
             evolutions = read(base)['evolutions']
             levels = sorted({r[1] for r in evolutions if r[0] in level_methods})
             evolution = ' / '.join(map(str, levels))
             if any(r[0] not in level_methods for r in evolutions):
                 evolution += ('; ' if evolution else '') + 'non-level method'
-            row = dict(zip(FIELDS[:5], [number, name, ' | '.join(types), evolution or 'none', key]))
+            row = dict(zip(FIELDS[:5], [number, name, ' | '.join(types), evolution or 'none', forms]))
             moves = data['learnset']['by_level']
             if len(moves) > LIMIT:
                 raise ValueError(f'{key}: exceeds engine limit of {LIMIT}')
             for i, (level, move) in enumerate(moves, 1):
-                row[f'level_{i}'], row[f'move_{i}'] = level, move.removeprefix('MOVE_').replace('_', ' ').title()
+                row[f'move_{i:02d}'] = f"{level} {move.removeprefix('MOVE_').replace('_', ' ').title()}"
             rows.append(row)
     SHEET.parent.mkdir(exist_ok=True)
     with SHEET.open('w', newline='', encoding='utf-8-sig') as stream:
@@ -72,17 +77,28 @@ def validate(path):
         if reader.fieldnames != FIELDS:
             raise ValueError('Keep the original CSV column headers and order')
         rows = list(reader)
+    species = (ROOT / 'generated/species.txt').read_text().splitlines()[1:494]
+    identities = {}
+    for key, paths in manifest.items():
+        stem = key.split('/')[0]
+        number = str(species.index('SPECIES_' + stem.upper()) + 1)
+        shared = sum(k.split('/')[0] == stem for k in manifest) == 1
+        identities[number, form_label(paths, shared)] = key
     seen, changes = set(), []
     for row in rows:
-        key = row['moveset_key']
-        if key not in manifest or key in seen or None in row or any(v is None for v in row.values()):
+        key = identities.get((row['national_dex'], row['forms']))
+        if key is None or key in seen or None in row or any(v is None for v in row.values()):
             raise ValueError(f'Unknown/duplicate moveset or malformed row: {key}')
         seen.add(key)
         moves = []
         for i in range(1, LIMIT + 1):
-            level, move = row[f'level_{i}'].strip(), row[f'move_{i}'].strip()
-            if not level and not move:
+            cell = row[f'move_{i:02d}'].strip()
+            if not cell:
                 continue
+            entry = re.fullmatch(r'(\d+)\s+(.+)', cell)
+            if not entry:
+                raise ValueError(f'{key}, slot {i}: use LEVEL MOVE, for example 7 Leech Seed')
+            level, move = entry.groups()
             normalized = re.sub(r'[\s-]+', '_', move.upper())
             normalized = normalized if normalized.startswith('MOVE_') else 'MOVE_' + normalized
             if not level.isdigit() or not 1 <= int(level) <= 100 or normalized not in allowed:
