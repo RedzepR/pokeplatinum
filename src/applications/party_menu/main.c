@@ -630,7 +630,7 @@ static int DrawYesNoChoice(PartyMenuApplication *application)
 
 static int sub_0207E714(PartyMenuApplication *application)
 {
-    switch (Menu_ProcessInputAndHandleExit(application->contextMenu, 12)) {
+    switch (Menu_ProcessInputAndHandleExit(application->contextMenu, HEAP_ID_PARTY_MENU)) {
     case 0:
         return application->yesnoCallbacks.onYes(application);
     case 0xfffffffe:
@@ -1112,7 +1112,7 @@ u8 PartyMenu_LoadMember(PartyMenuApplication *application, u8 slot)
     application->partyMembers[slot].isEgg = Pokemon_GetValue(mon, MON_DATA_IS_EGG, NULL);
     application->partyMembers[slot].form = Pokemon_GetValue(mon, MON_DATA_FORM, NULL);
 
-    if (Pokemon_GetValue(mon, MON_DATA_NO_PRINT_GENDER, NULL) == TRUE) {
+    if (Pokemon_GetValue(mon, MON_DATA_PRINT_GENDER, NULL) == TRUE) {
         application->partyMembers[slot].hideGenderMarker = FALSE;
     } else {
         application->partyMembers[slot].hideGenderMarker = TRUE;
@@ -2718,7 +2718,7 @@ static int ApplyItemEffectOnPokemon(PartyMenuApplication *app)
 
         if (Item_IsHerbalMedicine(app->partyMenu->usedItemID) == TRUE && app->partyMenu->broadcast != NULL) {
             Pokemon *mon = Party_GetPokemonBySlotIndex(app->partyMenu->party, app->currPartySlot);
-            FieldSystem_SaveTVSegment_HerbalMedicineTrainerSightingDummy(app->partyMenu->broadcast, mon, app->partyMenu->usedItemID);
+            TVSegment_Save_HerbalMedicineTrainerSightingDummy(app->partyMenu->broadcast, mon, app->partyMenu->usedItemID);
         }
 
         PartyMenu_SetItemUseCallback(app);

@@ -3,9 +3,9 @@
 #include <nitro.h>
 #include <string.h>
 
+#include "constants/accessories.h"
 #include "constants/contests.h"
 #include "constants/heap.h"
-#include "generated/accessories.h"
 #include "generated/game_records.h"
 #include "generated/object_events_gfx.h"
 #include "generated/pokemon_contest_ranks.h"
@@ -1564,7 +1564,7 @@ void Contest_EndContest(Contest *contest, SaveData *saveData, u32 mapID, Journal
             }
 
             Pokemon_SetValue(contest->playerMon, monDataRibbon, &v3);
-            sub_0206DDB8(contest->saveData, contest->playerMon, monDataRibbon);
+            TVSegment_Save_RibbonMaster(contest->saveData, contest->playerMon, monDataRibbon);
         }
 
         TVBroadcast *broadcast = SaveData_GetTVBroadcast(contest->saveData);

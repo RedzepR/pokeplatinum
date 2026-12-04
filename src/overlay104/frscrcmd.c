@@ -53,6 +53,7 @@
 
 #include "battle_frontier.h"
 #include "battle_frontier_stats.h"
+#include "battle_tower_save.h"
 #include "bg_window.h"
 #include "brightness_controller.h"
 #include "comm_manager.h"
@@ -90,7 +91,6 @@
 #include "unk_02033200.h"
 #include "unk_020363E8.h"
 #include "vars_flags.h"
-#include "wifi_battle_tower_save.h"
 #include "wifi_list.h"
 
 #include "constdata/const_020EA358.h"
@@ -1352,7 +1352,7 @@ static BOOL FrontierScrCmd_6E(FrontierScriptContext *ctx)
     dto = Heap_Alloc(HEAP_ID_FIELD2, sizeof(FieldBattleDTO));
     MI_CpuClear8(dto, sizeof(FieldBattleDTO));
 
-    sub_0202F298(fieldData->saveData, 11, &v0, dto, 0);
+    sub_0202F298(fieldData->saveData, HEAP_ID_FIELD2, &v0, dto, 0);
     Sound_SetSceneAndPlayBGM(SOUND_SCENE_BATTLE, BATTLE_TRAINER_sseq, 1);
     BattleFrontier_RunSubApp(ctx->scriptMan->frontier, &gBattleApplicationTemplate, dto, 1, NULL);
 
@@ -1371,7 +1371,7 @@ static BOOL FrontierScrCmd_70(FrontierScriptContext *ctx)
     FieldFrontierDTO *fieldData = BattleFrontier_GetFieldData(ctx->scriptMan->frontier);
     u16 *v2 = FrontierScriptContext_TryGetVarPointer(ctx);
 
-    *v2 = sub_0202F330(fieldData->saveData, 11, &v0, 0);
+    *v2 = sub_0202F330(fieldData->saveData, HEAP_ID_FIELD2, &v0, 0);
     return FALSE;
 }
 
@@ -1573,7 +1573,7 @@ static BOOL FrontierScrCmd_GiveBattlePoints(FrontierScriptContext *ctx)
 
     broadcast = SaveData_GetTVBroadcast(fieldData->saveData);
 
-    sub_0206D0C8(broadcast, battlePoints);
+    TVBroadcast_UpdateBattlePointData(broadcast, battlePoints);
     GameRecords_AddToRecordValue(SaveData_GetGameRecords(fieldData->saveData), RECORD_BATTLE_POINTS_RECEIVED, battlePoints);
     WifiBattleTowerRecord_UpdateBattlePoints(SaveData_GetWifiBattleTowerRecord(fieldData->saveData), battlePoints, BATTLE_POINTS_FUNC_ADD);
 

@@ -36,8 +36,8 @@
 #include "applications/options_menu.h"
 #include "applications/party_menu/defs.h"
 #include "applications/party_menu/main.h"
-#include "applications/pc_boxes/box_app_manager.h"
-#include "applications/pc_boxes/pokemon_storage_session.h"
+#include "applications/pc_boxes/application_manager.h"
+#include "applications/pc_boxes/defs.h"
 #include "applications/pc_hall_of_fame/manager.h"
 #include "applications/poffin_case/main.h"
 #include "applications/pokedex/pokedex_main.h"
@@ -48,6 +48,7 @@
 #include "applications/trade_room/application.h"
 #include "applications/trade_room/defs.h"
 #include "applications/trainer_case/main.h"
+#include "applications/wifi_earth.h"
 #include "battle/battle_main.h"
 #include "choose_starter/choose_starter_app.h"
 #include "cutscenes/boat_cutscene.h"
@@ -66,13 +67,13 @@
 #include "overlay058/ov58_021D0D80.h"
 #include "overlay059/ov59_021D0D80.h"
 #include "overlay064/ov64_0222DCE0.h"
-#include "overlay092/ov92_021D0D80.h"
 #include "overlay101/ov101_021D0D80.h"
 #include "savedata/save_table.h"
 #include "wifi_battle_tower/application.h"
 
 #include "bag.h"
 #include "bag_context.h"
+#include "battle_tower_save.h"
 #include "coins.h"
 #include "comm_manager.h"
 #include "dexmode_checker.h"
@@ -117,13 +118,12 @@
 #include "trainer_case_save_data.h"
 #include "trainer_info.h"
 #include "tv_segment.h"
+#include "union_room.h"
 #include "unk_02017498.h"
 #include "unk_020298BC.h"
 #include "unk_02038FFC.h"
 #include "unk_020559DC.h"
-#include "unk_0205B33C.h"
 #include "vars_flags.h"
-#include "wifi_battle_tower_save.h"
 #include "wifi_history_save_data.h"
 
 #include "constdata/const_020EA328.h"
@@ -154,7 +154,7 @@ FS_EXTERN_OVERLAY(hall_of_fame);
 FS_EXTERN_OVERLAY(pc_hall_of_fame);
 FS_EXTERN_OVERLAY(trade_room);
 FS_EXTERN_OVERLAY(battle_tower_records_app);
-FS_EXTERN_OVERLAY(overlay92);
+FS_EXTERN_OVERLAY(wifi_earth);
 FS_EXTERN_OVERLAY(cutscenes);
 FS_EXTERN_OVERLAY(gts_application);
 FS_EXTERN_OVERLAY(trade_sequence);
@@ -438,12 +438,12 @@ static BOOL sub_0203D444(FieldTask *taskMan)
     case 1:
         if (!FieldSystem_IsRunningApplication(fieldSystem)) {
             switch (taskEnv->partyMenu->selectedMonSlot) {
-            case 7:
-                sub_0205BAAC(2);
+            case PARTY_MENU_SLOT_CANCEL:
+                UnionRoom_SendPartySelectionResult(UR_PARTY_SELECTION_CANCELLED);
                 *taskState = 4;
                 break;
             case 6:
-                sub_0205BAAC(1);
+                UnionRoom_SendPartySelectionResult(UR_PARTY_SELECTION_CONFIRMED);
                 *taskState = 4;
                 break;
             default:
@@ -1362,10 +1362,10 @@ void *sub_0203E1AC(FieldSystem *fieldSystem, int param1, int param2)
 }
 
 static const ApplicationManagerTemplate Unk_020EA328 = {
-    ov92_021D0D80,
-    ov92_021D0EB8,
-    ov92_021D1478,
-    FS_OVERLAY_ID(overlay92)
+    WiFiEarth_Init,
+    WiFiEarth_Main,
+    WiFiEarth_Exit,
+    FS_OVERLAY_ID(wifi_earth)
 };
 
 void sub_0203E224(FieldSystem *fieldSystem)
@@ -1470,7 +1470,7 @@ void FieldSystem_HatchEgg(FieldSystem *fieldSystem)
     Pokemon *eggMon = Party_GetFirstEgg(party);
 
     GF_ASSERT(eggMon != NULL);
-    FieldSystem_SaveTVSegment_HappyHappyEggClub(fieldSystem, eggMon);
+    TVSegment_Save_HappyHappyEggClub(fieldSystem, eggMon);
 
     EggHatchArgs args;
     args.mon = eggMon;
@@ -1513,7 +1513,7 @@ static BOOL sub_0203E35C(FieldTask *taskMan)
             u16 *coins = SaveData_GetCoins(fieldSystem->saveData);
             s64 timeStamp = GetTimestamp();
 
-            sub_0206DD38(fieldSystem, Coins_GetValue(coins), v2->unk_00, TimeElapsed(v2->startTime, timeStamp) / 60);
+            TVSegment_Save_RecordsSlotGameMaster(fieldSystem, Coins_GetValue(coins), v2->unk_00, TimeElapsed(v2->startTime, timeStamp) / 60);
             Coins_SetValue(SaveData_GetCoins(fieldSystem->saveData), v2->unk_00);
 
             int bonusRoundsWins = SystemVars_GetConsecutiveBonusRoundWins(v1);

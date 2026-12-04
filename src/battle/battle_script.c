@@ -1,11 +1,11 @@
-#include "constants/battle/battle_script.h"
+#include "battle/battle_script.h"
 #include "battle/mega_evolution.h"
 
 #include <nitro.h>
-#include <string.h>
 
 #include "constants/battle.h"
 #include "constants/battle/battle_anim.h"
+#include "constants/battle/battle_script.h"
 #include "constants/heap.h"
 #include "constants/items.h"
 #include "constants/narc.h"
@@ -12037,7 +12037,7 @@ static void BattleScript_LoadPartyLevelUpIcon(BattleSystem *battleSys, BattleScr
 
     data->tmpPtr[0] = sub_02012744(1, HEAP_ID_BATTLE);
 
-    if (Pokemon_GetValue(mon, MON_DATA_NO_PRINT_GENDER, NULL) == FALSE) {
+    if (Pokemon_GetValue(mon, MON_DATA_PRINT_GENDER, NULL) == FALSE) {
         gender = GENDER_NONE;
     } else {
         gender = Pokemon_GetValue(mon, MON_DATA_GENDER, NULL);
