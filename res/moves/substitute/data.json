@@ -1,11 +1,11 @@
 {
     "name": "Substitute",
     "description": [
-        "The user makes a\n",
-        "copy of itself using\n",
-        "some of its HP.\n",
-        "The copy serves as\n",
-        "the user’s decoy."
+        "The user makes a copy\n",
+        "of itself using some of\n",
+        "its HP. The copy\n",
+        "serves as the user’s\n",
+        "decoy.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_NORMAL",

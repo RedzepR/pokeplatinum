@@ -1,0 +1,30 @@
+{
+    "name": "Night Daze",
+    "description": [
+        "Hits the target. 40%\n",
+        "chance to lower its\n",
+        "accuracy one stage.\n"
+    ],
+    "class": "CLASS_SPECIAL",
+    "type": "TYPE_DARK",
+    "power": 90,
+    "accuracy": 95,
+    "pp": 10,
+    "effect": {
+        "type": "BATTLE_EFFECT_LOWER_ACCURACY_HIT",
+        "chance": 40
+    },
+    "range": "RANGE_SINGLE_TARGET",
+    "priority": 0,
+    "flags": [
+        "MOVE_FLAG_CAN_PROTECT",
+        "MOVE_FLAG_CAN_MIRROR_MOVE",
+        "MOVE_FLAG_TRIGGERS_KINGS_ROCK",
+        "MOVE_FLAG_HIDES_HP_GAUGES",
+        "MOVE_FLAG_HIDES_SHADOWS"
+    ],
+    "contest": {
+        "effect": "CONTEST_EFFECT_CONSECUTIVE_USE",
+        "type": "CONTEST_TYPE_COOL"
+    }
+}

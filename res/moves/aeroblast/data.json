@@ -1,22 +1,19 @@
 {
     "name": "Aeroblast",
     "description": [
-        "A vortex of air is\n",
-        "shot at the foe to\n",
-        "inflict damage.\n",
-        "It has a high\n",
-        "critical-hit ratio."
+        "Hits both foes. High\n",
+        "critical-hit ratio.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_FLYING",
-    "power": 100,
+    "power": 120,
     "accuracy": 95,
     "pp": 5,
     "effect": {
         "type": "BATTLE_EFFECT_HIGH_CRITICAL",
         "chance": 0
     },
-    "range": "RANGE_SINGLE_TARGET",
+    "range": "RANGE_ADJACENT_OPPONENTS",
     "priority": 0,
     "flags": [
         "MOVE_FLAG_CAN_PROTECT",

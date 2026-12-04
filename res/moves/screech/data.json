@@ -1,15 +1,13 @@
 {
     "name": "Screech",
     "description": [
-        "An earsplitting\n",
-        "screech is emitted to\n",
-        "sharply reduce the\n",
-        "foe’s Defense stat.\n"
+        "Lowers target\n",
+        "Defense two stages.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_NORMAL",
     "power": 0,
-    "accuracy": 85,
+    "accuracy": 95,
     "pp": 40,
     "effect": {
         "type": "BATTLE_EFFECT_DEF_DOWN_2",

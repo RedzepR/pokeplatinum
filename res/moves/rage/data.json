@@ -1,14 +1,14 @@
 {
     "name": "Rage",
     "description": [
-        "While this move is in\n",
-        "use, it gains attack\n",
-        "power each time the\n",
-        "user is hit in battle.\n"
+        "Priority +1. Hits the\n",
+        "target. Taking hits\n",
+        "while using this move\n",
+        "raises Attack.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_NORMAL",
-    "power": 20,
+    "power": 40,
     "accuracy": 100,
     "pp": 20,
     "effect": {
@@ -16,7 +16,7 @@
         "chance": 0
     },
     "range": "RANGE_SINGLE_TARGET",
-    "priority": 0,
+    "priority": 1,
     "flags": [
         "MOVE_FLAG_MAKES_CONTACT",
         "MOVE_FLAG_CAN_PROTECT",

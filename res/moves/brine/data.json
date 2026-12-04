@@ -1,11 +1,9 @@
 {
     "name": "Brine",
     "description": [
-        "If the foe’s HP is\n",
-        "down to about half,\n",
-        "this attack will hit\n",
-        "with double the\n",
-        "power."
+        "Double power if the\n",
+        "target has half its HP\n",
+        "or less.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_WATER",

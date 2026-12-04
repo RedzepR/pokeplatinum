@@ -1,11 +1,8 @@
 {
     "name": "Confusion",
     "description": [
-        "The foe is hit by a\n",
-        "weak telekinetic\n",
-        "force. It may also\n",
-        "leave the foe\n",
-        "confused."
+        "Hits the target. 20%\n",
+        "chance to confuse.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_PSYCHIC",
@@ -14,7 +11,7 @@
     "pp": 25,
     "effect": {
         "type": "BATTLE_EFFECT_CONFUSE_HIT",
-        "chance": 10
+        "chance": 20
     },
     "range": "RANGE_SINGLE_TARGET",
     "priority": 0,

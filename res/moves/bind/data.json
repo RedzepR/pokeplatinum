@@ -2,15 +2,15 @@
     "name": "Bind",
     "description": [
         "A long body or\n",
-        "tentacles are used\n",
-        "to bind and squeeze\n",
-        "the foe for two to\n",
-        "five turns."
+        "tentacles are used to\n",
+        "bind and squeeze the\n",
+        "foe for two to five\n",
+        "turns.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_NORMAL",
     "power": 15,
-    "accuracy": 75,
+    "accuracy": 85,
     "pp": 20,
     "effect": {
         "type": "BATTLE_EFFECT_BIND_HIT",

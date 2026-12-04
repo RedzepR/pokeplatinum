@@ -2,10 +2,10 @@
     "name": "Discharge",
     "description": [
         "A flare of electricity\n",
-        "is loosed to strike\n",
-        "all Pokémon in battle.\n",
-        "It may also cause\n",
-        "paralysis."
+        "is loosed to strike all\n",
+        "Pokémon in battle. It\n",
+        "may also cause\n",
+        "paralysis.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_ELECTRIC",

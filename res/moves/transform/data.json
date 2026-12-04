@@ -2,10 +2,9 @@
     "name": "Transform",
     "description": [
         "The user transforms\n",
-        "into a copy of the\n",
-        "foe right down to\n",
-        "having the same move\n",
-        "set."
+        "into a copy of the foe\n",
+        "right down to having\n",
+        "the same move set.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_NORMAL",

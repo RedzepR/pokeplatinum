@@ -1,11 +1,9 @@
 {
     "name": "Charge Beam",
     "description": [
-        "The user fires a\n",
-        "concentrated bundle\n",
-        "of electricity. It may\n",
-        "also raise the user’s\n",
-        "Sp. Atk stat."
+        "Hits the target.\n",
+        "Raises user Sp. Atk\n",
+        "one stage.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_ELECTRIC",
@@ -14,7 +12,7 @@
     "pp": 10,
     "effect": {
         "type": "BATTLE_EFFECT_RAISE_SP_ATK_HIT",
-        "chance": 70
+        "chance": 100
     },
     "range": "RANGE_SINGLE_TARGET",
     "priority": 0,

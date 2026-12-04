@@ -2,14 +2,14 @@
     "name": "Energy Ball",
     "description": [
         "The user draws power\n",
-        "from nature and\n",
-        "fires it at the foe.\n",
-        "It may also lower the\n",
-        "target’s Sp. Def."
+        "from nature and fires\n",
+        "it at the foe. It may\n",
+        "also lower the\n",
+        "target’s Sp. Def.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_GRASS",
-    "power": 80,
+    "power": 90,
     "accuracy": 100,
     "pp": 10,
     "effect": {

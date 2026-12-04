@@ -3,13 +3,12 @@
     "description": [
         "The user launches\n",
         "sharp icicles at the\n",
-        "foe. It strikes two\n",
-        "to five times in a\n",
-        "row."
+        "foe. It strikes two to\n",
+        "five times in a row.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_ICE",
-    "power": 10,
+    "power": 25,
     "accuracy": 100,
     "pp": 30,
     "effect": {

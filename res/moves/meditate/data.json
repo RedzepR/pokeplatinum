@@ -1,11 +1,10 @@
 {
     "name": "Meditate",
     "description": [
-        "The user meditates\n",
-        "to awaken the power\n",
-        "deep within its body\n",
-        "and raise its Attack\n",
-        "stat."
+        "The user meditates to\n",
+        "awaken the power deep\n",
+        "within its body and\n",
+        "raise its Attack stat.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_PSYCHIC",

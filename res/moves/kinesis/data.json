@@ -1,23 +1,21 @@
 {
     "name": "Kinesis",
     "description": [
-        "The user distracts\n",
-        "the foe by bending a\n",
-        "spoon.\n",
-        "It may lower the\n",
-        "target’s accuracy."
+        "Priority +1. Lowers\n",
+        "the target’s\n",
+        "accuracy one stage.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_PSYCHIC",
     "power": 0,
-    "accuracy": 80,
+    "accuracy": 0,
     "pp": 15,
     "effect": {
         "type": "BATTLE_EFFECT_ACC_DOWN",
         "chance": 0
     },
     "range": "RANGE_SINGLE_TARGET",
-    "priority": 0,
+    "priority": 1,
     "flags": [
         "MOVE_FLAG_CAN_PROTECT",
         "MOVE_FLAG_CAN_MAGIC_COAT",

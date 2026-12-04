@@ -3,9 +3,9 @@
     "description": [
         "The user boosts the\n",
         "power of the Electric\n",
-        "move it uses next.\n",
-        "It also raises the\n",
-        "user’s Sp. Def stat."
+        "move it uses next. It\n",
+        "also raises the user’s\n",
+        "Sp. Def stat.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_ELECTRIC",

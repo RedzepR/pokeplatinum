@@ -1,18 +1,17 @@
 {
     "name": "Slam",
     "description": [
-        "The foe is slammed\n",
-        "with a long tail,\n",
-        "vines, etc., to inflict\n",
-        "damage.\n"
+        "Hits the target.\n",
+        "Breaks Reflect and\n",
+        "Light Screen.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_NORMAL",
-    "power": 80,
-    "accuracy": 75,
+    "power": 90,
+    "accuracy": 80,
     "pp": 20,
     "effect": {
-        "type": "BATTLE_EFFECT_HIT",
+        "type": "BATTLE_EFFECT_REMOVE_SCREENS",
         "chance": 0
     },
     "range": "RANGE_SINGLE_TARGET",

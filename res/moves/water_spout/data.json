@@ -1,11 +1,11 @@
 {
     "name": "Water Spout",
     "description": [
-        "The user spouts\n",
-        "water to damage the\n",
-        "foe. The lower the\n",
-        "user’s HP, the less\n",
-        "powerful it becomes."
+        "The user spouts water\n",
+        "to damage the foe.\n",
+        "The lower the user’s\n",
+        "HP, the less powerful\n",
+        "it becomes.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_WATER",

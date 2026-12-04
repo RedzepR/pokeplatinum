@@ -1,26 +1,24 @@
 {
     "name": "Flash",
     "description": [
-        "The user flashes a\n",
-        "light that cuts the\n",
-        "foe’s accuracy.\n",
-        "It can also be used\n",
-        "to illuminate caves."
+        "Hits both foes. 20%\n",
+        "chance to lower\n",
+        "accuracy. Lights dark\n",
+        "caves.\n"
     ],
-    "class": "CLASS_STATUS",
-    "type": "TYPE_NORMAL",
-    "power": 0,
+    "class": "CLASS_SPECIAL",
+    "type": "TYPE_STEEL",
+    "power": 20,
     "accuracy": 100,
     "pp": 20,
     "effect": {
-        "type": "BATTLE_EFFECT_ACC_DOWN",
-        "chance": 0
+        "type": "BATTLE_EFFECT_LOWER_ACCURACY_HIT",
+        "chance": 20
     },
-    "range": "RANGE_SINGLE_TARGET",
+    "range": "RANGE_ADJACENT_OPPONENTS",
     "priority": 0,
     "flags": [
         "MOVE_FLAG_CAN_PROTECT",
-        "MOVE_FLAG_CAN_MAGIC_COAT",
         "MOVE_FLAG_CAN_MIRROR_MOVE",
         "MOVE_FLAG_HIDES_SHADOWS"
     ],

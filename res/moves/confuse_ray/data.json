@@ -1,10 +1,9 @@
 {
     "name": "Confuse Ray",
     "description": [
-        "The foe is exposed\n",
-        "to a sinister ray\n",
-        "that triggers\n",
-        "confusion.\n"
+        "The foe is exposed to\n",
+        "a sinister ray that\n",
+        "triggers confusion.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_GHOST",

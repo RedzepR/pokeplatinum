@@ -1,0 +1,341 @@
+{
+  "input": "exports/Red Platinum - Tabellenblatt2.tsv",
+  "input_sha256": "a90a1d6072f276178be9f5055c2c0ccacac3b0394b17ebec22543da4a41d62be",
+  "output": "exports/moves-reviewed.tsv",
+  "input_rows": 520,
+  "reviewed_rows": 519,
+  "existing_moves": 468,
+  "new_moves": 51,
+  "duplicate_rows_removed": [
+    {
+      "source_record": 150,
+      "move_id": "147",
+      "name": "Spore",
+      "reason": "Identical duplicate row; keep the first occurrence."
+    }
+  ],
+  "descriptions_updated": 189,
+  "descriptions_fit": "Rewritten descriptions fit five lines, each <=120 pixels using res/fonts/font_system.json and the repository charmap.",
+  "approved_chances": {
+    "Mega Punch flinch": 30,
+    "Seed Bomb Defense drop": 20,
+    "Scorching Sands burn": 30,
+    "Nuzzle paralysis": 100
+  },
+  "first_impression": "First turn after entry only; no built-in flinch.",
+  "native_effect_count": 277,
+  "planned_custom_effects": [
+    "BATTLE_EFFECT_FIRST_TURN_ONLY_HIT",
+    "BATTLE_EFFECT_RAISE_SPEED_HIT",
+    "BATTLE_EFFECT_HURRICANE",
+    "BATTLE_EFFECT_DRAIN_HALF_BURN_HIT",
+    "BATTLE_EFFECT_SIDE_ATK_UP",
+    "BATTLE_EFFECT_SIDE_CRIT_UP_2",
+    "BATTLE_EFFECT_ESCALATING_THREE_HIT",
+    "BATTLE_EFFECT_HIT_THREE_TIMES_FIXED"
+  ],
+  "contest_categories_from_bulbapedia": 24,
+  "contest_categories_invented": 27,
+  "contest_effect_policy": "Use existing Platinum contest effects. Boomburst matches its listed Super Contest effect. Other Gen 5/6 effects are adapted, because ORAS appeal/jamming differs from Platinum Voltage; later moves have invented effects. Per-move provenance is in moves-contest-review.csv.",
+  "preserved_choices": [
+    {
+      "move_key": "MOVE_SUPERCELL_SLAM",
+      "kind": "preserved_custom_choice_or_unused_parameter",
+      "detail": "effect_chance=15 is retained, but the crash-on-miss effect does not use it. No 15% secondary effect is implied."
+    },
+    {
+      "move_key": "MOVE_BUBBLE_BEAM",
+      "kind": "preserved_custom_choice_or_unused_parameter",
+      "detail": "The inherited effect_chance=10 is unused by the selected draining effect. There is no Speed drop."
+    },
+    {
+      "move_key": "MOVE_MIRROR_SHOT",
+      "kind": "preserved_custom_choice_or_unused_parameter",
+      "detail": "The inherited effect_chance=30 is unused by the two-hit effect. There is no accuracy drop."
+    },
+    {
+      "move_key": "MOVE_SECRET_SWORD",
+      "kind": "preserved_custom_choice_or_unused_parameter",
+      "detail": "Keep the selected Fury Cutter effect: physical damage that doubles on consecutive successful uses, not canonical special damage against Defense. Native scaling reaches 16 times base power after five consecutive uses."
+    },
+    {
+      "move_key": "MOVE_VICTORY_DANCE",
+      "kind": "preserved_custom_choice_or_unused_parameter",
+      "detail": "Keep the selected Dragon Dance effect: Attack +1 and Speed +1, without a Defense boost."
+    },
+    {
+      "move_key": "MOVE_SHIFT_GEAR",
+      "kind": "preserved_custom_choice_or_unused_parameter",
+      "detail": "Keep the selected Dragon Dance effect: Attack +1 and Speed +1, not canonical Speed +2."
+    },
+    {
+      "move_key": "MOVE_METEOR_BEAM",
+      "kind": "preserved_custom_choice_or_unused_parameter",
+      "detail": "Keep the selected Head Smash effect: immediate damage and recoil equal to half damage dealt. No charge turn or Sp. Atk boost."
+    },
+    {
+      "move_key": "MOVE_STEEL_BEAM",
+      "kind": "preserved_custom_choice_or_unused_parameter",
+      "detail": "Keep the selected recoil effect: half damage dealt, not half the user maximum HP."
+    },
+    {
+      "move_key": "MOVE_DRAINING_KISS",
+      "kind": "preserved_custom_choice_or_unused_parameter",
+      "detail": "Keep selected half-damage healing, not canonical three-quarters; use normal priority and retain power 55."
+    },
+    {
+      "move_key": "MOVE_OBLIVION_WING",
+      "kind": "preserved_custom_choice_or_unused_parameter",
+      "detail": "Keep selected half-damage healing, not canonical three-quarters."
+    },
+    {
+      "move_key": "MOVE_NUZZLE",
+      "kind": "user_confirmed_correction",
+      "detail": "Guaranteed paralysis after a successful hit, no recoil."
+    },
+    {
+      "move_key": "MOVE_MORTAL_SPIN",
+      "kind": "preserved_custom_choice_or_unused_parameter",
+      "detail": "Keep the selected native Rapid Spin clearing effect. No poison or Speed boost is specified for this new move. Do not silently copy the move-key-specific Gen 9 Rapid Spin Speed boost into Mortal Spin."
+    },
+    {
+      "move_key": "MOVE_SOLAR_BLADE",
+      "kind": "preserved_custom_choice_or_unused_parameter",
+      "detail": "is_slicing=0 is preserved as entered: this move will not receive Sharpness. Review only if that classification was accidental."
+    },
+    {
+      "move_key": "MOVE_DOUBLE_IRON_BASH",
+      "kind": "preserved_custom_choice_or_unused_parameter",
+      "detail": "Keep the selected two-hit effect, with no built-in flinch. is_punch=0 is preserved: no Iron Fist bonus unless deliberately changed later."
+    },
+    {
+      "move_key": "MOVE_DUAL_CHOP",
+      "kind": "preserved_custom_choice_or_unused_parameter",
+      "detail": "is_slicing=1 is preserved as a custom Sharpness classification."
+    },
+    {
+      "move_key": "MOVE_NIGHT_DAZE",
+      "kind": "preserved_custom_choice_or_unused_parameter",
+      "detail": "is_pulse=1 is preserved as a custom Mega Launcher classification."
+    },
+    {
+      "move_key": "MOVE_MAGICAL_TORQUE",
+      "kind": "user_confirmed_correction",
+      "detail": "10 base PP instead of 100."
+    },
+    {
+      "move_key": "MOVE_DIAMOND_STORM",
+      "kind": "preserved_custom_choice_or_unused_parameter",
+      "detail": "Keep Special category and the selected one-stage Defense boost at 50%, not canonical Physical/Defense +2."
+    },
+    {
+      "move_key": "MOVE_PARABOLIC_CHARGE",
+      "kind": "preserved_custom_choice_or_unused_parameter",
+      "detail": "accuracy=0 is preserved: no normal accuracy check. Hits allies as well as foes and drains half damage."
+    },
+    {
+      "move_key": "MOVE_DARK_VOID",
+      "kind": "preserved_custom_choice_or_unused_parameter",
+      "detail": "The removed Darkrai-only note stays removed. No new species restriction is requested."
+    }
+  ],
+  "import_requirements": [
+    "Implement the eight planned effect keys; the reviewed file is not a direct-import-ready patch.",
+    "Keep existing IDs 0..467. New IDs remain blank; appending all 51 would allocate 468..518.",
+    "IDs 512..518 exceed the 9-bit move field in SpeciesLearnsetEntry. Before learnset import, widen or replace the level-up encoding and audit masks, archive limits, UI/AI/tutor/Metronome tables; do not silently truncate or discard moves.",
+    "Audit edited spread moves, especially multi-hit, drain, recoil, trapping and self-stat boosts. A target change alone may not implement the intended behavior.",
+    "Apply retained GEN9 IMPORT REVIEW notes separately; they describe code changes not present in the base effect table.",
+    "Mortal Spin preserves the native Rapid Spin clearing effect without poison or a Speed boost; keep the retained Gen 9 Rapid Spin boost note specific to Rapid Spin.",
+    "Keep the edited PP, power, accuracy, priority, types, categories, targeting and classification flags unless a listed correction applies.",
+    "Validate provisional animations in the emulator and coordinate their HP/shadow visual flags. New animation references currently reuse existing graphics.",
+    "Audit wide names in each battle UI; all names fit the native 16-character move-name storage limit.",
+    "Learnsets have not been changed and will be a separate step."
+  ],
+  "validation_errors": [],
+  "rom_modified": false,
+  "rom_sha256_before": {
+    "build/pokeplatinum.us.nds": "4af6bef66a7f4e7579727fcaece15f431e00f4dd52c5edd2bdfd6cbfeacf878f",
+    "build/mega-gen1-4/pokeplatinum-mega-gen1-4.nds": "4af6bef66a7f4e7579727fcaece15f431e00f4dd52c5edd2bdfd6cbfeacf878f"
+  },
+  "rom_sha256_after": {
+    "build/pokeplatinum.us.nds": "4af6bef66a7f4e7579727fcaece15f431e00f4dd52c5edd2bdfd6cbfeacf878f",
+    "build/mega-gen1-4/pokeplatinum-mega-gen1-4.nds": "4af6bef66a7f4e7579727fcaece15f431e00f4dd52c5edd2bdfd6cbfeacf878f"
+  },
+  "additional_validation": [
+    "Existing move ID/key pairs match the baseline export",
+    "All entered mechanical values preserved except explicitly listed corrections",
+    "TSV/CSV round-trip equality passed",
+    "Original TSV and both ROM hashes unchanged"
+  ],
+  "user_corrections": {
+    "Nuzzle": "Guaranteed paralysis after a successful hit, no recoil.",
+    "Magical Torque": "10 base PP instead of 100."
+  },
+  "priority_balance_pass": {
+    "removed_priority": [
+      {
+        "move_key": "MOVE_RAZOR_WIND",
+        "name": "Razor Wind",
+        "before": 1,
+        "after": 0
+      },
+      {
+        "move_key": "MOVE_JUMP_KICK",
+        "name": "Jump Kick",
+        "before": 1,
+        "after": 0
+      },
+      {
+        "move_key": "MOVE_ROLLING_KICK",
+        "name": "Rolling Kick",
+        "before": 1,
+        "after": 0
+      },
+      {
+        "move_key": "MOVE_PETAL_DANCE",
+        "name": "Petal Dance",
+        "before": 1,
+        "after": 0
+      },
+      {
+        "move_key": "MOVE_PSYWAVE",
+        "name": "Psywave",
+        "before": 2,
+        "after": 0
+      },
+      {
+        "move_key": "MOVE_FLAME_WHEEL",
+        "name": "Flame Wheel",
+        "before": 2,
+        "after": 0
+      },
+      {
+        "move_key": "MOVE_FLAIL",
+        "name": "Flail",
+        "before": 1,
+        "after": 0
+      },
+      {
+        "move_key": "MOVE_BONE_RUSH",
+        "name": "Bone Rush",
+        "before": 1,
+        "after": 0
+      },
+      {
+        "move_key": "MOVE_BEAT_UP",
+        "name": "Beat Up",
+        "before": 1,
+        "after": 0
+      },
+      {
+        "move_key": "MOVE_LUSTER_PURGE",
+        "name": "Luster Purge",
+        "before": 1,
+        "after": 0
+      },
+      {
+        "move_key": "MOVE_MIST_BALL",
+        "name": "Mist Ball",
+        "before": 1,
+        "after": 0
+      },
+      {
+        "move_key": "MOVE_NEEDLE_ARM",
+        "name": "Needle Arm",
+        "before": 1,
+        "after": 0
+      },
+      {
+        "move_key": "MOVE_SKY_UPPERCUT",
+        "name": "Sky Uppercut",
+        "before": 2,
+        "after": 0
+      },
+      {
+        "move_key": "MOVE_AERIAL_ACE",
+        "name": "Aerial Ace",
+        "before": 1,
+        "after": 0
+      },
+      {
+        "move_key": "MOVE_BOUNCE",
+        "name": "Bounce",
+        "before": 1,
+        "after": 0
+      },
+      {
+        "move_key": "MOVE_SHOCK_WAVE",
+        "name": "Shock Wave",
+        "before": 1,
+        "after": 0
+      },
+      {
+        "move_key": "MOVE_BRINE",
+        "name": "Brine",
+        "before": 1,
+        "after": 0
+      },
+      {
+        "move_key": "MOVE_FLARE_BLITZ",
+        "name": "Flare Blitz",
+        "before": 1,
+        "after": 0
+      },
+      {
+        "move_key": "MOVE_CROSS_POISON",
+        "name": "Cross Poison",
+        "before": 1,
+        "after": 0
+      },
+      {
+        "move_key": "MOVE_SHADOW_FORCE",
+        "name": "Shadow Force",
+        "before": 1,
+        "after": 0
+      },
+      {
+        "move_key": "MOVE_WILD_CHARGE",
+        "name": "Wild Charge",
+        "before": 1,
+        "after": 0
+      },
+      {
+        "move_key": "MOVE_ZIPPY_ZAP",
+        "name": "Zippy Zap",
+        "before": 2,
+        "after": 0
+      },
+      {
+        "move_key": "MOVE_DRAINING_KISS",
+        "name": "Draining Kiss",
+        "before": 1,
+        "after": 0
+      },
+      {
+        "move_key": "MOVE_MAGICAL_TORQUE",
+        "name": "Magical Torque",
+        "before": 1,
+        "after": 0
+      },
+      {
+        "move_key": "MOVE_DRILL_RUN",
+        "name": "Drill Run",
+        "before": 1,
+        "after": 0
+      },
+      {
+        "move_key": "MOVE_HEART_STAMP",
+        "name": "Heart Stamp",
+        "before": 1,
+        "after": 0
+      }
+    ],
+    "remaining_priority_attacks": 18,
+    "retained_custom_options": [
+      "Rage",
+      "Powder Snow",
+      "Poison Tail"
+    ],
+    "status_moves": "Unchanged; this pass targets stronger damaging moves."
+  }
+}

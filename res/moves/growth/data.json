@@ -1,16 +1,16 @@
 {
     "name": "Growth",
     "description": [
-        "The user’s body is\n",
-        "forced to grow all at\n",
-        "once. It raises the\n",
-        "Sp. Atk stat.\n"
+        "Raises Attack and Sp.\n",
+        "Atk one stage each;\n",
+        "two each in strong\n",
+        "sun.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_NORMAL",
     "power": 0,
     "accuracy": 0,
-    "pp": 40,
+    "pp": 20,
     "effect": {
         "type": "BATTLE_EFFECT_SP_ATK_UP",
         "chance": 0

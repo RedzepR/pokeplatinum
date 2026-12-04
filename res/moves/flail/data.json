@@ -1,11 +1,9 @@
 {
     "name": "Flail",
     "description": [
-        "The user flails about\n",
-        "aimlessly to attack.\n",
-        "It becomes more\n",
-        "powerful the less HP\n",
-        "the user has."
+        "Hits harder when the\n",
+        "user has less HP\n",
+        "remaining.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_NORMAL",

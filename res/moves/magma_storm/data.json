@@ -1,22 +1,20 @@
 {
     "name": "Magma Storm",
     "description": [
-        "The foe becomes\n",
-        "trapped within a\n",
-        "maelstrom of fire\n",
-        "that rages for two\n",
-        "to five turns."
+        "Hits both foes. Traps\n",
+        "and hurts the target\n",
+        "for 2-5 turns.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_FIRE",
-    "power": 120,
-    "accuracy": 70,
+    "power": 100,
+    "accuracy": 75,
     "pp": 5,
     "effect": {
         "type": "BATTLE_EFFECT_BIND_HIT",
         "chance": 0
     },
-    "range": "RANGE_SINGLE_TARGET",
+    "range": "RANGE_ADJACENT_OPPONENTS",
     "priority": 0,
     "flags": [
         "MOVE_FLAG_CAN_PROTECT",

@@ -3,13 +3,13 @@
     "description": [
         "Numerous coins are\n",
         "hurled at the foe to\n",
-        "inflict damage.\n",
-        "Money is earned\n",
-        "after battle."
+        "inflict damage. Money\n",
+        "is earned after\n",
+        "battle.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_NORMAL",
-    "power": 40,
+    "power": 60,
     "accuracy": 100,
     "pp": 20,
     "effect": {

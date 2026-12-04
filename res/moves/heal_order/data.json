@@ -1,11 +1,10 @@
 {
     "name": "Heal Order",
     "description": [
-        "The user calls out\n",
-        "its underlings to heal\n",
-        "it. The user regains\n",
-        "up to half of its\n",
-        "max HP."
+        "The user calls out its\n",
+        "underlings to heal it.\n",
+        "The user regains up\n",
+        "to half of its max HP.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_BUG",

@@ -1,10 +1,9 @@
 {
     "name": "Dizzy Punch",
     "description": [
-        "The foe is hit with\n",
-        "rhythmically launched\n",
-        "punches that may also\n",
-        "leave it confused.\n"
+        "Hits the target.\n",
+        "Causes confusion on a\n",
+        "successful hit.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_NORMAL",
@@ -13,7 +12,7 @@
     "pp": 10,
     "effect": {
         "type": "BATTLE_EFFECT_CONFUSE_HIT",
-        "chance": 20
+        "chance": 100
     },
     "range": "RANGE_SINGLE_TARGET",
     "priority": 0,

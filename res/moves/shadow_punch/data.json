@@ -3,9 +3,9 @@
     "description": [
         "The user throws a\n",
         "punch at the foe from\n",
-        "the shadows.\n",
-        "The punch lands\n",
-        "without fail."
+        "the shadows. The\n",
+        "punch lands without\n",
+        "fail.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_GHOST",

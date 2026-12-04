@@ -1,0 +1,31 @@
+{
+    "name": "Psyshield Bash",
+    "description": [
+        "Hits the target and\n",
+        "raises user Defense\n",
+        "one stage.\n"
+    ],
+    "class": "CLASS_PHYSICAL",
+    "type": "TYPE_PSYCHIC",
+    "power": 90,
+    "accuracy": 90,
+    "pp": 10,
+    "effect": {
+        "type": "BATTLE_EFFECT_RAISE_DEF_HIT",
+        "chance": 100
+    },
+    "range": "RANGE_SINGLE_TARGET",
+    "priority": 0,
+    "flags": [
+        "MOVE_FLAG_MAKES_CONTACT",
+        "MOVE_FLAG_CAN_PROTECT",
+        "MOVE_FLAG_CAN_MIRROR_MOVE",
+        "MOVE_FLAG_TRIGGERS_KINGS_ROCK",
+        "MOVE_FLAG_HIDES_HP_GAUGES",
+        "MOVE_FLAG_HIDES_SHADOWS"
+    ],
+    "contest": {
+        "effect": "CONTEST_EFFECT_NO_VOLTAGE_DOWN",
+        "type": "CONTEST_TYPE_SMART"
+    }
+}

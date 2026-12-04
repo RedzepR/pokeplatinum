@@ -5,13 +5,13 @@
         "foe and recklessly\n",
         "dives for the ground.\n",
         "It also hurts the\n",
-        "user slightly."
+        "user slightly.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_FIGHTING",
     "power": 80,
-    "accuracy": 80,
-    "pp": 25,
+    "accuracy": 100,
+    "pp": 20,
     "effect": {
         "type": "BATTLE_EFFECT_RECOIL_QUARTER",
         "chance": 0

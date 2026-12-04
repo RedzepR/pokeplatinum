@@ -5,13 +5,13 @@
         "steals the foe’s held\n",
         "item simultaneously.\n",
         "It can’t steal if the\n",
-        "user holds an item."
+        "user holds an item.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_DARK",
-    "power": 40,
+    "power": 60,
     "accuracy": 100,
-    "pp": 10,
+    "pp": 25,
     "effect": {
         "type": "BATTLE_EFFECT_STEAL_HELD_ITEM",
         "chance": 0

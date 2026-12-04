@@ -3,13 +3,13 @@
     "description": [
         "This attack inflicts\n",
         "high damage on a\n",
-        "sleeping foe. It\n",
-        "also wakes the foe\n",
-        "up, however."
+        "sleeping foe. It also\n",
+        "wakes the foe up,\n",
+        "however.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_FIGHTING",
-    "power": 60,
+    "power": 80,
     "accuracy": 100,
     "pp": 10,
     "effect": {

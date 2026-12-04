@@ -3,13 +3,13 @@
     "description": [
         "A howling blizzard is\n",
         "summoned to strike\n",
-        "the foe.\n",
-        "It may also freeze\n",
-        "the target solid."
+        "the foe. It may also\n",
+        "freeze the target\n",
+        "solid.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_ICE",
-    "power": 120,
+    "power": 110,
     "accuracy": 70,
     "pp": 5,
     "effect": {

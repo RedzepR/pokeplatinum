@@ -5,6 +5,7 @@
 
 #include "generated/movement_types.h"
 #include "generated/object_events_gfx.h"
+#include "constants/scrcmd.h"
 
 #include "struct_decls/struct_02061830_sub1_decl.h"
 #include "struct_defs/struct_020EDF0C.h"
@@ -14,6 +15,7 @@
 #include "functypes/funcptr_020EDF0C_1.h"
 #include "functypes/funcptr_020EDF0C_2.h"
 #include "overlay005/object_event_gfx_data.h"
+#include "overlay005/ov5_021EB1A0.h"
 #include "overlay005/ov5_021ECC20.h"
 #include "overlay005/ov5_021ECE40.h"
 #include "overlay005/struct_ov5_021ED0A4.h"
@@ -427,6 +429,10 @@ void MapObjectMan_SaveAll(FieldSystem *fieldSystem, const MapObjectManager *mapO
     MapObject *mapObj;
 
     while (MapObjectMan_FindObjectWithStatus(mapObjMan, &mapObj, &v0, MAP_OBJ_STATUS_0)) {
+        // The lead follower is derived from the party, never part of save data.
+        if (MapObject_GetLocalID(mapObj) == LOCALID_LEAD_MON) {
+            continue;
+        }
         MapObject_Save(fieldSystem, mapObj, mapObjSave);
         mapObjSave++;
         param3--;
@@ -1758,6 +1764,16 @@ void MapObject_SetHidden(MapObject *mapObj, int hidden)
         MapObject_SetStatusFlagOn(mapObj, MAP_OBJ_STATUS_HIDE);
     } else {
         MapObject_SetStatusFlagOff(mapObj, MAP_OBJ_STATUS_HIDE);
+    }
+
+    // Paused objects do not run their graphics update. Apply the follower's
+    // visibility immediately so a cutscene can recall it after LockAll.
+    if (MapObject_GetLocalID(mapObj) == LOCALID_LEAD_MON
+        && MapObjectMan_IsDrawInitialized(MapObject_MapObjectManager(mapObj))) {
+        Billboard *billboard = ov5_021EB1A0(mapObj);
+        if (billboard != NULL) {
+            Billboard_SetDrawFlag(billboard, !hidden);
+        }
     }
 }
 

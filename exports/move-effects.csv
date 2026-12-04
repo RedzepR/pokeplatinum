@@ -1,0 +1,278 @@
+effect_id,effect,summary,example_moves,script
+0,BATTLE_EFFECT_HIT,Hit,-|Pound|Mega Punch|Scratch|ViceGrip|Cut|Wing Attack|Slam|Vine Whip|Mega Kick|Horn Attack|Tackle|Water Gun|Hydro Pump|Peck|Drill Peck|Strength|Rock Throw|Egg Bomb|Megahorn|Hyper Voice|Dragon Claw|Aqua Tail|Seed Bomb|X-Scissor|Dragon Pulse|Power Gem|Power Whip,res/battle/scripts/effects/effect_script_0000.s
+1,BATTLE_EFFECT_STATUS_SLEEP,Status sleep,Sing|Sleep Powder|Hypnosis|Lovely Kiss|Spore|GrassWhistle|Dark Void,res/battle/scripts/effects/effect_script_0001.s
+2,BATTLE_EFFECT_POISON_HIT,Poison hit,Poison Sting|Smog|Sludge|Sludge Bomb|Poison Jab|Gunk Shot,res/battle/scripts/effects/effect_script_0002.s
+3,BATTLE_EFFECT_RECOVER_HALF_DAMAGE_DEALT,Recover half damage dealt,Absorb|Mega Drain|Leech Life|Giga Drain|Drain Punch,res/battle/scripts/effects/effect_script_0003.s
+4,BATTLE_EFFECT_BURN_HIT,Burn hit,Fire Punch|Ember|Flamethrower|Fire Blast|Heat Wave|Lava Plume,res/battle/scripts/effects/effect_script_0004.s
+5,BATTLE_EFFECT_FREEZE_HIT,Freeze hit,Ice Punch|Ice Beam|Powder Snow,res/battle/scripts/effects/effect_script_0005.s
+6,BATTLE_EFFECT_PARALYZE_HIT,Paralyze hit,ThunderPunch|Body Slam|ThunderShock|Thunderbolt|Lick|Zap Cannon|Spark|DragonBreath|Force Palm|Discharge,res/battle/scripts/effects/effect_script_0006.s
+7,BATTLE_EFFECT_HALVE_DEFENSE,Halve defense,Selfdestruct|Explosion,res/battle/scripts/effects/effect_script_0007.s
+8,BATTLE_EFFECT_RECOVER_DAMAGE_SLEEP,Recover damage sleep,Dream Eater,res/battle/scripts/effects/effect_script_0008.s
+9,BATTLE_EFFECT_COPY_MOVE,Copy move,Mirror Move,res/battle/scripts/effects/effect_script_0009.s
+10,BATTLE_EFFECT_ATK_UP,Atk up,Meditate|Sharpen|Howl,res/battle/scripts/effects/effect_script_0010.s
+11,BATTLE_EFFECT_DEF_UP,Def up,Harden|Withdraw,res/battle/scripts/effects/effect_script_0011.s
+12,BATTLE_EFFECT_SPEED_UP,Speed up,,res/battle/scripts/effects/effect_script_0012.s
+13,BATTLE_EFFECT_SP_ATK_UP,Sp atk up,Growth,res/battle/scripts/effects/effect_script_0013.s
+14,BATTLE_EFFECT_SP_DEF_UP,Sp def up,,res/battle/scripts/effects/effect_script_0014.s
+15,BATTLE_EFFECT_ACC_UP,Acc up,,res/battle/scripts/effects/effect_script_0015.s
+16,BATTLE_EFFECT_EVA_UP,Eva up,Double Team,res/battle/scripts/effects/effect_script_0016.s
+17,BATTLE_EFFECT_BYPASS_ACCURACY,Bypass accuracy,Swift|Faint Attack|Shadow Punch|Aerial Ace|Magical Leaf|Shock Wave|Aura Sphere|Magnet Bomb,res/battle/scripts/effects/effect_script_0017.s
+18,BATTLE_EFFECT_ATK_DOWN,Atk down,Growl,res/battle/scripts/effects/effect_script_0018.s
+19,BATTLE_EFFECT_DEF_DOWN,Def down,Tail Whip|Leer,res/battle/scripts/effects/effect_script_0019.s
+20,BATTLE_EFFECT_SPEED_DOWN,Speed down,String Shot,res/battle/scripts/effects/effect_script_0020.s
+21,BATTLE_EFFECT_SP_ATK_DOWN,Sp atk down,,res/battle/scripts/effects/effect_script_0021.s
+22,BATTLE_EFFECT_SP_DEF_DOWN,Sp def down,,res/battle/scripts/effects/effect_script_0022.s
+23,BATTLE_EFFECT_ACC_DOWN,Acc down,Sand-Attack|SmokeScreen|Kinesis|Flash,res/battle/scripts/effects/effect_script_0023.s
+24,BATTLE_EFFECT_EVA_DOWN,Eva down,Sweet Scent,res/battle/scripts/effects/effect_script_0024.s
+25,BATTLE_EFFECT_RESET_STAT_CHANGES,Reset stat changes,Haze,res/battle/scripts/effects/effect_script_0025.s
+26,BATTLE_EFFECT_BIDE,Bide,Bide,res/battle/scripts/effects/effect_script_0026.s
+27,BATTLE_EFFECT_CONTINUE_AND_CONFUSE_SELF,Continue and confuse self,Thrash|Petal Dance|Outrage,res/battle/scripts/effects/effect_script_0027.s
+28,BATTLE_EFFECT_FORCE_SWITCH,Force switch,Whirlwind|Roar,res/battle/scripts/effects/effect_script_0028.s
+29,BATTLE_EFFECT_MULTI_HIT,Multi hit,DoubleSlap|Comet Punch|Fury Attack|Pin Missile|Spike Cannon|Barrage|Fury Swipes|Bone Rush|Arm Thrust|Bullet Seed|Icicle Spear|Rock Blast,res/battle/scripts/effects/effect_script_0029.s
+30,BATTLE_EFFECT_CONVERSION,Conversion,Conversion,res/battle/scripts/effects/effect_script_0030.s
+31,BATTLE_EFFECT_FLINCH_HIT,Flinch hit,Rolling Kick|Headbutt|Bite|Bone Club|Waterfall|Rock Slide|Hyper Fang|Needle Arm|Astonish|Extrasensory|Dark Pulse|Air Slash|Dragon Rush|Zen Headbutt|Iron Head,res/battle/scripts/effects/effect_script_0031.s
+32,BATTLE_EFFECT_RESTORE_HALF_HP,Restore half hp,Recover|Softboiled|Milk Drink|Slack Off|Heal Order,res/battle/scripts/effects/effect_script_0032.s
+33,BATTLE_EFFECT_STATUS_BADLY_POISON,Status badly poison,Toxic,res/battle/scripts/effects/effect_script_0033.s
+34,BATTLE_EFFECT_INCREASE_PRIZE_MONEY,Increase prize money,Pay Day,res/battle/scripts/effects/effect_script_0034.s
+35,BATTLE_EFFECT_SET_LIGHT_SCREEN,Set light screen,Light Screen,res/battle/scripts/effects/effect_script_0035.s
+36,BATTLE_EFFECT_TRI_ATTACK,Tri attack,Tri Attack,res/battle/scripts/effects/effect_script_0036.s
+37,BATTLE_EFFECT_REST,Rest,Rest,res/battle/scripts/effects/effect_script_0037.s
+38,BATTLE_EFFECT_ONE_HIT_KO,One hit ko,Guillotine|Horn Drill|Fissure|Sheer Cold,res/battle/scripts/effects/effect_script_0038.s
+39,BATTLE_EFFECT_CHARGE_TURN_HIGH_CRIT,Charge turn high crit,Razor Wind,res/battle/scripts/effects/effect_script_0039.s
+40,BATTLE_EFFECT_HALVE_HP,Halve hp,Super Fang,res/battle/scripts/effects/effect_script_0040.s
+41,BATTLE_EFFECT_40_DAMAGE_FLAT,40 damage flat,Dragon Rage,res/battle/scripts/effects/effect_script_0041.s
+42,BATTLE_EFFECT_BIND_HIT,Bind hit,Bind|Wrap|Fire Spin|Clamp|Sand Tomb|Magma Storm,res/battle/scripts/effects/effect_script_0042.s
+43,BATTLE_EFFECT_HIGH_CRITICAL,High critical,Karate Chop|Razor Leaf|Crabhammer|Slash|Aeroblast|Cross Chop|Air Cutter|Leaf Blade|Night Slash|Shadow Claw|Psycho Cut|Stone Edge|Attack Order|Spacial Rend,res/battle/scripts/effects/effect_script_0043.s
+44,BATTLE_EFFECT_HIT_TWICE,Hit twice,Double Kick|Bonemerang|Double Hit,res/battle/scripts/effects/effect_script_0044.s
+45,BATTLE_EFFECT_CRASH_ON_MISS,Crash on miss,Jump Kick|Hi Jump Kick,res/battle/scripts/effects/effect_script_0045.s
+46,BATTLE_EFFECT_PREVENT_STAT_REDUCTION,Prevent stat reduction,Mist,res/battle/scripts/effects/effect_script_0046.s
+47,BATTLE_EFFECT_CRIT_UP_2,Crit up 2,Focus Energy,res/battle/scripts/effects/effect_script_0047.s
+48,BATTLE_EFFECT_RECOIL_QUARTER,Recoil quarter,Take Down|Submission,res/battle/scripts/effects/effect_script_0048.s
+49,BATTLE_EFFECT_STATUS_CONFUSE,Status confuse,Supersonic|Confuse Ray|Sweet Kiss,res/battle/scripts/effects/effect_script_0049.s
+50,BATTLE_EFFECT_ATK_UP_2,Atk up 2,Swords Dance,res/battle/scripts/effects/effect_script_0050.s
+51,BATTLE_EFFECT_DEF_UP_2,Def up 2,Barrier|Acid Armor|Iron Defense,res/battle/scripts/effects/effect_script_0051.s
+52,BATTLE_EFFECT_SPEED_UP_2,Speed up 2,Agility|Rock Polish,res/battle/scripts/effects/effect_script_0052.s
+53,BATTLE_EFFECT_SP_ATK_UP_2,Sp atk up 2,Tail Glow|Nasty Plot,res/battle/scripts/effects/effect_script_0053.s
+54,BATTLE_EFFECT_SP_DEF_UP_2,Sp def up 2,Amnesia,res/battle/scripts/effects/effect_script_0054.s
+55,BATTLE_EFFECT_ACC_UP_2,Acc up 2,,res/battle/scripts/effects/effect_script_0055.s
+56,BATTLE_EFFECT_EVA_UP_2,Eva up 2,,res/battle/scripts/effects/effect_script_0056.s
+57,BATTLE_EFFECT_TRANSFORM,Transform,Transform,res/battle/scripts/effects/effect_script_0057.s
+58,BATTLE_EFFECT_ATK_DOWN_2,Atk down 2,Charm|FeatherDance,res/battle/scripts/effects/effect_script_0058.s
+59,BATTLE_EFFECT_DEF_DOWN_2,Def down 2,Screech,res/battle/scripts/effects/effect_script_0059.s
+60,BATTLE_EFFECT_SPEED_DOWN_2,Speed down 2,Cotton Spore|Scary Face,res/battle/scripts/effects/effect_script_0060.s
+61,BATTLE_EFFECT_SP_ATK_DOWN_2,Sp atk down 2,,res/battle/scripts/effects/effect_script_0061.s
+62,BATTLE_EFFECT_SP_DEF_DOWN_2,Sp def down 2,Fake Tears|Metal Sound,res/battle/scripts/effects/effect_script_0062.s
+63,BATTLE_EFFECT_EVA_DOWN_2,Eva down 2,,res/battle/scripts/effects/effect_script_0063.s
+64,BATTLE_EFFECT_ACC_DOWN_2,Acc down 2,,res/battle/scripts/effects/effect_script_0064.s
+65,BATTLE_EFFECT_SET_REFLECT,Set reflect,Reflect,res/battle/scripts/effects/effect_script_0065.s
+66,BATTLE_EFFECT_STATUS_POISON,Status poison,PoisonPowder|Poison Gas,res/battle/scripts/effects/effect_script_0066.s
+67,BATTLE_EFFECT_STATUS_PARALYZE,Status paralyze,Stun Spore|Thunder Wave|Glare,res/battle/scripts/effects/effect_script_0067.s
+68,BATTLE_EFFECT_LOWER_ATTACK_HIT,Lower attack hit,Aurora Beam,res/battle/scripts/effects/effect_script_0068.s
+69,BATTLE_EFFECT_LOWER_DEFENSE_HIT,Lower defense hit,Iron Tail|Crunch|Rock Smash|Crush Claw,res/battle/scripts/effects/effect_script_0069.s
+70,BATTLE_EFFECT_LOWER_SPEED_HIT,Lower speed hit,BubbleBeam|Constrict|Bubble|Icy Wind|Rock Tomb|Mud Shot,res/battle/scripts/effects/effect_script_0070.s
+71,BATTLE_EFFECT_LOWER_SP_ATK_HIT,Lower sp atk hit,Mist Ball,res/battle/scripts/effects/effect_script_0071.s
+72,BATTLE_EFFECT_LOWER_SP_DEF_HIT,Lower sp def hit,Acid|Psychic|Shadow Ball|Luster Purge|Bug Buzz|Focus Blast|Energy Ball|Earth Power|Flash Cannon,res/battle/scripts/effects/effect_script_0072.s
+73,BATTLE_EFFECT_LOWER_ACCURACY_HIT,Lower accuracy hit,Mud-Slap|Octazooka|Muddy Water|Mud Bomb|Mirror Shot,res/battle/scripts/effects/effect_script_0073.s
+74,BATTLE_EFFECT_LOWER_EVASION_HIT,Lower evasion hit,,res/battle/scripts/effects/effect_script_0074.s
+75,BATTLE_EFFECT_CHARGE_TURN_HIGH_CRIT_FLINCH,Charge turn high crit flinch,Sky Attack,res/battle/scripts/effects/effect_script_0075.s
+76,BATTLE_EFFECT_CONFUSE_HIT,Confuse hit,Psybeam|Confusion|Dizzy Punch|DynamicPunch|Signal Beam|Water Pulse|Rock Climb,res/battle/scripts/effects/effect_script_0076.s
+77,BATTLE_EFFECT_POISON_MULTI_HIT,Poison multi hit,Twineedle,res/battle/scripts/effects/effect_script_0077.s
+78,BATTLE_EFFECT_PRIORITY_NEG_1_BYPASS_ACCURACY,Priority neg 1 bypass accuracy,Vital Throw,res/battle/scripts/effects/effect_script_0078.s
+79,BATTLE_EFFECT_SET_SUBSTITUTE,Set substitute,Substitute,res/battle/scripts/effects/effect_script_0079.s
+80,BATTLE_EFFECT_RECHARGE_AFTER,Recharge after,Hyper Beam|Blast Burn|Hydro Cannon|Frenzy Plant|Giga Impact|Rock Wrecker|Roar of Time,res/battle/scripts/effects/effect_script_0080.s
+81,BATTLE_EFFECT_RAISE_ATK_WHEN_HIT,Raise atk when hit,Rage,res/battle/scripts/effects/effect_script_0081.s
+82,BATTLE_EFFECT_COPY_MOVE_FOR_BATTLE,Copy move for battle,Mimic,res/battle/scripts/effects/effect_script_0082.s
+83,BATTLE_EFFECT_CALL_RANDOM_MOVE,Call random move,Metronome,res/battle/scripts/effects/effect_script_0083.s
+84,BATTLE_EFFECT_STATUS_LEECH_SEED,Status leech seed,Leech Seed,res/battle/scripts/effects/effect_script_0084.s
+85,BATTLE_EFFECT_DO_NOTHING,Do nothing,Splash,res/battle/scripts/effects/effect_script_0085.s
+86,BATTLE_EFFECT_DISABLE,Disable,Disable,res/battle/scripts/effects/effect_script_0086.s
+87,BATTLE_EFFECT_LEVEL_DAMAGE_FLAT,Level damage flat,Seismic Toss|Night Shade,res/battle/scripts/effects/effect_script_0087.s
+88,BATTLE_EFFECT_RANDOM_DAMAGE_1_TO_150_LEVEL,Random damage 1 to 150 level,Psywave,res/battle/scripts/effects/effect_script_0088.s
+89,BATTLE_EFFECT_COUNTER,Counter,Counter,res/battle/scripts/effects/effect_script_0089.s
+90,BATTLE_EFFECT_ENCORE,Encore,Encore,res/battle/scripts/effects/effect_script_0090.s
+91,BATTLE_EFFECT_AVERAGE_HP,Average hp,Pain Split,res/battle/scripts/effects/effect_script_0091.s
+92,BATTLE_EFFECT_DAMAGE_WHILE_ASLEEP,Damage while asleep,Snore,res/battle/scripts/effects/effect_script_0092.s
+93,BATTLE_EFFECT_CONVERSION2,Conversion2,Conversion 2,res/battle/scripts/effects/effect_script_0093.s
+94,BATTLE_EFFECT_NEXT_ATTACK_ALWAYS_HITS,Next attack always hits,Mind Reader|Lock-On,res/battle/scripts/effects/effect_script_0094.s
+95,BATTLE_EFFECT_LEARN_MOVE_PERMANENT,Learn move permanent,Sketch,res/battle/scripts/effects/effect_script_0095.s
+96,BATTLE_EFFECT_UNUSED_96,Unused 96,,res/battle/scripts/effects/effect_script_0096.s
+97,BATTLE_EFFECT_USE_RANDOM_LEARNED_MOVE_SLEEP,Use random learned move sleep,Sleep Talk,res/battle/scripts/effects/effect_script_0097.s
+98,BATTLE_EFFECT_KO_MON_THAT_DEFEATED_USER,Ko mon that defeated user,Destiny Bond,res/battle/scripts/effects/effect_script_0098.s
+99,BATTLE_EFFECT_INCREASE_POWER_WITH_LESS_HP,Increase power with less hp,Flail|Reversal,res/battle/scripts/effects/effect_script_0099.s
+100,BATTLE_EFFECT_DECREASE_LAST_MOVE_PP,Decrease last move pp,Spite,res/battle/scripts/effects/effect_script_0100.s
+101,BATTLE_EFFECT_LEAVE_WITH_1_HP,Leave with 1 hp,False Swipe,res/battle/scripts/effects/effect_script_0101.s
+102,BATTLE_EFFECT_CURE_PARTY_STATUS,Cure party status,Heal Bell|Aromatherapy,res/battle/scripts/effects/effect_script_0102.s
+103,BATTLE_EFFECT_PRIORITY_1,Priority 1,Quick Attack|Mach Punch|ExtremeSpeed|Vacuum Wave|Bullet Punch|Ice Shard|Shadow Sneak|Aqua Jet,res/battle/scripts/effects/effect_script_0103.s
+104,BATTLE_EFFECT_HIT_THREE_TIMES,Hit three times,Triple Kick,res/battle/scripts/effects/effect_script_0104.s
+105,BATTLE_EFFECT_STEAL_HELD_ITEM,Steal held item,Thief|Covet,res/battle/scripts/effects/effect_script_0105.s
+106,BATTLE_EFFECT_PREVENT_ESCAPE,Prevent escape,Spider Web|Mean Look|Block,res/battle/scripts/effects/effect_script_0106.s
+107,BATTLE_EFFECT_STATUS_NIGHTMARE,Status nightmare,Nightmare,res/battle/scripts/effects/effect_script_0107.s
+108,BATTLE_EFFECT_EVA_UP_2_MINIMIZE,Eva up 2 minimize,Minimize,res/battle/scripts/effects/effect_script_0108.s
+109,BATTLE_EFFECT_CURSE,Curse,Curse,res/battle/scripts/effects/effect_script_0109.s
+110,BATTLE_EFFECT_UNUSED_110,Unused 110,,res/battle/scripts/effects/effect_script_0110.s
+111,BATTLE_EFFECT_PROTECT,Protect,Protect|Detect,res/battle/scripts/effects/effect_script_0111.s
+112,BATTLE_EFFECT_SET_SPIKES,Set spikes,Spikes,res/battle/scripts/effects/effect_script_0112.s
+113,BATTLE_EFFECT_FORESIGHT,Foresight,Foresight|Odor Sleuth,res/battle/scripts/effects/effect_script_0113.s
+114,BATTLE_EFFECT_ALL_FAINT_3_TURNS,All faint 3 turns,Perish Song,res/battle/scripts/effects/effect_script_0114.s
+115,BATTLE_EFFECT_WEATHER_SANDSTORM,Weather sandstorm,Sandstorm,res/battle/scripts/effects/effect_script_0115.s
+116,BATTLE_EFFECT_SURVIVE_WITH_1_HP,Survive with 1 hp,Endure,res/battle/scripts/effects/effect_script_0116.s
+117,BATTLE_EFFECT_DOUBLE_POWER_EACH_TURN_LOCK_INTO,Double power each turn lock into,Rollout|Ice Ball,res/battle/scripts/effects/effect_script_0117.s
+118,BATTLE_EFFECT_ATK_UP_2_STATUS_CONFUSION,Atk up 2 status confusion,Swagger,res/battle/scripts/effects/effect_script_0118.s
+119,BATTLE_EFFECT_DOUBLE_POWER_EACH_TURN,Double power each turn,Fury Cutter,res/battle/scripts/effects/effect_script_0119.s
+120,BATTLE_EFFECT_INFATUATE,Infatuate,Attract,res/battle/scripts/effects/effect_script_0120.s
+121,BATTLE_EFFECT_POWER_BASED_ON_FRIENDSHIP,Power based on friendship,Return,res/battle/scripts/effects/effect_script_0121.s
+122,BATTLE_EFFECT_RANDOM_POWER_MAYBE_HEAL,Random power maybe heal,Present,res/battle/scripts/effects/effect_script_0122.s
+123,BATTLE_EFFECT_POWER_BASED_ON_LOW_FRIENDSHIP,Power based on low friendship,Frustration,res/battle/scripts/effects/effect_script_0123.s
+124,BATTLE_EFFECT_PREVENT_STATUS,Prevent status,Safeguard,res/battle/scripts/effects/effect_script_0124.s
+125,BATTLE_EFFECT_THAW_AND_BURN_HIT,Thaw and burn hit,Flame Wheel|Sacred Fire,res/battle/scripts/effects/effect_script_0125.s
+126,BATTLE_EFFECT_PSYWAVE,Psywave,Magnitude,res/battle/scripts/effects/effect_script_0126.s
+127,BATTLE_EFFECT_PASS_STATS_AND_STATUS,Pass stats and status,Baton Pass,res/battle/scripts/effects/effect_script_0127.s
+128,BATTLE_EFFECT_HIT_BEFORE_SWITCH,Hit before switch,Pursuit,res/battle/scripts/effects/effect_script_0128.s
+129,BATTLE_EFFECT_REMOVE_HAZARDS_AND_BINDING,Remove hazards and binding,Rapid Spin,res/battle/scripts/effects/effect_script_0129.s
+130,BATTLE_EFFECT_20_DAMAGE_FLAT,20 damage flat,SonicBoom,res/battle/scripts/effects/effect_script_0130.s
+131,BATTLE_EFFECT_UNUSED_131,Unused 131,,res/battle/scripts/effects/effect_script_0131.s
+132,BATTLE_EFFECT_HEAL_HALF_MORE_IN_SUN,Heal half more in sun,Morning Sun|Synthesis|Moonlight,res/battle/scripts/effects/effect_script_0132.s
+133,BATTLE_EFFECT_UNUSED_133,Unused 133,,res/battle/scripts/effects/effect_script_0133.s
+134,BATTLE_EFFECT_UNUSED_134,Unused 134,,res/battle/scripts/effects/effect_script_0134.s
+135,BATTLE_EFFECT_RANDOM_POWER_BASED_ON_IVS,Random power based on ivs,Hidden Power,res/battle/scripts/effects/effect_script_0135.s
+136,BATTLE_EFFECT_WEATHER_RAIN,Weather rain,Rain Dance,res/battle/scripts/effects/effect_script_0136.s
+137,BATTLE_EFFECT_WEATHER_SUN,Weather sun,Sunny Day,res/battle/scripts/effects/effect_script_0137.s
+138,BATTLE_EFFECT_RAISE_DEF_HIT,Raise def hit,Steel Wing,res/battle/scripts/effects/effect_script_0138.s
+139,BATTLE_EFFECT_RAISE_ATTACK_HIT,Raise attack hit,Metal Claw|Meteor Mash,res/battle/scripts/effects/effect_script_0139.s
+140,BATTLE_EFFECT_RAISE_ALL_STATS_HIT,Raise all stats hit,AncientPower|Silver Wind|Ominous Wind,res/battle/scripts/effects/effect_script_0140.s
+141,BATTLE_EFFECT_UNUSED_141,Unused 141,,res/battle/scripts/effects/effect_script_0141.s
+142,BATTLE_EFFECT_MAX_ATK_LOSE_HALF_MAX_HP,Max atk lose half max hp,Belly Drum,res/battle/scripts/effects/effect_script_0142.s
+143,BATTLE_EFFECT_COPY_STAT_CHANGES,Copy stat changes,Psych Up,res/battle/scripts/effects/effect_script_0143.s
+144,BATTLE_EFFECT_MIRROR_COAT,Mirror coat,Mirror Coat,res/battle/scripts/effects/effect_script_0144.s
+145,BATTLE_EFFECT_CHARGE_TURN_DEF_UP,Charge turn def up,Skull Bash,res/battle/scripts/effects/effect_script_0145.s
+146,BATTLE_EFFECT_FLINCH_DOUBLE_DAMAGE_FLY_OR_BOUNCE,Flinch double damage fly or bounce,Twister,res/battle/scripts/effects/effect_script_0146.s
+147,BATTLE_EFFECT_DOUBLE_DAMAGE_DIG,Double damage dig,Earthquake,res/battle/scripts/effects/effect_script_0147.s
+148,BATTLE_EFFECT_HIT_IN_3_TURNS,Hit in 3 turns,Future Sight|Doom Desire,res/battle/scripts/effects/effect_script_0148.s
+149,BATTLE_EFFECT_DOUBLE_DAMAGE_FLY_OR_BOUNCE,Double damage fly or bounce,Gust,res/battle/scripts/effects/effect_script_0149.s
+150,BATTLE_EFFECT_FLINCH_MINIMIZE_DOUBLE_HIT,Flinch minimize double hit,Stomp,res/battle/scripts/effects/effect_script_0150.s
+151,BATTLE_EFFECT_SKIP_CHARGE_TURN_IN_SUN,Skip charge turn in sun,SolarBeam,res/battle/scripts/effects/effect_script_0151.s
+152,BATTLE_EFFECT_THUNDER,Thunder,Thunder,res/battle/scripts/effects/effect_script_0152.s
+153,BATTLE_EFFECT_FLEE_FROM_WILD_BATTLE,Flee from wild battle,Teleport,res/battle/scripts/effects/effect_script_0153.s
+154,BATTLE_EFFECT_BEAT_UP,Beat up,Beat Up,res/battle/scripts/effects/effect_script_0154.s
+155,BATTLE_EFFECT_FLY,Fly,Fly,res/battle/scripts/effects/effect_script_0155.s
+156,BATTLE_EFFECT_DEF_UP_DOUBLE_ROLLOUT_POWER,Def up double rollout power,Defense Curl,res/battle/scripts/effects/effect_script_0156.s
+157,BATTLE_EFFECT_UNUSED_157,Unused 157,,res/battle/scripts/effects/effect_script_0157.s
+158,BATTLE_EFFECT_ALWAYS_FLINCH_FIRST_TURN_ONLY,Always flinch first turn only,Fake Out,res/battle/scripts/effects/effect_script_0158.s
+159,BATTLE_EFFECT_UPROAR,Uproar,Uproar,res/battle/scripts/effects/effect_script_0159.s
+160,BATTLE_EFFECT_STOCKPILE,Stockpile,Stockpile,res/battle/scripts/effects/effect_script_0160.s
+161,BATTLE_EFFECT_SPIT_UP,Spit up,Spit Up,res/battle/scripts/effects/effect_script_0161.s
+162,BATTLE_EFFECT_SWALLOW,Swallow,Swallow,res/battle/scripts/effects/effect_script_0162.s
+163,BATTLE_EFFECT_UNUSED_163,Unused 163,,res/battle/scripts/effects/effect_script_0163.s
+164,BATTLE_EFFECT_WEATHER_HAIL,Weather hail,Hail,res/battle/scripts/effects/effect_script_0164.s
+165,BATTLE_EFFECT_TORMENT,Torment,Torment,res/battle/scripts/effects/effect_script_0165.s
+166,BATTLE_EFFECT_SP_ATK_UP_CAUSE_CONFUSION,Sp atk up cause confusion,Flatter,res/battle/scripts/effects/effect_script_0166.s
+167,BATTLE_EFFECT_STATUS_BURN,Status burn,Will-O-Wisp,res/battle/scripts/effects/effect_script_0167.s
+168,BATTLE_EFFECT_FAINT_AND_ATK_SP_ATK_DOWN_2,Faint and atk sp atk down 2,Memento,res/battle/scripts/effects/effect_script_0168.s
+169,BATTLE_EFFECT_DOUBLE_POWER_WHEN_STATUSED,Double power when statused,Facade,res/battle/scripts/effects/effect_script_0169.s
+170,BATTLE_EFFECT_HIT_LAST_WHIFF_IF_HIT,Hit last whiff if hit,Focus Punch,res/battle/scripts/effects/effect_script_0170.s
+171,BATTLE_EFFECT_DOUBLE_POWER_AND_CURE_PARALYSIS,Double power and cure paralysis,SmellingSalt,res/battle/scripts/effects/effect_script_0171.s
+172,BATTLE_EFFECT_MAKE_GLOBAL_TARGET,Make global target,Follow Me,res/battle/scripts/effects/effect_script_0172.s
+173,BATTLE_EFFECT_NATURE_POWER,Nature power,Nature Power,res/battle/scripts/effects/effect_script_0173.s
+174,BATTLE_EFFECT_SP_DEF_UP_DOUBLE_ELECTRIC_POWER,Sp def up double electric power,Charge,res/battle/scripts/effects/effect_script_0174.s
+175,BATTLE_EFFECT_TAUNT,Taunt,Taunt,res/battle/scripts/effects/effect_script_0175.s
+176,BATTLE_EFFECT_BOOST_ALLY_POWER_BY_50_PERCENT,Boost ally power by 50 percent,Helping Hand,res/battle/scripts/effects/effect_script_0176.s
+177,BATTLE_EFFECT_SWITCH_HELD_ITEMS,Switch held items,Trick|Switcheroo,res/battle/scripts/effects/effect_script_0177.s
+178,BATTLE_EFFECT_COPY_ABILITY,Copy ability,Role Play,res/battle/scripts/effects/effect_script_0178.s
+179,BATTLE_EFFECT_HEAL_IN_3_TURNS,Heal in 3 turns,Wish,res/battle/scripts/effects/effect_script_0179.s
+180,BATTLE_EFFECT_USE_RANDOM_ALLY_MOVE,Use random ally move,Assist,res/battle/scripts/effects/effect_script_0180.s
+181,BATTLE_EFFECT_GROUND_TRAP_USER_CONTINUOUS_HEAL,Ground trap user continuous heal,Ingrain,res/battle/scripts/effects/effect_script_0181.s
+182,BATTLE_EFFECT_LOWER_OWN_ATK_AND_DEF,Lower own atk and def,Superpower,res/battle/scripts/effects/effect_script_0182.s
+183,BATTLE_EFFECT_APPLY_MAGIC_COAT,Apply magic coat,Magic Coat,res/battle/scripts/effects/effect_script_0183.s
+184,BATTLE_EFFECT_RECYCLE,Recycle,Recycle,res/battle/scripts/effects/effect_script_0184.s
+185,BATTLE_EFFECT_DOUBLE_POWER_IF_HIT,Double power if hit,Revenge|Avalanche,res/battle/scripts/effects/effect_script_0185.s
+186,BATTLE_EFFECT_REMOVE_SCREENS,Remove screens,Brick Break,res/battle/scripts/effects/effect_script_0186.s
+187,BATTLE_EFFECT_STATUS_SLEEP_NEXT_TURN,Status sleep next turn,Yawn,res/battle/scripts/effects/effect_script_0187.s
+188,BATTLE_EFFECT_REMOVE_HELD_ITEM,Remove held item,Knock Off,res/battle/scripts/effects/effect_script_0188.s
+189,BATTLE_EFFECT_SET_HP_EQUAL_TO_USER,Set hp equal to user,Endeavor,res/battle/scripts/effects/effect_script_0189.s
+190,BATTLE_EFFECT_DECREASE_POWER_WITH_LESS_USER_HP,Decrease power with less user hp,Eruption|Water Spout,res/battle/scripts/effects/effect_script_0190.s
+191,BATTLE_EFFECT_SWITCH_ABILITIES,Switch abilities,Skill Swap,res/battle/scripts/effects/effect_script_0191.s
+192,BATTLE_EFFECT_MAKE_SHARED_MOVES_UNUSEABLE,Make shared moves unuseable,Imprison,res/battle/scripts/effects/effect_script_0192.s
+193,BATTLE_EFFECT_HEAL_STATUS,Heal status,Refresh,res/battle/scripts/effects/effect_script_0193.s
+194,BATTLE_EFFECT_REMOVE_ALL_PP_ON_DEFEAT,Remove all pp on defeat,Grudge,res/battle/scripts/effects/effect_script_0194.s
+195,BATTLE_EFFECT_STEAL_STATUS_MOVE,Steal status move,Snatch,res/battle/scripts/effects/effect_script_0195.s
+196,BATTLE_EFFECT_INCREASE_POWER_WITH_WEIGHT,Increase power with weight,Low Kick|Grass Knot,res/battle/scripts/effects/effect_script_0196.s
+197,BATTLE_EFFECT_SECRET_POWER,Secret power,Secret Power,res/battle/scripts/effects/effect_script_0197.s
+198,BATTLE_EFFECT_RECOIL_THIRD,Recoil third,Double-Edge|Brave Bird|Wood Hammer,res/battle/scripts/effects/effect_script_0198.s
+199,BATTLE_EFFECT_CONFUSE_ALL,Confuse all,Teeter Dance,res/battle/scripts/effects/effect_script_0199.s
+200,BATTLE_EFFECT_HIGH_CRITICAL_BURN_HIT,High critical burn hit,Blaze Kick,res/battle/scripts/effects/effect_script_0200.s
+201,BATTLE_EFFECT_HALVE_ELECTRIC_DAMAGE,Halve electric damage,Mud Sport,res/battle/scripts/effects/effect_script_0201.s
+202,BATTLE_EFFECT_BADLY_POISON_HIT,Badly poison hit,Poison Fang,res/battle/scripts/effects/effect_script_0202.s
+203,BATTLE_EFFECT_CHANGE_TYPE_WITH_WEATHER,Change type with weather,Weather Ball,res/battle/scripts/effects/effect_script_0203.s
+204,BATTLE_EFFECT_USER_SP_ATK_DOWN_2,User sp atk down 2,Overheat|Psycho Boost|Draco Meteor|Leaf Storm,res/battle/scripts/effects/effect_script_0204.s
+205,BATTLE_EFFECT_ATK_DEF_DOWN,Atk def down,Tickle,res/battle/scripts/effects/effect_script_0205.s
+206,BATTLE_EFFECT_DEF_SPD_UP,Def spd up,Cosmic Power|Defend Order,res/battle/scripts/effects/effect_script_0206.s
+207,BATTLE_EFFECT_HIT_FLY,Hit fly,Sky Uppercut,res/battle/scripts/effects/effect_script_0207.s
+208,BATTLE_EFFECT_ATK_DEF_UP,Atk def up,Bulk Up,res/battle/scripts/effects/effect_script_0208.s
+209,BATTLE_EFFECT_HIGH_CRITICAL_POISON_HIT,High critical poison hit,Poison Tail|Cross Poison,res/battle/scripts/effects/effect_script_0209.s
+210,BATTLE_EFFECT_HALVE_FIRE_DAMAGE,Halve fire damage,Water Sport,res/battle/scripts/effects/effect_script_0210.s
+211,BATTLE_EFFECT_SP_ATK_SP_DEF_UP,Sp atk sp def up,Calm Mind,res/battle/scripts/effects/effect_script_0211.s
+212,BATTLE_EFFECT_ATK_SPD_UP,Atk spd up,Dragon Dance,res/battle/scripts/effects/effect_script_0212.s
+213,BATTLE_EFFECT_CAMOUFLAGE,Camouflage,Camouflage,res/battle/scripts/effects/effect_script_0213.s
+214,BATTLE_EFFECT_HEAL_HALF_REMOVE_FLYING_TYPE,Heal half remove flying type,Roost,res/battle/scripts/effects/effect_script_0214.s
+215,BATTLE_EFFECT_GRAVITY,Gravity,Gravity,res/battle/scripts/effects/effect_script_0215.s
+216,BATTLE_EFFECT_IGNORE_EVATION_REMOVE_DARK_IMMUNE,Ignore evation remove dark immune,Miracle Eye,res/battle/scripts/effects/effect_script_0216.s
+217,BATTLE_EFFECT_DOUBLE_POWER_HEAL_SLEEP,Double power heal sleep,Wake-Up Slap,res/battle/scripts/effects/effect_script_0217.s
+218,BATTLE_EFFECT_SPEED_DOWN_HIT,Speed down hit,Hammer Arm,res/battle/scripts/effects/effect_script_0218.s
+219,BATTLE_EFFECT_POWER_BASED_ON_LOW_SPEED,Power based on low speed,Gyro Ball,res/battle/scripts/effects/effect_script_0219.s
+220,BATTLE_EFFECT_FAINT_AND_FULL_HEAL_NEXT_MON,Faint and full heal next mon,Healing Wish,res/battle/scripts/effects/effect_script_0220.s
+221,BATTLE_EFFECT_DOUBLE_POWER_WHEN_BELOW_HALF,Double power when below half,Brine,res/battle/scripts/effects/effect_script_0221.s
+222,BATTLE_EFFECT_NATURAL_GIFT,Natural gift,Natural Gift,res/battle/scripts/effects/effect_script_0222.s
+223,BATTLE_EFFECT_REMOVE_PROTECT,Remove protect,Feint,res/battle/scripts/effects/effect_script_0223.s
+224,BATTLE_EFFECT_EAT_BERRY,Eat berry,Pluck|Bug Bite,res/battle/scripts/effects/effect_script_0224.s
+225,BATTLE_EFFECT_DOUBLE_SPEED_3_TURNS,Double speed 3 turns,Tailwind,res/battle/scripts/effects/effect_script_0225.s
+226,BATTLE_EFFECT_RANDOM_STAT_UP_2,Random stat up 2,Acupressure,res/battle/scripts/effects/effect_script_0226.s
+227,BATTLE_EFFECT_METAL_BURST,Metal burst,Metal Burst,res/battle/scripts/effects/effect_script_0227.s
+228,BATTLE_EFFECT_SWITCH_HIT,Switch hit,U-turn,res/battle/scripts/effects/effect_script_0228.s
+229,BATTLE_EFFECT_DEF_SPD_DOWN_HIT,Def spd down hit,Close Combat,res/battle/scripts/effects/effect_script_0229.s
+230,BATTLE_EFFECT_DOUBLE_POWER_IF_MOVING_SECOND,Double power if moving second,Payback,res/battle/scripts/effects/effect_script_0230.s
+231,BATTLE_EFFECT_DOUBLE_POWER_IF_TARGET_HIT,Double power if target hit,Assurance,res/battle/scripts/effects/effect_script_0231.s
+232,BATTLE_EFFECT_PREVENT_ITEM_USE,Prevent item use,Embargo,res/battle/scripts/effects/effect_script_0232.s
+233,BATTLE_EFFECT_FLING,Fling,Fling,res/battle/scripts/effects/effect_script_0233.s
+234,BATTLE_EFFECT_TRANSFER_STATUS,Transfer status,Psycho Shift,res/battle/scripts/effects/effect_script_0234.s
+235,BATTLE_EFFECT_HIGHER_POWER_WHEN_LOW_PP,Higher power when low pp,Trump Card,res/battle/scripts/effects/effect_script_0235.s
+236,BATTLE_EFFECT_PREVENT_HEALING,Prevent healing,Heal Block,res/battle/scripts/effects/effect_script_0236.s
+237,BATTLE_EFFECT_INCREASE_POWER_WITH_MORE_HP,Increase power with more hp,Wring Out|Crush Grip,res/battle/scripts/effects/effect_script_0237.s
+238,BATTLE_EFFECT_SWAP_ATK_DEF,Swap atk def,Power Trick,res/battle/scripts/effects/effect_script_0238.s
+239,BATTLE_EFFECT_SUPRESS_ABILITY,Supress ability,Gastro Acid,res/battle/scripts/effects/effect_script_0239.s
+240,BATTLE_EFFECT_PREVENT_CRITS,Prevent crits,Lucky Chant,res/battle/scripts/effects/effect_script_0240.s
+241,BATTLE_EFFECT_USE_MOVE_FIRST,Use move first,Me First,res/battle/scripts/effects/effect_script_0241.s
+242,BATTLE_EFFECT_USE_LAST_USED_MOVE,Use last used move,Copycat,res/battle/scripts/effects/effect_script_0242.s
+243,BATTLE_EFFECT_SWAP_ATK_SP_ATK_STAT_CHANGES,Swap atk sp atk stat changes,Power Swap,res/battle/scripts/effects/effect_script_0243.s
+244,BATTLE_EFFECT_SWAP_DEF_SP_DEF_STAT_CHANGES,Swap def sp def stat changes,Guard Swap,res/battle/scripts/effects/effect_script_0244.s
+245,BATTLE_EFFECT_INCREASE_POWER_WITH_MORE_STAT_UP,Increase power with more stat up,Punishment,res/battle/scripts/effects/effect_script_0245.s
+246,BATTLE_EFFECT_FAIL_IF_NOT_USED_ALL_OTHER_MOVES,Fail if not used all other moves,Last Resort,res/battle/scripts/effects/effect_script_0246.s
+247,BATTLE_EFFECT_SET_ABILITY_TO_INSOMNIA,Set ability to insomnia,Worry Seed,res/battle/scripts/effects/effect_script_0247.s
+248,BATTLE_EFFECT_HIT_FIRST_IF_TARGET_ATTACKING,Hit first if target attacking,Sucker Punch,res/battle/scripts/effects/effect_script_0248.s
+249,BATTLE_EFFECT_TOXIC_SPIKES,Toxic spikes,Toxic Spikes,res/battle/scripts/effects/effect_script_0249.s
+250,BATTLE_EFFECT_SWAP_STAT_CHANGES,Swap stat changes,Heart Swap,res/battle/scripts/effects/effect_script_0250.s
+251,BATTLE_EFFECT_RESTORE_HP_EVERY_TURN,Restore hp every turn,Aqua Ring,res/battle/scripts/effects/effect_script_0251.s
+252,BATTLE_EFFECT_GIVE_GROUND_IMMUNITY,Give ground immunity,Magnet Rise,res/battle/scripts/effects/effect_script_0252.s
+253,BATTLE_EFFECT_RECOIL_BURN_HIT,Recoil burn hit,Flare Blitz,res/battle/scripts/effects/effect_script_0253.s
+254,BATTLE_EFFECT_STRUGGLE,Struggle,Struggle,res/battle/scripts/effects/effect_script_0254.s
+255,BATTLE_EFFECT_DIVE,Dive,Dive,res/battle/scripts/effects/effect_script_0255.s
+256,BATTLE_EFFECT_DIG,Dig,Dig,res/battle/scripts/effects/effect_script_0256.s
+257,BATTLE_EFFECT_DOUBLE_DAMAGE_DIVE,Double damage dive,Surf,res/battle/scripts/effects/effect_script_0257.s
+258,BATTLE_EFFECT_REMOVE_HAZARDS_SCREENS_EVA_DOWN,Remove hazards screens eva down,Defog,res/battle/scripts/effects/effect_script_0258.s
+259,BATTLE_EFFECT_TRICK_ROOM,Trick room,Trick Room,res/battle/scripts/effects/effect_script_0259.s
+260,BATTLE_EFFECT_BLIZZARD,Blizzard,Blizzard,res/battle/scripts/effects/effect_script_0260.s
+261,BATTLE_EFFECT_WHIRLPOOL,Whirlpool,Whirlpool,res/battle/scripts/effects/effect_script_0261.s
+262,BATTLE_EFFECT_RECOIL_PARALYZE_HIT,Recoil paralyze hit,Volt Tackle,res/battle/scripts/effects/effect_script_0262.s
+263,BATTLE_EFFECT_BOUNCE,Bounce,Bounce,res/battle/scripts/effects/effect_script_0263.s
+264,BATTLE_EFFECT_UNUSED_264,Unused 264,,res/battle/scripts/effects/effect_script_0264.s
+265,BATTLE_EFFECT_SP_ATK_DOWN_2_OPPOSITE_GENDER,Sp atk down 2 opposite gender,Captivate,res/battle/scripts/effects/effect_script_0265.s
+266,BATTLE_EFFECT_STEALTH_ROCK,Stealth rock,Stealth Rock,res/battle/scripts/effects/effect_script_0266.s
+267,BATTLE_EFFECT_CHATTER,Chatter,Chatter,res/battle/scripts/effects/effect_script_0267.s
+268,BATTLE_EFFECT_JUDGEMENT,Judgement,Judgment,res/battle/scripts/effects/effect_script_0268.s
+269,BATTLE_EFFECT_RECOIL_HALF,Recoil half,Head Smash,res/battle/scripts/effects/effect_script_0269.s
+270,BATTLE_EFFECT_FAINT_FULL_RESTORE_NEXT_MON,Faint full restore next mon,Lunar Dance,res/battle/scripts/effects/effect_script_0270.s
+271,BATTLE_EFFECT_LOWER_SP_DEF_2_HIT,Lower sp def 2 hit,Seed Flare,res/battle/scripts/effects/effect_script_0271.s
+272,BATTLE_EFFECT_SHADOW_FORCE,Shadow force,Shadow Force,res/battle/scripts/effects/effect_script_0272.s
+273,BATTLE_EFFECT_FLINCH_BURN_HIT,Flinch burn hit,Fire Fang,res/battle/scripts/effects/effect_script_0273.s
+274,BATTLE_EFFECT_FLINCH_FREEZE_HIT,Flinch freeze hit,Ice Fang,res/battle/scripts/effects/effect_script_0274.s
+275,BATTLE_EFFECT_FLINCH_PARALYZE_HIT,Flinch paralyze hit,Thunder Fang,res/battle/scripts/effects/effect_script_0275.s
+276,BATTLE_EFFECT_RAISE_SP_ATK_HIT,Raise sp atk hit,Charge Beam,res/battle/scripts/effects/effect_script_0276.s

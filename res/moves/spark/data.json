@@ -1,11 +1,10 @@
 {
     "name": "Spark",
     "description": [
-        "The user throws an\n",
-        "electrically charged\n",
-        "tackle at the foe.\n",
-        "It may also leave the\n",
-        "target paralyzed."
+        "Hits the target.\n",
+        "Separate 30% chances\n",
+        "to paralyze and\n",
+        "flinch.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_ELECTRIC",
@@ -13,7 +12,7 @@
     "accuracy": 100,
     "pp": 20,
     "effect": {
-        "type": "BATTLE_EFFECT_PARALYZE_HIT",
+        "type": "BATTLE_EFFECT_FLINCH_PARALYZE_HIT",
         "chance": 30
     },
     "range": "RANGE_SINGLE_TARGET",

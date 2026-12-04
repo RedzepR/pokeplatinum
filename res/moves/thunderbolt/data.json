@@ -2,14 +2,13 @@
     "name": "Thunderbolt",
     "description": [
         "A strong electric\n",
-        "blast is loosed at\n",
-        "the foe.\n",
-        "It may also leave the\n",
-        "foe paralyzed."
+        "blast is loosed at the\n",
+        "foe. It may also leave\n",
+        "the foe paralyzed.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_ELECTRIC",
-    "power": 95,
+    "power": 90,
     "accuracy": 100,
     "pp": 15,
     "effect": {

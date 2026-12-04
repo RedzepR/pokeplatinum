@@ -2,13 +2,13 @@
     "name": "Ice Punch",
     "description": [
         "The foe is punched\n",
-        "with an icy fist.\n",
-        "It may leave the\n",
-        "target frozen.\n"
+        "with an icy fist. It\n",
+        "may leave the target\n",
+        "frozen.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_ICE",
-    "power": 75,
+    "power": 80,
     "accuracy": 100,
     "pp": 15,
     "effect": {

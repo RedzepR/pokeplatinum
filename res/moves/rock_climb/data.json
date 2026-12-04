@@ -1,20 +1,18 @@
 {
     "name": "Rock Climb",
     "description": [
-        "A charging attack\n",
-        "that may also leave\n",
-        "the foe confused.\n",
-        "It can also be used\n",
-        "to scale rocky walls."
+        "Hits the target. 50%\n",
+        "chance to confuse.\n",
+        "Scales rocky walls.\n"
     ],
     "class": "CLASS_PHYSICAL",
-    "type": "TYPE_NORMAL",
+    "type": "TYPE_ROCK",
     "power": 90,
-    "accuracy": 85,
+    "accuracy": 100,
     "pp": 20,
     "effect": {
         "type": "BATTLE_EFFECT_CONFUSE_HIT",
-        "chance": 20
+        "chance": 50
     },
     "range": "RANGE_SINGLE_TARGET",
     "priority": 0,

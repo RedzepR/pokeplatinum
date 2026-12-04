@@ -1,0 +1,30 @@
+{
+    "name": "Mortal Spin",
+    "description": [
+        "Hits the target.\n",
+        "Frees the user of\n",
+        "traps, Leech Seed and\n",
+        "hazards.\n"
+    ],
+    "class": "CLASS_PHYSICAL",
+    "type": "TYPE_POISON",
+    "power": 30,
+    "accuracy": 100,
+    "pp": 40,
+    "effect": {
+        "type": "BATTLE_EFFECT_REMOVE_HAZARDS_AND_BINDING",
+        "chance": 0
+    },
+    "range": "RANGE_SINGLE_TARGET",
+    "priority": 0,
+    "flags": [
+        "MOVE_FLAG_MAKES_CONTACT",
+        "MOVE_FLAG_CAN_PROTECT",
+        "MOVE_FLAG_CAN_MIRROR_MOVE",
+        "MOVE_FLAG_TRIGGERS_KINGS_ROCK"
+    ],
+    "contest": {
+        "effect": "CONTEST_EFFECT_NO_VOLTAGE_DOWN",
+        "type": "CONTEST_TYPE_TOUGH"
+    }
+}

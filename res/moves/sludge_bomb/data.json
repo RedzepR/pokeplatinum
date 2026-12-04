@@ -1,11 +1,9 @@
 {
     "name": "Sludge Bomb",
     "description": [
-        "The user attacks by\n",
-        "hurling filthy sludge\n",
-        "at the foe.\n",
-        "It may also poison\n",
-        "the target."
+        "Hits all nearby\n",
+        "Pokémon. 30% chance\n",
+        "to poison.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_POISON",
@@ -16,7 +14,7 @@
         "type": "BATTLE_EFFECT_POISON_HIT",
         "chance": 30
     },
-    "range": "RANGE_SINGLE_TARGET",
+    "range": "RANGE_ALL_ADJACENT",
     "priority": 0,
     "flags": [
         "MOVE_FLAG_CAN_PROTECT",

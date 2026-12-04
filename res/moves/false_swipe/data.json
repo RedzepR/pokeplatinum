@@ -2,14 +2,14 @@
     "name": "False Swipe",
     "description": [
         "A restrained attack\n",
-        "that prevents the\n",
-        "foe from fainting.\n",
-        "The target is left\n",
-        "with at least 1 HP."
+        "that prevents the foe\n",
+        "from fainting. The\n",
+        "target is left with at\n",
+        "least 1 HP.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_NORMAL",
-    "power": 40,
+    "power": 60,
     "accuracy": 100,
     "pp": 40,
     "effect": {

@@ -4,12 +4,12 @@
         "The user bites with\n",
         "flame-cloaked fangs.\n",
         "It may also make the\n",
-        "foe flinch or sustain\n",
-        "a burn."
+        "foe flinch or sustain a\n",
+        "burn.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_FIRE",
-    "power": 65,
+    "power": 70,
     "accuracy": 95,
     "pp": 15,
     "effect": {

@@ -1,16 +1,14 @@
 {
     "name": "Iron Head",
     "description": [
-        "The foe slams the\n",
-        "target with its\n",
-        "steel-hard head.\n",
-        "It may also make the\n",
-        "target flinch."
+        "Hits the target. 30%\n",
+        "chance to flinch.\n",
+        "Never misses.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_STEEL",
     "power": 80,
-    "accuracy": 100,
+    "accuracy": 0,
     "pp": 15,
     "effect": {
         "type": "BATTLE_EFFECT_FLINCH_HIT",

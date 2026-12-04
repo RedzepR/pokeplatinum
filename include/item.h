@@ -247,6 +247,9 @@ s32 Item_Get(ItemData *itemData, enum ItemDataParam param);
  */
 u16 Item_MoveForTMHM(u16 item);
 
+/** @brief Check whether an item is a reusable TM (excluding HMs). */
+BOOL Item_IsTM(u16 item);
+
 /**
  * @brief Check if a given move is an HM move.
  *

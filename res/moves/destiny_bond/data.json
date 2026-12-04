@@ -5,7 +5,7 @@
         "used, if the user\n",
         "faints, the foe that\n",
         "landed the knockout\n",
-        "hit also faints."
+        "hit also faints.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_GHOST",

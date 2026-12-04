@@ -1,11 +1,10 @@
 {
     "name": "Hyper Voice",
     "description": [
-        "The user lets loose\n",
-        "a horribly echoing\n",
-        "shout with the\n",
-        "power to inflict\n",
-        "damage."
+        "The user lets loose a\n",
+        "horribly echoing shout\n",
+        "with the power to\n",
+        "inflict damage.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_NORMAL",

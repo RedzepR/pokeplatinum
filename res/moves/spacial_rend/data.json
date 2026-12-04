@@ -3,9 +3,9 @@
     "description": [
         "The user tears the\n",
         "foe along with the\n",
-        "space around it.\n",
-        "This move has a high\n",
-        "critical-hit ratio."
+        "space around it. This\n",
+        "move has a high\n",
+        "critical-hit ratio.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_DRAGON",

@@ -1,11 +1,9 @@
 {
     "name": "Flame Wheel",
     "description": [
-        "The user cloaks\n",
-        "itself in fire and\n",
-        "charges at the foe.\n",
-        "It may also leave the\n",
-        "target with a burn."
+        "Hits the target. 10%\n",
+        "chance to burn. Thaws\n",
+        "the user.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_FIRE",

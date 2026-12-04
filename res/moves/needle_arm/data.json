@@ -1,11 +1,8 @@
 {
     "name": "Needle Arm",
     "description": [
-        "The user attacks by\n",
-        "wildly swinging its\n",
-        "thorny arms.\n",
-        "It may also make the\n",
-        "target flinch."
+        "Hits the target. 30%\n",
+        "chance to flinch.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_GRASS",

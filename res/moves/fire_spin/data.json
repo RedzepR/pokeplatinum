@@ -1,16 +1,14 @@
 {
     "name": "Fire Spin",
     "description": [
-        "The foe becomes\n",
-        "trapped within a\n",
-        "fierce vortex of fire\n",
-        "that rages for two\n",
-        "to five turns."
+        "Hits the target.\n",
+        "Traps and hurts the\n",
+        "target for 2-5 turns.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_FIRE",
-    "power": 15,
-    "accuracy": 70,
+    "power": 35,
+    "accuracy": 90,
     "pp": 15,
     "effect": {
         "type": "BATTLE_EFFECT_BIND_HIT",

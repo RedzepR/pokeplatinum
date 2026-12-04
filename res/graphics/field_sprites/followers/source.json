@@ -1,0 +1,9 @@
+{
+  "repository": "https://github.com/pret/pokeheartgold",
+  "source_directory": "files/data/mmodel/mmodel",
+  "source_first_index": 297,
+  "count": 566,
+  "notes": "Original HGSS textures including species, gender and alternate forms; Mega forms use base-species overworld sprites.",
+  "tree_sha": "6cedc4f57c9ce18821adbfff25c6aefbd0dc1176",
+  "credits": "HGSS artwork: Game Freak / Nintendo / Creatures. Sprite files and species/form index research: pret/pokeheartgold contributors."
+}

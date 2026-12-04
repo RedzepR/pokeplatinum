@@ -3,9 +3,8 @@
     "description": [
         "The user throws a\n",
         "punch at blinding\n",
-        "speed.\n",
-        "It is certain to\n",
-        "strike first."
+        "speed. It is certain\n",
+        "to strike first.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_FIGHTING",

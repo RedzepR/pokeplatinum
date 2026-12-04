@@ -5,13 +5,13 @@
         "sleep for two turns.\n",
         "It fully restores the\n",
         "user’s HP and heals\n",
-        "any status problem."
+        "any status problem.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_PSYCHIC",
     "power": 0,
     "accuracy": 0,
-    "pp": 10,
+    "pp": 5,
     "effect": {
         "type": "BATTLE_EFFECT_REST",
         "chance": 0

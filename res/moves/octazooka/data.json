@@ -3,9 +3,9 @@
     "description": [
         "The user attacks by\n",
         "spraying ink in the\n",
-        "foe’s face or eyes.\n",
-        "It may also lower the\n",
-        "target’s accuracy."
+        "foe’s face or eyes. It\n",
+        "may also lower the\n",
+        "target’s accuracy.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_WATER",

@@ -5,7 +5,7 @@
         "inflicts double damage\n",
         "if used on a foe that\n",
         "is switching out of\n",
-        "battle."
+        "battle.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_DARK",

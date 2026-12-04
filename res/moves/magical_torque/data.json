@@ -1,0 +1,30 @@
+{
+    "name": "Magical Torque",
+    "description": [
+        "Priority +1. Hits the\n",
+        "target twice with a\n",
+        "magical strike.\n"
+    ],
+    "class": "CLASS_PHYSICAL",
+    "type": "TYPE_FAIRY",
+    "power": 25,
+    "accuracy": 100,
+    "pp": 10,
+    "effect": {
+        "type": "BATTLE_EFFECT_HIT_TWICE",
+        "chance": 0
+    },
+    "range": "RANGE_SINGLE_TARGET",
+    "priority": 1,
+    "flags": [
+        "MOVE_FLAG_MAKES_CONTACT",
+        "MOVE_FLAG_CAN_PROTECT",
+        "MOVE_FLAG_CAN_MIRROR_MOVE",
+        "MOVE_FLAG_TRIGGERS_KINGS_ROCK",
+        "MOVE_FLAG_HIDES_HP_GAUGES"
+    ],
+    "contest": {
+        "effect": "CONTEST_EFFECT_TWO_VOLTAGE_IN_A_ROW_ADVANTAGE",
+        "type": "CONTEST_TYPE_CUTE"
+    }
+}

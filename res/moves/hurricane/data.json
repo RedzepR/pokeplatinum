@@ -1,0 +1,30 @@
+{
+    "name": "Hurricane",
+    "description": [
+        "Hits airborne foes.\n",
+        "Never misses in rain.\n",
+        "30% chance to\n",
+        "confuse.\n"
+    ],
+    "class": "CLASS_SPECIAL",
+    "type": "TYPE_FLYING",
+    "power": 110,
+    "accuracy": 70,
+    "pp": 10,
+    "effect": {
+        "type": "BATTLE_EFFECT_HURRICANE",
+        "chance": 30
+    },
+    "range": "RANGE_SINGLE_TARGET",
+    "priority": 0,
+    "flags": [
+        "MOVE_FLAG_CAN_PROTECT",
+        "MOVE_FLAG_CAN_MIRROR_MOVE",
+        "MOVE_FLAG_TRIGGERS_KINGS_ROCK",
+        "MOVE_FLAG_HIDES_SHADOWS"
+    ],
+    "contest": {
+        "effect": "CONTEST_EFFECT_LOWERS_VOLTAGE",
+        "type": "CONTEST_TYPE_TOUGH"
+    }
+}

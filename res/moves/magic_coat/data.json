@@ -2,10 +2,10 @@
     "name": "Magic Coat",
     "description": [
         "A barrier reflects\n",
-        "back to the foe\n",
-        "moves like Leech\n",
-        "Seed and moves\n",
-        "that damage status."
+        "back to the foe moves\n",
+        "like Leech Seed and\n",
+        "moves that damage\n",
+        "status.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_PSYCHIC",

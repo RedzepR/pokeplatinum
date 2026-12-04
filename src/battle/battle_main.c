@@ -675,6 +675,26 @@ static int BattleMain_ExecuteBattlerCommands(ApplicationManager *appMan)
     return battleSys->commandIsEndWait;
 }
 
+static void BattleMain_RestoreHeldItems(BattleSystem *battleSys, const FieldBattleDTO *dto)
+{
+    // DTO parties retain the pre-battle items until the result is copied back.
+    // Restore only the original members: a newly caught Pokemon may have been
+    // appended to the player's battle party and must keep its own item.
+    for (int battler = 0; battler < MAX_BATTLERS; battler++) {
+        int count = Party_GetCurrentCount(dto->parties[battler]);
+        int battleCount = Party_GetCurrentCount(battleSys->parties[battler]);
+        for (int slot = 0; slot < count && slot < battleCount; slot++) {
+            Pokemon *original = Party_GetPokemonBySlotIndex(dto->parties[battler], slot);
+            Pokemon *mon = Party_GetPokemonBySlotIndex(battleSys->parties[battler], slot);
+            if (Pokemon_GetValue(original, MON_DATA_PERSONALITY, NULL) == Pokemon_GetValue(mon, MON_DATA_PERSONALITY, NULL)
+                && Pokemon_GetValue(original, MON_DATA_OT_ID, NULL) == Pokemon_GetValue(mon, MON_DATA_OT_ID, NULL)) {
+                u16 item = Pokemon_GetValue(original, MON_DATA_HELD_ITEM, NULL);
+                Pokemon_SetValue(mon, MON_DATA_HELD_ITEM, &item);
+            }
+        }
+    }
+}
+
 static void BattleMain_CopyBattleSysToDTOAndFree(ApplicationManager *appMan)
 {
     BattleSystem *battleSys = ApplicationManager_Data(appMan);
@@ -699,6 +719,8 @@ static void BattleMain_CopyBattleSysToDTOAndFree(ApplicationManager *appMan)
     if (battleSys->resultMask != BATTLE_RESULT_CAPTURED_MON) {
         BattleSystem_InitCaptureAttempt(battleSys, Party_GetPokemonBySlotIndex(battleSys->parties[BATTLER_ENEMY_1], 0));
     }
+
+    BattleMain_RestoreHeldItems(battleSys, dto);
 
     for (battlerId = 0; battlerId < MAX_BATTLERS; battlerId++) {
         Party_Copy(battleSys->parties[battlerId], dto->parties[battlerId]);

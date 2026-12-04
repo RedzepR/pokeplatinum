@@ -1,18 +1,17 @@
 {
     "name": "Crabhammer",
     "description": [
-        "The foe is hammered\n",
-        "with a large pincer.\n",
-        "This move has a high\n",
-        "critical-hit ratio.\n"
+        "Hits the target. User\n",
+        "takes recoil equal to\n",
+        "1/3 of damage dealt.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_WATER",
-    "power": 90,
-    "accuracy": 85,
+    "power": 110,
+    "accuracy": 90,
     "pp": 10,
     "effect": {
-        "type": "BATTLE_EFFECT_HIGH_CRITICAL",
+        "type": "BATTLE_EFFECT_RECOIL_THIRD",
         "chance": 0
     },
     "range": "RANGE_SINGLE_TARGET",

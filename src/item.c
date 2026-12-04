@@ -293,6 +293,11 @@ static s32 ItemPartyParam_Get(ItemPartyParam *partyParam, enum ItemDataParam att
     }
 }
 
+BOOL Item_IsTM(u16 item)
+{
+    return item >= FIRST_TM_IDX && item <= LAST_TM_IDX;
+}
+
 u16 Item_MoveForTMHM(u16 item)
 {
     if (item < ITEM_TM01 || item > ITEM_HM08) {

@@ -1,11 +1,10 @@
 {
     "name": "Blast Burn",
     "description": [
-        "The foe is razed by\n",
-        "a fiery explosion.\n",
-        "The user must rest\n",
-        "on the next turn,\n",
-        "however."
+        "The foe is razed by a\n",
+        "fiery explosion. The\n",
+        "user must rest on the\n",
+        "next turn, however.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_FIRE",

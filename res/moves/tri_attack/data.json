@@ -5,11 +5,11 @@
         "a simultaneous three-\n",
         "beam attack. May also\n",
         "paralyze, burn, or\n",
-        "freeze the target."
+        "freeze the target.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_NORMAL",
-    "power": 80,
+    "power": 100,
     "accuracy": 100,
     "pp": 10,
     "effect": {

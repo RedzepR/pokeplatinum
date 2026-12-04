@@ -1,0 +1,2960 @@
+[
+  {
+    "species": "SPECIES_BULBASAUR",
+    "sprite_offset": 0,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_IVYSAUR",
+    "sprite_offset": 1,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_VENUSAUR",
+    "sprite_offset": 2,
+    "max_form": 0,
+    "has_female_sprite": true
+  },
+  {
+    "species": "SPECIES_CHARMANDER",
+    "sprite_offset": 4,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_CHARMELEON",
+    "sprite_offset": 5,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_CHARIZARD",
+    "sprite_offset": 6,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_SQUIRTLE",
+    "sprite_offset": 7,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_WARTORTLE",
+    "sprite_offset": 8,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_BLASTOISE",
+    "sprite_offset": 9,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_CATERPIE",
+    "sprite_offset": 10,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_METAPOD",
+    "sprite_offset": 11,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_BUTTERFREE",
+    "sprite_offset": 12,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_WEEDLE",
+    "sprite_offset": 13,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_KAKUNA",
+    "sprite_offset": 14,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_BEEDRILL",
+    "sprite_offset": 15,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_PIDGEY",
+    "sprite_offset": 16,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_PIDGEOTTO",
+    "sprite_offset": 17,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_PIDGEOT",
+    "sprite_offset": 18,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_RATTATA",
+    "sprite_offset": 19,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_RATICATE",
+    "sprite_offset": 20,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_SPEAROW",
+    "sprite_offset": 21,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_FEAROW",
+    "sprite_offset": 22,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_EKANS",
+    "sprite_offset": 23,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_ARBOK",
+    "sprite_offset": 24,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_PIKACHU",
+    "sprite_offset": 25,
+    "max_form": 0,
+    "has_female_sprite": true
+  },
+  {
+    "species": "SPECIES_RAICHU",
+    "sprite_offset": 27,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_SANDSHREW",
+    "sprite_offset": 28,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_SANDSLASH",
+    "sprite_offset": 29,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_NIDORAN_F",
+    "sprite_offset": 30,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_NIDORINA",
+    "sprite_offset": 31,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_NIDOQUEEN",
+    "sprite_offset": 32,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_NIDORAN_M",
+    "sprite_offset": 33,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_NIDORINO",
+    "sprite_offset": 34,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_NIDOKING",
+    "sprite_offset": 35,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_CLEFAIRY",
+    "sprite_offset": 36,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_CLEFABLE",
+    "sprite_offset": 37,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_VULPIX",
+    "sprite_offset": 38,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_NINETALES",
+    "sprite_offset": 39,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_JIGGLYPUFF",
+    "sprite_offset": 40,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_WIGGLYTUFF",
+    "sprite_offset": 41,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_ZUBAT",
+    "sprite_offset": 42,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_GOLBAT",
+    "sprite_offset": 43,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_ODDISH",
+    "sprite_offset": 44,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_GLOOM",
+    "sprite_offset": 45,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_VILEPLUME",
+    "sprite_offset": 46,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_PARAS",
+    "sprite_offset": 47,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_PARASECT",
+    "sprite_offset": 48,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_VENONAT",
+    "sprite_offset": 49,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_VENOMOTH",
+    "sprite_offset": 50,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_DIGLETT",
+    "sprite_offset": 51,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_DUGTRIO",
+    "sprite_offset": 52,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_MEOWTH",
+    "sprite_offset": 53,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_PERSIAN",
+    "sprite_offset": 54,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_PSYDUCK",
+    "sprite_offset": 55,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_GOLDUCK",
+    "sprite_offset": 56,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_MANKEY",
+    "sprite_offset": 57,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_PRIMEAPE",
+    "sprite_offset": 58,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_GROWLITHE",
+    "sprite_offset": 59,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_ARCANINE",
+    "sprite_offset": 60,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_POLIWAG",
+    "sprite_offset": 61,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_POLIWHIRL",
+    "sprite_offset": 62,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_POLIWRATH",
+    "sprite_offset": 63,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_ABRA",
+    "sprite_offset": 64,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_KADABRA",
+    "sprite_offset": 65,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_ALAKAZAM",
+    "sprite_offset": 66,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_MACHOP",
+    "sprite_offset": 67,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_MACHOKE",
+    "sprite_offset": 68,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_MACHAMP",
+    "sprite_offset": 69,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_BELLSPROUT",
+    "sprite_offset": 70,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_WEEPINBELL",
+    "sprite_offset": 71,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_VICTREEBEL",
+    "sprite_offset": 72,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_TENTACOOL",
+    "sprite_offset": 73,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_TENTACRUEL",
+    "sprite_offset": 74,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_GEODUDE",
+    "sprite_offset": 75,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_GRAVELER",
+    "sprite_offset": 76,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_GOLEM",
+    "sprite_offset": 77,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_PONYTA",
+    "sprite_offset": 78,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_RAPIDASH",
+    "sprite_offset": 79,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_SLOWPOKE",
+    "sprite_offset": 80,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_SLOWBRO",
+    "sprite_offset": 81,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_MAGNEMITE",
+    "sprite_offset": 82,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_MAGNETON",
+    "sprite_offset": 83,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_FARFETCHD",
+    "sprite_offset": 84,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_DODUO",
+    "sprite_offset": 85,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_DODRIO",
+    "sprite_offset": 86,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_SEEL",
+    "sprite_offset": 87,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_DEWGONG",
+    "sprite_offset": 88,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_GRIMER",
+    "sprite_offset": 89,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_MUK",
+    "sprite_offset": 90,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_SHELLDER",
+    "sprite_offset": 91,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_CLOYSTER",
+    "sprite_offset": 92,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_GASTLY",
+    "sprite_offset": 93,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_HAUNTER",
+    "sprite_offset": 94,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_GENGAR",
+    "sprite_offset": 95,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_ONIX",
+    "sprite_offset": 96,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_DROWZEE",
+    "sprite_offset": 97,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_HYPNO",
+    "sprite_offset": 98,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_KRABBY",
+    "sprite_offset": 99,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_KINGLER",
+    "sprite_offset": 100,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_VOLTORB",
+    "sprite_offset": 101,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_ELECTRODE",
+    "sprite_offset": 102,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_EXEGGCUTE",
+    "sprite_offset": 103,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_EXEGGUTOR",
+    "sprite_offset": 104,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_CUBONE",
+    "sprite_offset": 105,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_MAROWAK",
+    "sprite_offset": 106,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_HITMONLEE",
+    "sprite_offset": 107,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_HITMONCHAN",
+    "sprite_offset": 108,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_LICKITUNG",
+    "sprite_offset": 109,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_KOFFING",
+    "sprite_offset": 110,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_WEEZING",
+    "sprite_offset": 111,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_RHYHORN",
+    "sprite_offset": 112,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_RHYDON",
+    "sprite_offset": 113,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_CHANSEY",
+    "sprite_offset": 114,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_TANGELA",
+    "sprite_offset": 115,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_KANGASKHAN",
+    "sprite_offset": 116,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_HORSEA",
+    "sprite_offset": 117,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_SEADRA",
+    "sprite_offset": 118,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_GOLDEEN",
+    "sprite_offset": 119,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_SEAKING",
+    "sprite_offset": 120,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_STARYU",
+    "sprite_offset": 121,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_STARMIE",
+    "sprite_offset": 122,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_MR_MIME",
+    "sprite_offset": 123,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_SCYTHER",
+    "sprite_offset": 124,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_JYNX",
+    "sprite_offset": 125,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_ELECTABUZZ",
+    "sprite_offset": 126,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_MAGMAR",
+    "sprite_offset": 127,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_PINSIR",
+    "sprite_offset": 128,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_TAUROS",
+    "sprite_offset": 129,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_MAGIKARP",
+    "sprite_offset": 130,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_GYARADOS",
+    "sprite_offset": 131,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_LAPRAS",
+    "sprite_offset": 132,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_DITTO",
+    "sprite_offset": 133,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_EEVEE",
+    "sprite_offset": 134,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_VAPOREON",
+    "sprite_offset": 135,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_JOLTEON",
+    "sprite_offset": 136,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_FLAREON",
+    "sprite_offset": 137,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_PORYGON",
+    "sprite_offset": 138,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_OMANYTE",
+    "sprite_offset": 139,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_OMASTAR",
+    "sprite_offset": 140,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_KABUTO",
+    "sprite_offset": 141,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_KABUTOPS",
+    "sprite_offset": 142,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_AERODACTYL",
+    "sprite_offset": 143,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_SNORLAX",
+    "sprite_offset": 144,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_ARTICUNO",
+    "sprite_offset": 145,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_ZAPDOS",
+    "sprite_offset": 146,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_MOLTRES",
+    "sprite_offset": 147,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_DRATINI",
+    "sprite_offset": 148,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_DRAGONAIR",
+    "sprite_offset": 149,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_DRAGONITE",
+    "sprite_offset": 150,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_MEWTWO",
+    "sprite_offset": 151,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_MEW",
+    "sprite_offset": 152,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_CHIKORITA",
+    "sprite_offset": 153,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_BAYLEEF",
+    "sprite_offset": 154,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_MEGANIUM",
+    "sprite_offset": 155,
+    "max_form": 0,
+    "has_female_sprite": true
+  },
+  {
+    "species": "SPECIES_CYNDAQUIL",
+    "sprite_offset": 157,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_QUILAVA",
+    "sprite_offset": 158,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_TYPHLOSION",
+    "sprite_offset": 159,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_TOTODILE",
+    "sprite_offset": 160,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_CROCONAW",
+    "sprite_offset": 161,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_FERALIGATR",
+    "sprite_offset": 162,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_SENTRET",
+    "sprite_offset": 163,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_FURRET",
+    "sprite_offset": 164,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_HOOTHOOT",
+    "sprite_offset": 165,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_NOCTOWL",
+    "sprite_offset": 166,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_LEDYBA",
+    "sprite_offset": 167,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_LEDIAN",
+    "sprite_offset": 168,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_SPINARAK",
+    "sprite_offset": 169,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_ARIADOS",
+    "sprite_offset": 170,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_CROBAT",
+    "sprite_offset": 171,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_CHINCHOU",
+    "sprite_offset": 172,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_LANTURN",
+    "sprite_offset": 173,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_PICHU",
+    "sprite_offset": 174,
+    "max_form": 1,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_CLEFFA",
+    "sprite_offset": 176,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_IGGLYBUFF",
+    "sprite_offset": 177,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_TOGEPI",
+    "sprite_offset": 178,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_TOGETIC",
+    "sprite_offset": 179,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_NATU",
+    "sprite_offset": 180,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_XATU",
+    "sprite_offset": 181,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_MAREEP",
+    "sprite_offset": 182,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_FLAAFFY",
+    "sprite_offset": 183,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_AMPHAROS",
+    "sprite_offset": 184,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_BELLOSSOM",
+    "sprite_offset": 185,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_MARILL",
+    "sprite_offset": 186,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_AZUMARILL",
+    "sprite_offset": 187,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_SUDOWOODO",
+    "sprite_offset": 188,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_POLITOED",
+    "sprite_offset": 189,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_HOPPIP",
+    "sprite_offset": 190,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_SKIPLOOM",
+    "sprite_offset": 191,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_JUMPLUFF",
+    "sprite_offset": 192,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_AIPOM",
+    "sprite_offset": 193,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_SUNKERN",
+    "sprite_offset": 194,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_SUNFLORA",
+    "sprite_offset": 195,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_YANMA",
+    "sprite_offset": 196,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_WOOPER",
+    "sprite_offset": 197,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_QUAGSIRE",
+    "sprite_offset": 198,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_ESPEON",
+    "sprite_offset": 199,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_UMBREON",
+    "sprite_offset": 200,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_MURKROW",
+    "sprite_offset": 201,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_SLOWKING",
+    "sprite_offset": 202,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_MISDREAVUS",
+    "sprite_offset": 203,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_UNOWN",
+    "sprite_offset": 204,
+    "max_form": 27,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_WOBBUFFET",
+    "sprite_offset": 232,
+    "max_form": 0,
+    "has_female_sprite": true
+  },
+  {
+    "species": "SPECIES_GIRAFARIG",
+    "sprite_offset": 234,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_PINECO",
+    "sprite_offset": 235,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_FORRETRESS",
+    "sprite_offset": 236,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_DUNSPARCE",
+    "sprite_offset": 237,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_GLIGAR",
+    "sprite_offset": 238,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_STEELIX",
+    "sprite_offset": 239,
+    "max_form": 0,
+    "has_female_sprite": true
+  },
+  {
+    "species": "SPECIES_SNUBBULL",
+    "sprite_offset": 241,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_GRANBULL",
+    "sprite_offset": 242,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_QWILFISH",
+    "sprite_offset": 243,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_SCIZOR",
+    "sprite_offset": 244,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_SHUCKLE",
+    "sprite_offset": 245,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_HERACROSS",
+    "sprite_offset": 246,
+    "max_form": 0,
+    "has_female_sprite": true
+  },
+  {
+    "species": "SPECIES_SNEASEL",
+    "sprite_offset": 248,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_TEDDIURSA",
+    "sprite_offset": 249,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_URSARING",
+    "sprite_offset": 250,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_SLUGMA",
+    "sprite_offset": 251,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_MAGCARGO",
+    "sprite_offset": 252,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_SWINUB",
+    "sprite_offset": 253,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_PILOSWINE",
+    "sprite_offset": 254,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_CORSOLA",
+    "sprite_offset": 255,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_REMORAID",
+    "sprite_offset": 256,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_OCTILLERY",
+    "sprite_offset": 257,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_DELIBIRD",
+    "sprite_offset": 258,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_MANTINE",
+    "sprite_offset": 259,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_SKARMORY",
+    "sprite_offset": 260,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_HOUNDOUR",
+    "sprite_offset": 261,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_HOUNDOOM",
+    "sprite_offset": 262,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_KINGDRA",
+    "sprite_offset": 263,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_PHANPY",
+    "sprite_offset": 264,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_DONPHAN",
+    "sprite_offset": 265,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_PORYGON2",
+    "sprite_offset": 266,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_STANTLER",
+    "sprite_offset": 267,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_SMEARGLE",
+    "sprite_offset": 268,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_TYROGUE",
+    "sprite_offset": 269,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_HITMONTOP",
+    "sprite_offset": 270,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_SMOOCHUM",
+    "sprite_offset": 271,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_ELEKID",
+    "sprite_offset": 272,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_MAGBY",
+    "sprite_offset": 273,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_MILTANK",
+    "sprite_offset": 274,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_BLISSEY",
+    "sprite_offset": 275,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_RAIKOU",
+    "sprite_offset": 276,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_ENTEI",
+    "sprite_offset": 277,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_SUICUNE",
+    "sprite_offset": 278,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_LARVITAR",
+    "sprite_offset": 279,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_PUPITAR",
+    "sprite_offset": 280,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_TYRANITAR",
+    "sprite_offset": 281,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_LUGIA",
+    "sprite_offset": 282,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_HO_OH",
+    "sprite_offset": 283,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_CELEBI",
+    "sprite_offset": 284,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_TREECKO",
+    "sprite_offset": 285,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_GROVYLE",
+    "sprite_offset": 286,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_SCEPTILE",
+    "sprite_offset": 287,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_TORCHIC",
+    "sprite_offset": 288,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_COMBUSKEN",
+    "sprite_offset": 289,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_BLAZIKEN",
+    "sprite_offset": 290,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_MUDKIP",
+    "sprite_offset": 291,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_MARSHTOMP",
+    "sprite_offset": 292,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_SWAMPERT",
+    "sprite_offset": 293,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_POOCHYENA",
+    "sprite_offset": 294,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_MIGHTYENA",
+    "sprite_offset": 295,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_ZIGZAGOON",
+    "sprite_offset": 296,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_LINOONE",
+    "sprite_offset": 297,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_WURMPLE",
+    "sprite_offset": 298,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_SILCOON",
+    "sprite_offset": 299,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_BEAUTIFLY",
+    "sprite_offset": 300,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_CASCOON",
+    "sprite_offset": 301,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_DUSTOX",
+    "sprite_offset": 302,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_LOTAD",
+    "sprite_offset": 303,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_LOMBRE",
+    "sprite_offset": 304,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_LUDICOLO",
+    "sprite_offset": 305,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_SEEDOT",
+    "sprite_offset": 306,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_NUZLEAF",
+    "sprite_offset": 307,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_SHIFTRY",
+    "sprite_offset": 308,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_TAILLOW",
+    "sprite_offset": 309,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_SWELLOW",
+    "sprite_offset": 310,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_WINGULL",
+    "sprite_offset": 311,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_PELIPPER",
+    "sprite_offset": 312,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_RALTS",
+    "sprite_offset": 313,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_KIRLIA",
+    "sprite_offset": 314,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_GARDEVOIR",
+    "sprite_offset": 315,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_SURSKIT",
+    "sprite_offset": 316,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_MASQUERAIN",
+    "sprite_offset": 317,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_SHROOMISH",
+    "sprite_offset": 318,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_BRELOOM",
+    "sprite_offset": 319,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_SLAKOTH",
+    "sprite_offset": 320,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_VIGOROTH",
+    "sprite_offset": 321,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_SLAKING",
+    "sprite_offset": 322,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_NINCADA",
+    "sprite_offset": 323,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_NINJASK",
+    "sprite_offset": 324,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_SHEDINJA",
+    "sprite_offset": 325,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_WHISMUR",
+    "sprite_offset": 326,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_LOUDRED",
+    "sprite_offset": 327,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_EXPLOUD",
+    "sprite_offset": 328,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_MAKUHITA",
+    "sprite_offset": 329,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_HARIYAMA",
+    "sprite_offset": 330,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_AZURILL",
+    "sprite_offset": 331,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_NOSEPASS",
+    "sprite_offset": 332,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_SKITTY",
+    "sprite_offset": 333,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_DELCATTY",
+    "sprite_offset": 334,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_SABLEYE",
+    "sprite_offset": 335,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_MAWILE",
+    "sprite_offset": 336,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_ARON",
+    "sprite_offset": 337,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_LAIRON",
+    "sprite_offset": 338,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_AGGRON",
+    "sprite_offset": 339,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_MEDITITE",
+    "sprite_offset": 340,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_MEDICHAM",
+    "sprite_offset": 341,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_ELECTRIKE",
+    "sprite_offset": 342,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_MANECTRIC",
+    "sprite_offset": 343,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_PLUSLE",
+    "sprite_offset": 344,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_MINUN",
+    "sprite_offset": 345,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_VOLBEAT",
+    "sprite_offset": 346,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_ILLUMISE",
+    "sprite_offset": 347,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_ROSELIA",
+    "sprite_offset": 348,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_GULPIN",
+    "sprite_offset": 349,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_SWALOT",
+    "sprite_offset": 350,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_CARVANHA",
+    "sprite_offset": 351,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_SHARPEDO",
+    "sprite_offset": 352,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_WAILMER",
+    "sprite_offset": 353,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_WAILORD",
+    "sprite_offset": 354,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_NUMEL",
+    "sprite_offset": 355,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_CAMERUPT",
+    "sprite_offset": 356,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_TORKOAL",
+    "sprite_offset": 357,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_SPOINK",
+    "sprite_offset": 358,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_GRUMPIG",
+    "sprite_offset": 359,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_SPINDA",
+    "sprite_offset": 360,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_TRAPINCH",
+    "sprite_offset": 361,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_VIBRAVA",
+    "sprite_offset": 362,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_FLYGON",
+    "sprite_offset": 363,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_CACNEA",
+    "sprite_offset": 364,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_CACTURNE",
+    "sprite_offset": 365,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_SWABLU",
+    "sprite_offset": 366,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_ALTARIA",
+    "sprite_offset": 367,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_ZANGOOSE",
+    "sprite_offset": 368,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_SEVIPER",
+    "sprite_offset": 369,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_LUNATONE",
+    "sprite_offset": 370,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_SOLROCK",
+    "sprite_offset": 371,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_BARBOACH",
+    "sprite_offset": 372,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_WHISCASH",
+    "sprite_offset": 373,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_CORPHISH",
+    "sprite_offset": 374,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_CRAWDAUNT",
+    "sprite_offset": 375,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_BALTOY",
+    "sprite_offset": 376,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_CLAYDOL",
+    "sprite_offset": 377,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_LILEEP",
+    "sprite_offset": 378,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_CRADILY",
+    "sprite_offset": 379,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_ANORITH",
+    "sprite_offset": 380,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_ARMALDO",
+    "sprite_offset": 381,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_FEEBAS",
+    "sprite_offset": 382,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_MILOTIC",
+    "sprite_offset": 383,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_CASTFORM",
+    "sprite_offset": 384,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_KECLEON",
+    "sprite_offset": 385,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_SHUPPET",
+    "sprite_offset": 386,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_BANETTE",
+    "sprite_offset": 387,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_DUSKULL",
+    "sprite_offset": 388,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_DUSCLOPS",
+    "sprite_offset": 389,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_TROPIUS",
+    "sprite_offset": 390,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_CHIMECHO",
+    "sprite_offset": 391,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_ABSOL",
+    "sprite_offset": 392,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_WYNAUT",
+    "sprite_offset": 393,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_SNORUNT",
+    "sprite_offset": 394,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_GLALIE",
+    "sprite_offset": 395,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_SPHEAL",
+    "sprite_offset": 396,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_SEALEO",
+    "sprite_offset": 397,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_WALREIN",
+    "sprite_offset": 398,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_CLAMPERL",
+    "sprite_offset": 399,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_HUNTAIL",
+    "sprite_offset": 400,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_GOREBYSS",
+    "sprite_offset": 401,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_RELICANTH",
+    "sprite_offset": 402,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_LUVDISC",
+    "sprite_offset": 403,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_BAGON",
+    "sprite_offset": 404,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_SHELGON",
+    "sprite_offset": 405,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_SALAMENCE",
+    "sprite_offset": 406,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_BELDUM",
+    "sprite_offset": 407,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_METANG",
+    "sprite_offset": 408,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_METAGROSS",
+    "sprite_offset": 409,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_REGIROCK",
+    "sprite_offset": 410,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_REGICE",
+    "sprite_offset": 411,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_REGISTEEL",
+    "sprite_offset": 412,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_LATIAS",
+    "sprite_offset": 413,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_LATIOS",
+    "sprite_offset": 414,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_KYOGRE",
+    "sprite_offset": 415,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_GROUDON",
+    "sprite_offset": 416,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_RAYQUAZA",
+    "sprite_offset": 417,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_JIRACHI",
+    "sprite_offset": 418,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_DEOXYS",
+    "sprite_offset": 419,
+    "max_form": 3,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_TURTWIG",
+    "sprite_offset": 423,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_GROTLE",
+    "sprite_offset": 424,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_TORTERRA",
+    "sprite_offset": 425,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_CHIMCHAR",
+    "sprite_offset": 426,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_MONFERNO",
+    "sprite_offset": 427,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_INFERNAPE",
+    "sprite_offset": 428,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_PIPLUP",
+    "sprite_offset": 429,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_PRINPLUP",
+    "sprite_offset": 430,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_EMPOLEON",
+    "sprite_offset": 431,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_STARLY",
+    "sprite_offset": 432,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_STARAVIA",
+    "sprite_offset": 433,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_STARAPTOR",
+    "sprite_offset": 434,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_BIDOOF",
+    "sprite_offset": 435,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_BIBAREL",
+    "sprite_offset": 436,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_KRICKETOT",
+    "sprite_offset": 437,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_KRICKETUNE",
+    "sprite_offset": 438,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_SHINX",
+    "sprite_offset": 439,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_LUXIO",
+    "sprite_offset": 440,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_LUXRAY",
+    "sprite_offset": 441,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_BUDEW",
+    "sprite_offset": 442,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_ROSERADE",
+    "sprite_offset": 443,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_CRANIDOS",
+    "sprite_offset": 444,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_RAMPARDOS",
+    "sprite_offset": 445,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_SHIELDON",
+    "sprite_offset": 446,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_BASTIODON",
+    "sprite_offset": 447,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_BURMY",
+    "sprite_offset": 448,
+    "max_form": 2,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_WORMADAM",
+    "sprite_offset": 451,
+    "max_form": 2,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_MOTHIM",
+    "sprite_offset": 454,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_COMBEE",
+    "sprite_offset": 455,
+    "max_form": 0,
+    "has_female_sprite": true
+  },
+  {
+    "species": "SPECIES_VESPIQUEN",
+    "sprite_offset": 457,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_PACHIRISU",
+    "sprite_offset": 458,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_BUIZEL",
+    "sprite_offset": 459,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_FLOATZEL",
+    "sprite_offset": 460,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_CHERUBI",
+    "sprite_offset": 461,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_CHERRIM",
+    "sprite_offset": 462,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_SHELLOS",
+    "sprite_offset": 463,
+    "max_form": 1,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_GASTRODON",
+    "sprite_offset": 465,
+    "max_form": 1,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_AMBIPOM",
+    "sprite_offset": 467,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_DRIFLOON",
+    "sprite_offset": 468,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_DRIFBLIM",
+    "sprite_offset": 469,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_BUNEARY",
+    "sprite_offset": 470,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_LOPUNNY",
+    "sprite_offset": 471,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_MISMAGIUS",
+    "sprite_offset": 472,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_HONCHKROW",
+    "sprite_offset": 473,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_GLAMEOW",
+    "sprite_offset": 474,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_PURUGLY",
+    "sprite_offset": 475,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_CHINGLING",
+    "sprite_offset": 476,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_STUNKY",
+    "sprite_offset": 477,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_SKUNTANK",
+    "sprite_offset": 478,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_BRONZOR",
+    "sprite_offset": 479,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_BRONZONG",
+    "sprite_offset": 480,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_BONSLY",
+    "sprite_offset": 481,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_MIME_JR",
+    "sprite_offset": 482,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_HAPPINY",
+    "sprite_offset": 483,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_CHATOT",
+    "sprite_offset": 484,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_SPIRITOMB",
+    "sprite_offset": 485,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_GIBLE",
+    "sprite_offset": 486,
+    "max_form": 0,
+    "has_female_sprite": true
+  },
+  {
+    "species": "SPECIES_GABITE",
+    "sprite_offset": 488,
+    "max_form": 0,
+    "has_female_sprite": true
+  },
+  {
+    "species": "SPECIES_GARCHOMP",
+    "sprite_offset": 490,
+    "max_form": 0,
+    "has_female_sprite": true
+  },
+  {
+    "species": "SPECIES_MUNCHLAX",
+    "sprite_offset": 492,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_RIOLU",
+    "sprite_offset": 493,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_LUCARIO",
+    "sprite_offset": 494,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_HIPPOPOTAS",
+    "sprite_offset": 495,
+    "max_form": 0,
+    "has_female_sprite": true
+  },
+  {
+    "species": "SPECIES_HIPPOWDON",
+    "sprite_offset": 497,
+    "max_form": 0,
+    "has_female_sprite": true
+  },
+  {
+    "species": "SPECIES_SKORUPI",
+    "sprite_offset": 499,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_DRAPION",
+    "sprite_offset": 500,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_CROAGUNK",
+    "sprite_offset": 501,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_TOXICROAK",
+    "sprite_offset": 502,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_CARNIVINE",
+    "sprite_offset": 503,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_FINNEON",
+    "sprite_offset": 504,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_LUMINEON",
+    "sprite_offset": 505,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_MANTYKE",
+    "sprite_offset": 506,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_SNOVER",
+    "sprite_offset": 507,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_ABOMASNOW",
+    "sprite_offset": 508,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_WEAVILE",
+    "sprite_offset": 509,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_MAGNEZONE",
+    "sprite_offset": 510,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_LICKILICKY",
+    "sprite_offset": 511,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_RHYPERIOR",
+    "sprite_offset": 512,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_TANGROWTH",
+    "sprite_offset": 513,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_ELECTIVIRE",
+    "sprite_offset": 514,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_MAGMORTAR",
+    "sprite_offset": 515,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_TOGEKISS",
+    "sprite_offset": 516,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_YANMEGA",
+    "sprite_offset": 517,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_LEAFEON",
+    "sprite_offset": 518,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_GLACEON",
+    "sprite_offset": 519,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_GLISCOR",
+    "sprite_offset": 520,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_MAMOSWINE",
+    "sprite_offset": 521,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_PORYGON_Z",
+    "sprite_offset": 522,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_GALLADE",
+    "sprite_offset": 523,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_PROBOPASS",
+    "sprite_offset": 524,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_DUSKNOIR",
+    "sprite_offset": 525,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_FROSLASS",
+    "sprite_offset": 526,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_ROTOM",
+    "sprite_offset": 527,
+    "max_form": 5,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_UXIE",
+    "sprite_offset": 533,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_MESPRIT",
+    "sprite_offset": 534,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_AZELF",
+    "sprite_offset": 535,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_DIALGA",
+    "sprite_offset": 536,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_PALKIA",
+    "sprite_offset": 537,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_HEATRAN",
+    "sprite_offset": 538,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_REGIGIGAS",
+    "sprite_offset": 539,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_GIRATINA",
+    "sprite_offset": 540,
+    "max_form": 1,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_CRESSELIA",
+    "sprite_offset": 542,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_PHIONE",
+    "sprite_offset": 543,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_MANAPHY",
+    "sprite_offset": 544,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_DARKRAI",
+    "sprite_offset": 545,
+    "max_form": 0,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_SHAYMIN",
+    "sprite_offset": 546,
+    "max_form": 1,
+    "has_female_sprite": false
+  },
+  {
+    "species": "SPECIES_ARCEUS",
+    "sprite_offset": 548,
+    "max_form": 17,
+    "has_female_sprite": false
+  }
+]

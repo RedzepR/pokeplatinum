@@ -5,12 +5,12 @@
         "charge attack for\n",
         "slamming into the foe.\n",
         "It also damages the\n",
-        "user a little."
+        "user a little.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_NORMAL",
     "power": 90,
-    "accuracy": 85,
+    "accuracy": 95,
     "pp": 20,
     "effect": {
         "type": "BATTLE_EFFECT_RECOIL_QUARTER",

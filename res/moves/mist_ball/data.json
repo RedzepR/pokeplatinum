@@ -1,15 +1,13 @@
 {
     "name": "Mist Ball",
     "description": [
-        "A mistlike flurry of\n",
-        "down envelops and\n",
-        "damages the foe. It\n",
-        "may also lower the\n",
-        "target’s Sp. Atk."
+        "Hits the target. 50%\n",
+        "chance to lower Sp.\n",
+        "Atk.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_PSYCHIC",
-    "power": 70,
+    "power": 95,
     "accuracy": 100,
     "pp": 5,
     "effect": {

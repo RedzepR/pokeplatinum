@@ -3,9 +3,8 @@
     "description": [
         "A cloud of poisonous\n",
         "dust is scattered on\n",
-        "the foe.\n",
-        "It may poison the\n",
-        "target."
+        "the foe. It may poison\n",
+        "the target.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_POISON",

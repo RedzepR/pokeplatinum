@@ -5,7 +5,7 @@
         "from using its held\n",
         "item. Its Trainer is\n",
         "also prevented from\n",
-        "using items on it."
+        "using items on it.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_DARK",
@@ -20,8 +20,8 @@
     "priority": 0,
     "flags": [
         "MOVE_FLAG_CAN_PROTECT",
-        "MOVE_FLAG_CAN_MIRROR_MOVE",
-        "MOVE_FLAG_CAN_MAGIC_COAT"
+        "MOVE_FLAG_CAN_MAGIC_COAT",
+        "MOVE_FLAG_CAN_MIRROR_MOVE"
     ],
     "contest": {
         "effect": "CONTEST_EFFECT_SUPPRESS_VOLTAGE",

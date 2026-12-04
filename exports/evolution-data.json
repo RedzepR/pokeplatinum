@@ -1,0 +1,4792 @@
+{
+  "format_version": 1,
+  "instructions": {
+    "edit": "Edit each Pokémon evolutions array. Add rules for alternatives (OR), remove rules to disable routes, or use [] for no evolution. Keep species_id and species_key unchanged.",
+    "parameters": "Use null for methods without a parameter, an integer for level/Beauty, or an exact ITEM_, MOVE_, or SPECIES_ key. See evolution-reference.json.",
+    "limits": "Up to 7 rules per species. Rule order matters: the first matching rule for the current trigger wins.",
+    "items": "EVO_USE_ITEM means use from the bag, not hold or trade. EVO_TRADE_WITH_HELD_ITEM still requires trading. These are separate alternatives.",
+    "forms": "All 493 species are included, even those with no evolution. Ordinary forms and Mega forms share their species evolution table. Mega Evolution is a separate battle mechanic, not an evolution rule here.",
+    "apply": "Editing this export does not change the ROM. Return it for validation, import and rebuilding. New evolution methods require code changes."
+  },
+  "examples_not_applied": {
+    "rhydon_use_protector_OR_level_50": [
+      {
+        "method": "EVO_USE_ITEM",
+        "parameter": "ITEM_PROTECTOR",
+        "target": "SPECIES_RHYPERIOR"
+      },
+      {
+        "method": "EVO_LEVEL",
+        "parameter": 50,
+        "target": "SPECIES_RHYPERIOR"
+      }
+    ]
+  },
+  "pokemon": [
+    {
+      "species_id": 1,
+      "species_key": "SPECIES_BULBASAUR",
+      "name": "BULBASAUR",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 16,
+          "target": "SPECIES_IVYSAUR"
+        }
+      ]
+    },
+    {
+      "species_id": 2,
+      "species_key": "SPECIES_IVYSAUR",
+      "name": "IVYSAUR",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 32,
+          "target": "SPECIES_VENUSAUR"
+        }
+      ]
+    },
+    {
+      "species_id": 3,
+      "species_key": "SPECIES_VENUSAUR",
+      "name": "VENUSAUR",
+      "evolutions": []
+    },
+    {
+      "species_id": 4,
+      "species_key": "SPECIES_CHARMANDER",
+      "name": "CHARMANDER",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 16,
+          "target": "SPECIES_CHARMELEON"
+        }
+      ]
+    },
+    {
+      "species_id": 5,
+      "species_key": "SPECIES_CHARMELEON",
+      "name": "CHARMELEON",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 36,
+          "target": "SPECIES_CHARIZARD"
+        }
+      ]
+    },
+    {
+      "species_id": 6,
+      "species_key": "SPECIES_CHARIZARD",
+      "name": "CHARIZARD",
+      "evolutions": []
+    },
+    {
+      "species_id": 7,
+      "species_key": "SPECIES_SQUIRTLE",
+      "name": "SQUIRTLE",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 16,
+          "target": "SPECIES_WARTORTLE"
+        }
+      ]
+    },
+    {
+      "species_id": 8,
+      "species_key": "SPECIES_WARTORTLE",
+      "name": "WARTORTLE",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 36,
+          "target": "SPECIES_BLASTOISE"
+        }
+      ]
+    },
+    {
+      "species_id": 9,
+      "species_key": "SPECIES_BLASTOISE",
+      "name": "BLASTOISE",
+      "evolutions": []
+    },
+    {
+      "species_id": 10,
+      "species_key": "SPECIES_CATERPIE",
+      "name": "CATERPIE",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 7,
+          "target": "SPECIES_METAPOD"
+        }
+      ]
+    },
+    {
+      "species_id": 11,
+      "species_key": "SPECIES_METAPOD",
+      "name": "METAPOD",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 10,
+          "target": "SPECIES_BUTTERFREE"
+        }
+      ]
+    },
+    {
+      "species_id": 12,
+      "species_key": "SPECIES_BUTTERFREE",
+      "name": "BUTTERFREE",
+      "evolutions": []
+    },
+    {
+      "species_id": 13,
+      "species_key": "SPECIES_WEEDLE",
+      "name": "WEEDLE",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 7,
+          "target": "SPECIES_KAKUNA"
+        }
+      ]
+    },
+    {
+      "species_id": 14,
+      "species_key": "SPECIES_KAKUNA",
+      "name": "KAKUNA",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 10,
+          "target": "SPECIES_BEEDRILL"
+        }
+      ]
+    },
+    {
+      "species_id": 15,
+      "species_key": "SPECIES_BEEDRILL",
+      "name": "BEEDRILL",
+      "evolutions": []
+    },
+    {
+      "species_id": 16,
+      "species_key": "SPECIES_PIDGEY",
+      "name": "PIDGEY",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 18,
+          "target": "SPECIES_PIDGEOTTO"
+        }
+      ]
+    },
+    {
+      "species_id": 17,
+      "species_key": "SPECIES_PIDGEOTTO",
+      "name": "PIDGEOTTO",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 36,
+          "target": "SPECIES_PIDGEOT"
+        }
+      ]
+    },
+    {
+      "species_id": 18,
+      "species_key": "SPECIES_PIDGEOT",
+      "name": "PIDGEOT",
+      "evolutions": []
+    },
+    {
+      "species_id": 19,
+      "species_key": "SPECIES_RATTATA",
+      "name": "RATTATA",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 20,
+          "target": "SPECIES_RATICATE"
+        }
+      ]
+    },
+    {
+      "species_id": 20,
+      "species_key": "SPECIES_RATICATE",
+      "name": "RATICATE",
+      "evolutions": []
+    },
+    {
+      "species_id": 21,
+      "species_key": "SPECIES_SPEAROW",
+      "name": "SPEAROW",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 20,
+          "target": "SPECIES_FEAROW"
+        }
+      ]
+    },
+    {
+      "species_id": 22,
+      "species_key": "SPECIES_FEAROW",
+      "name": "FEAROW",
+      "evolutions": []
+    },
+    {
+      "species_id": 23,
+      "species_key": "SPECIES_EKANS",
+      "name": "EKANS",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 22,
+          "target": "SPECIES_ARBOK"
+        }
+      ]
+    },
+    {
+      "species_id": 24,
+      "species_key": "SPECIES_ARBOK",
+      "name": "ARBOK",
+      "evolutions": []
+    },
+    {
+      "species_id": 25,
+      "species_key": "SPECIES_PIKACHU",
+      "name": "PIKACHU",
+      "evolutions": [
+        {
+          "method": "EVO_USE_ITEM",
+          "parameter": "ITEM_THUNDERSTONE",
+          "target": "SPECIES_RAICHU"
+        }
+      ]
+    },
+    {
+      "species_id": 26,
+      "species_key": "SPECIES_RAICHU",
+      "name": "RAICHU",
+      "evolutions": []
+    },
+    {
+      "species_id": 27,
+      "species_key": "SPECIES_SANDSHREW",
+      "name": "SANDSHREW",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 22,
+          "target": "SPECIES_SANDSLASH"
+        }
+      ]
+    },
+    {
+      "species_id": 28,
+      "species_key": "SPECIES_SANDSLASH",
+      "name": "SANDSLASH",
+      "evolutions": []
+    },
+    {
+      "species_id": 29,
+      "species_key": "SPECIES_NIDORAN_F",
+      "name": "NIDORAN♀",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 16,
+          "target": "SPECIES_NIDORINA"
+        }
+      ]
+    },
+    {
+      "species_id": 30,
+      "species_key": "SPECIES_NIDORINA",
+      "name": "NIDORINA",
+      "evolutions": [
+        {
+          "method": "EVO_USE_ITEM",
+          "parameter": "ITEM_MOON_STONE",
+          "target": "SPECIES_NIDOQUEEN"
+        },
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "34",
+          "target": "SPECIES_NIDOQUEEN"
+        }
+      ]
+    },
+    {
+      "species_id": 31,
+      "species_key": "SPECIES_NIDOQUEEN",
+      "name": "NIDOQUEEN",
+      "evolutions": []
+    },
+    {
+      "species_id": 32,
+      "species_key": "SPECIES_NIDORAN_M",
+      "name": "NIDORAN♂",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 16,
+          "target": "SPECIES_NIDORINO"
+        }
+      ]
+    },
+    {
+      "species_id": 33,
+      "species_key": "SPECIES_NIDORINO",
+      "name": "NIDORINO",
+      "evolutions": [
+        {
+          "method": "EVO_USE_ITEM",
+          "parameter": "ITEM_MOON_STONE",
+          "target": "SPECIES_NIDOKING"
+        },
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "34",
+          "target": "SPECIES_NIDOKING"
+        }
+      ]
+    },
+    {
+      "species_id": 34,
+      "species_key": "SPECIES_NIDOKING",
+      "name": "NIDOKING",
+      "evolutions": []
+    },
+    {
+      "species_id": 35,
+      "species_key": "SPECIES_CLEFAIRY",
+      "name": "CLEFAIRY",
+      "evolutions": [
+        {
+          "method": "EVO_USE_ITEM",
+          "parameter": "ITEM_MOON_STONE",
+          "target": "SPECIES_CLEFABLE"
+        },
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "28",
+          "target": "SPECIES_CLEFABLE"
+        }
+      ]
+    },
+    {
+      "species_id": 36,
+      "species_key": "SPECIES_CLEFABLE",
+      "name": "CLEFABLE",
+      "evolutions": []
+    },
+    {
+      "species_id": 37,
+      "species_key": "SPECIES_VULPIX",
+      "name": "VULPIX",
+      "evolutions": [
+        {
+          "method": "EVO_USE_ITEM",
+          "parameter": "ITEM_FIRE_STONE",
+          "target": "SPECIES_NINETALES"
+        },
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "32",
+          "target": "SPECIES_NINETALES"
+        }
+      ]
+    },
+    {
+      "species_id": 38,
+      "species_key": "SPECIES_NINETALES",
+      "name": "NINETALES",
+      "evolutions": []
+    },
+    {
+      "species_id": 39,
+      "species_key": "SPECIES_JIGGLYPUFF",
+      "name": "JIGGLYPUFF",
+      "evolutions": [
+        {
+          "method": "EVO_USE_ITEM",
+          "parameter": "ITEM_MOON_STONE",
+          "target": "SPECIES_WIGGLYTUFF"
+        },
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "26",
+          "target": "SPECIES_WIGGLYTUFF"
+        }
+      ]
+    },
+    {
+      "species_id": 40,
+      "species_key": "SPECIES_WIGGLYTUFF",
+      "name": "WIGGLYTUFF",
+      "evolutions": []
+    },
+    {
+      "species_id": 41,
+      "species_key": "SPECIES_ZUBAT",
+      "name": "ZUBAT",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 22,
+          "target": "SPECIES_GOLBAT"
+        }
+      ]
+    },
+    {
+      "species_id": 42,
+      "species_key": "SPECIES_GOLBAT",
+      "name": "GOLBAT",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL_HAPPINESS",
+          "parameter": null,
+          "target": "SPECIES_CROBAT"
+        },
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "35",
+          "target": "SPECIES_CROBAT"
+        }
+      ]
+    },
+    {
+      "species_id": 43,
+      "species_key": "SPECIES_ODDISH",
+      "name": "ODDISH",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 21,
+          "target": "SPECIES_GLOOM"
+        }
+      ]
+    },
+    {
+      "species_id": 44,
+      "species_key": "SPECIES_GLOOM",
+      "name": "GLOOM",
+      "evolutions": [
+        {
+          "method": "EVO_USE_ITEM",
+          "parameter": "ITEM_LEAF_STONE",
+          "target": "SPECIES_VILEPLUME"
+        },
+        {
+          "method": "EVO_USE_ITEM",
+          "parameter": "ITEM_SUN_STONE",
+          "target": "SPECIES_BELLOSSOM"
+        },
+        {
+          "method": "EVO_LEVEL_PID_LOW",
+          "parameter": "30",
+          "target": "SPECIES_VILEPLUME"
+        },
+        {
+          "method": "EVO_LEVEL_PID_HIGH",
+          "parameter": "30",
+          "target": "SPECIES_BELLOSSOM"
+        }
+      ]
+    },
+    {
+      "species_id": 45,
+      "species_key": "SPECIES_VILEPLUME",
+      "name": "VILEPLUME",
+      "evolutions": []
+    },
+    {
+      "species_id": 46,
+      "species_key": "SPECIES_PARAS",
+      "name": "PARAS",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 24,
+          "target": "SPECIES_PARASECT"
+        }
+      ]
+    },
+    {
+      "species_id": 47,
+      "species_key": "SPECIES_PARASECT",
+      "name": "PARASECT",
+      "evolutions": []
+    },
+    {
+      "species_id": 48,
+      "species_key": "SPECIES_VENONAT",
+      "name": "VENONAT",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 27,
+          "target": "SPECIES_VENOMOTH"
+        }
+      ]
+    },
+    {
+      "species_id": 49,
+      "species_key": "SPECIES_VENOMOTH",
+      "name": "VENOMOTH",
+      "evolutions": []
+    },
+    {
+      "species_id": 50,
+      "species_key": "SPECIES_DIGLETT",
+      "name": "DIGLETT",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 26,
+          "target": "SPECIES_DUGTRIO"
+        }
+      ]
+    },
+    {
+      "species_id": 51,
+      "species_key": "SPECIES_DUGTRIO",
+      "name": "DUGTRIO",
+      "evolutions": []
+    },
+    {
+      "species_id": 52,
+      "species_key": "SPECIES_MEOWTH",
+      "name": "MEOWTH",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 28,
+          "target": "SPECIES_PERSIAN"
+        }
+      ]
+    },
+    {
+      "species_id": 53,
+      "species_key": "SPECIES_PERSIAN",
+      "name": "PERSIAN",
+      "evolutions": []
+    },
+    {
+      "species_id": 54,
+      "species_key": "SPECIES_PSYDUCK",
+      "name": "PSYDUCK",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 25,
+          "target": "SPECIES_GOLDUCK"
+        }
+      ]
+    },
+    {
+      "species_id": 55,
+      "species_key": "SPECIES_GOLDUCK",
+      "name": "GOLDUCK",
+      "evolutions": []
+    },
+    {
+      "species_id": 56,
+      "species_key": "SPECIES_MANKEY",
+      "name": "MANKEY",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 30,
+          "target": "SPECIES_PRIMEAPE"
+        }
+      ]
+    },
+    {
+      "species_id": 57,
+      "species_key": "SPECIES_PRIMEAPE",
+      "name": "PRIMEAPE",
+      "evolutions": []
+    },
+    {
+      "species_id": 58,
+      "species_key": "SPECIES_GROWLITHE",
+      "name": "GROWLITHE",
+      "evolutions": [
+        {
+          "method": "EVO_USE_ITEM",
+          "parameter": "ITEM_FIRE_STONE",
+          "target": "SPECIES_ARCANINE"
+        },
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "38",
+          "target": "SPECIES_ARCANINE"
+        }
+      ]
+    },
+    {
+      "species_id": 59,
+      "species_key": "SPECIES_ARCANINE",
+      "name": "ARCANINE",
+      "evolutions": []
+    },
+    {
+      "species_id": 60,
+      "species_key": "SPECIES_POLIWAG",
+      "name": "POLIWAG",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 21,
+          "target": "SPECIES_POLIWHIRL"
+        }
+      ]
+    },
+    {
+      "species_id": 61,
+      "species_key": "SPECIES_POLIWHIRL",
+      "name": "POLIWHIRL",
+      "evolutions": [
+        {
+          "method": "EVO_USE_ITEM",
+          "parameter": "ITEM_WATER_STONE",
+          "target": "SPECIES_POLIWRATH"
+        },
+        {
+          "method": "EVO_LEVEL_WITH_HELD_ITEM_DAY",
+          "parameter": "ITEM_KINGS_ROCK",
+          "target": "SPECIES_POLITOED"
+        },       
+        {
+          "method": "EVO_LEVEL_WITH_HELD_ITEM_NIGHT",
+          "parameter": "ITEM_KINGS_ROCK",
+          "target": "SPECIES_POLITOED"
+        },
+        {
+          "method": "EVO_LEVEL_PID_LOW",
+          "parameter": "34",
+          "target": "SPECIES_POLIWRATH"
+        },
+        {
+          "method": "EVO_LEVEL_PID_HIGH",
+          "parameter": "34",
+          "target": "SPECIES_POLITOED"
+        }
+
+      ]
+    },
+    {
+      "species_id": 62,
+      "species_key": "SPECIES_POLIWRATH",
+      "name": "POLIWRATH",
+      "evolutions": []
+    },
+    {
+      "species_id": 63,
+      "species_key": "SPECIES_ABRA",
+      "name": "ABRA",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 16,
+          "target": "SPECIES_KADABRA"
+        }
+      ]
+    },
+    {
+      "species_id": 64,
+      "species_key": "SPECIES_KADABRA",
+      "name": "KADABRA",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 34,
+          "target": "SPECIES_ALAKAZAM"
+        }
+      ]
+    },
+    {
+      "species_id": 65,
+      "species_key": "SPECIES_ALAKAZAM",
+      "name": "ALAKAZAM",
+      "evolutions": []
+    },
+    {
+      "species_id": 66,
+      "species_key": "SPECIES_MACHOP",
+      "name": "MACHOP",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 24,
+          "target": "SPECIES_MACHOKE"
+        }
+      ]
+    },
+    {
+      "species_id": 67,
+      "species_key": "SPECIES_MACHOKE",
+      "name": "MACHOKE",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 34,
+          "target": "SPECIES_MACHAMP"
+        }
+      ]
+    },
+    {
+      "species_id": 68,
+      "species_key": "SPECIES_MACHAMP",
+      "name": "MACHAMP",
+      "evolutions": []
+    },
+    {
+      "species_id": 69,
+      "species_key": "SPECIES_BELLSPROUT",
+      "name": "BELLSPROUT",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 21,
+          "target": "SPECIES_WEEPINBELL"
+        }
+      ]
+    },
+    {
+      "species_id": 70,
+      "species_key": "SPECIES_WEEPINBELL",
+      "name": "WEEPINBELL",
+      "evolutions": [
+        {
+          "method": "EVO_USE_ITEM",
+          "parameter": "ITEM_LEAF_STONE",
+          "target": "SPECIES_VICTREEBEL"
+        },
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "32",
+          "target": "SPECIES_VICTREEBEL"
+        },
+      ]
+    },
+    {
+      "species_id": 71,
+      "species_key": "SPECIES_VICTREEBEL",
+      "name": "VICTREEBEL",
+      "evolutions": []
+    },
+    {
+      "species_id": 72,
+      "species_key": "SPECIES_TENTACOOL",
+      "name": "TENTACOOL",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 28,
+          "target": "SPECIES_TENTACRUEL"
+        }
+      ]
+    },
+    {
+      "species_id": 73,
+      "species_key": "SPECIES_TENTACRUEL",
+      "name": "TENTACRUEL",
+      "evolutions": []
+    },
+    {
+      "species_id": 74,
+      "species_key": "SPECIES_GEODUDE",
+      "name": "GEODUDE",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 25,
+          "target": "SPECIES_GRAVELER"
+        }
+      ]
+    },
+    {
+      "species_id": 75,
+      "species_key": "SPECIES_GRAVELER",
+      "name": "GRAVELER",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 34,
+          "target": "SPECIES_GOLEM"
+        }
+      ]
+    },
+    {
+      "species_id": 76,
+      "species_key": "SPECIES_GOLEM",
+      "name": "GOLEM",
+      "evolutions": []
+    },
+    {
+      "species_id": 77,
+      "species_key": "SPECIES_PONYTA",
+      "name": "PONYTA",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 28,
+          "target": "SPECIES_RAPIDASH"
+        }
+      ]
+    },
+    {
+      "species_id": 78,
+      "species_key": "SPECIES_RAPIDASH",
+      "name": "RAPIDASH",
+      "evolutions": []
+    },
+    {
+      "species_id": 79,
+      "species_key": "SPECIES_SLOWPOKE",
+      "name": "SLOWPOKE",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 37,
+          "target": "SPECIES_SLOWBRO"
+        },
+        {
+          "method": "EVO_LEVEL_WITH_HELD_ITEM_DAY",
+          "parameter": "ITEM_KINGS_ROCK",
+          "target": "SPECIES_SLOWKING"
+        },
+                {
+          "method": "EVO_LEVEL_WITH_HELD_ITEM_NIGHT",
+          "parameter": "ITEM_KINGS_ROCK",
+          "target": "SPECIES_SLOWKING"
+        },
+                {
+          "method": "EVO_LEVEL_PID_HIGH",
+          "parameter": "37",
+          "target": "SPECIES_SLOWKING"
+        }
+
+      ]
+    },
+    {
+      "species_id": 80,
+      "species_key": "SPECIES_SLOWBRO",
+      "name": "SLOWBRO",
+      "evolutions": []
+    },
+    {
+      "species_id": 81,
+      "species_key": "SPECIES_MAGNEMITE",
+      "name": "MAGNEMITE",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 25,
+          "target": "SPECIES_MAGNETON"
+        }
+      ]
+    },
+    {
+      "species_id": 82,
+      "species_key": "SPECIES_MAGNETON",
+      "name": "MAGNETON",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL_MAGNETIC_FIELD",
+          "parameter": null,
+          "target": "SPECIES_MAGNEZONE"
+        },
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 36,
+          "target": "SPECIES_MAGNEZONE"
+        }
+      ]
+    },
+    {
+      "species_id": 83,
+      "species_key": "SPECIES_FARFETCHD",
+      "name": "FARFETCH’D",
+      "evolutions": []
+    },
+    {
+      "species_id": 84,
+      "species_key": "SPECIES_DODUO",
+      "name": "DODUO",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 27,
+          "target": "SPECIES_DODRIO"
+        }
+      ]
+    },
+    {
+      "species_id": 85,
+      "species_key": "SPECIES_DODRIO",
+      "name": "DODRIO",
+      "evolutions": []
+    },
+    {
+      "species_id": 86,
+      "species_key": "SPECIES_SEEL",
+      "name": "SEEL",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 24,
+          "target": "SPECIES_DEWGONG"
+        }
+      ]
+    },
+    {
+      "species_id": 87,
+      "species_key": "SPECIES_DEWGONG",
+      "name": "DEWGONG",
+      "evolutions": []
+    },
+    {
+      "species_id": 88,
+      "species_key": "SPECIES_GRIMER",
+      "name": "GRIMER",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 28,
+          "target": "SPECIES_MUK"
+        }
+      ]
+    },
+    {
+      "species_id": 89,
+      "species_key": "SPECIES_MUK",
+      "name": "MUK",
+      "evolutions": []
+    },
+    {
+      "species_id": 90,
+      "species_key": "SPECIES_SHELLDER",
+      "name": "SHELLDER",
+      "evolutions": [
+        {
+          "method": "EVO_USE_ITEM",
+          "parameter": "ITEM_WATER_STONE",
+          "target": "SPECIES_CLOYSTER"
+        },
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "30",
+          "target": "SPECIES_CLOYSTER"
+        }
+      ]
+    },
+    {
+      "species_id": 91,
+      "species_key": "SPECIES_CLOYSTER",
+      "name": "CLOYSTER",
+      "evolutions": []
+    },
+    {
+      "species_id": 92,
+      "species_key": "SPECIES_GASTLY",
+      "name": "GASTLY",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 25,
+          "target": "SPECIES_HAUNTER"
+        }
+      ]
+    },
+    {
+      "species_id": 93,
+      "species_key": "SPECIES_HAUNTER",
+      "name": "HAUNTER",
+      "evolutions": [
+        {
+          "method": "EVO_TRADE",
+          "parameter": null,
+          "target": "SPECIES_GENGAR"
+        },
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "38",
+          "target": "SPECIES_GENGAR"
+        }
+      ]
+    },
+    {
+      "species_id": 94,
+      "species_key": "SPECIES_GENGAR",
+      "name": "GENGAR",
+      "evolutions": []
+    },
+    {
+      "species_id": 95,
+      "species_key": "SPECIES_ONIX",
+      "name": "ONIX",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL_WITH_HELD_ITEM_DAY",
+          "parameter": "ITEM_METAL_COAT",
+          "target": "SPECIES_STEELIX"
+        },
+                {
+          "method": "EVO_LEVEL_WITH_HELD_ITEM_NIGHT",
+          "parameter": "ITEM_METAL_COAT",
+          "target": "SPECIES_STEELIX"
+        },
+                {
+          "method": "EVO_LEVEL",
+          "parameter": "35",
+          "target": "SPECIES_STEELIX"
+        }
+      ]
+    },
+    {
+      "species_id": 96,
+      "species_key": "SPECIES_DROWZEE",
+      "name": "DROWZEE",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 26,
+          "target": "SPECIES_HYPNO"
+        }
+      ]
+    },
+    {
+      "species_id": 97,
+      "species_key": "SPECIES_HYPNO",
+      "name": "HYPNO",
+      "evolutions": []
+    },
+    {
+      "species_id": 98,
+      "species_key": "SPECIES_KRABBY",
+      "name": "KRABBY",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 28,
+          "target": "SPECIES_KINGLER"
+        }
+      ]
+    },
+    {
+      "species_id": 99,
+      "species_key": "SPECIES_KINGLER",
+      "name": "KINGLER",
+      "evolutions": []
+    },
+    {
+      "species_id": 100,
+      "species_key": "SPECIES_VOLTORB",
+      "name": "VOLTORB",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 28,
+          "target": "SPECIES_ELECTRODE"
+        }
+      ]
+    },
+    {
+      "species_id": 101,
+      "species_key": "SPECIES_ELECTRODE",
+      "name": "ELECTRODE",
+      "evolutions": []
+    },
+    {
+      "species_id": 102,
+      "species_key": "SPECIES_EXEGGCUTE",
+      "name": "EXEGGCUTE",
+      "evolutions": [
+        {
+          "method": "EVO_USE_ITEM",
+          "parameter": "ITEM_LEAF_STONE",
+          "target": "SPECIES_EXEGGUTOR"
+        },
+                {
+          "method": "EVO_LEVEL",
+          "parameter": "32",
+          "target": "SPECIES_EXEGGUTOR"
+        }
+      ]
+    },
+    {
+      "species_id": 103,
+      "species_key": "SPECIES_EXEGGUTOR",
+      "name": "EXEGGUTOR",
+      "evolutions": []
+    },
+    {
+      "species_id": 104,
+      "species_key": "SPECIES_CUBONE",
+      "name": "CUBONE",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 28,
+          "target": "SPECIES_MAROWAK"
+        }
+      ]
+    },
+    {
+      "species_id": 105,
+      "species_key": "SPECIES_MAROWAK",
+      "name": "MAROWAK",
+      "evolutions": []
+    },
+    {
+      "species_id": 106,
+      "species_key": "SPECIES_HITMONLEE",
+      "name": "HITMONLEE",
+      "evolutions": []
+    },
+    {
+      "species_id": 107,
+      "species_key": "SPECIES_HITMONCHAN",
+      "name": "HITMONCHAN",
+      "evolutions": []
+    },
+    {
+      "species_id": 108,
+      "species_key": "SPECIES_LICKITUNG",
+      "name": "LICKITUNG",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL_KNOW_MOVE",
+          "parameter": "MOVE_ROLLOUT",
+          "target": "SPECIES_LICKILICKY"
+        },
+                {
+          "method": "EVO_LEVEL",
+          "parameter": "35",
+          "target": "SPECIES_LICKILICKY"
+        }
+      ]
+    },
+    {
+      "species_id": 109,
+      "species_key": "SPECIES_KOFFING",
+      "name": "KOFFING",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 28,
+          "target": "SPECIES_WEEZING"
+        }
+      ]
+    },
+    {
+      "species_id": 110,
+      "species_key": "SPECIES_WEEZING",
+      "name": "WEEZING",
+      "evolutions": []
+    },
+    {
+      "species_id": 111,
+      "species_key": "SPECIES_RHYHORN",
+      "name": "RHYHORN",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 30,
+          "target": "SPECIES_RHYDON"
+        }
+      ]
+    },
+    {
+      "species_id": 112,
+      "species_key": "SPECIES_RHYDON",
+      "name": "RHYDON",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL_WITH_HELD_ITEM_DAY",
+          "parameter": "ITEM_PROTECTOR",
+          "target": "SPECIES_RHYPERIOR"
+        },
+                {
+          "method": "EVO_LEVEL_HAPPINESS_NIGHT",
+          "parameter": "ITEM_PROTECTOR",
+          "target": "SPECIES_RHYPERIOR"
+        },
+                {
+          "method": "EVO_LEVEL",
+          "parameter": "42",
+          "target": "SPECIES_RHYPERIOR"
+        }
+      ]
+    },
+    {
+      "species_id": 113,
+      "species_key": "SPECIES_CHANSEY",
+      "name": "CHANSEY",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL_HAPPINESS",
+          "parameter": null,
+          "target": "SPECIES_BLISSEY"
+        },
+                {
+          "method": "EVO_LEVEL",
+          "parameter": 40,
+          "target": "SPECIES_BLISSEY"
+        }
+      ]
+    },
+    {
+      "species_id": 114,
+      "species_key": "SPECIES_TANGELA",
+      "name": "TANGELA",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL_KNOW_MOVE",
+          "parameter": "MOVE_ANCIENT_POWER",
+          "target": "SPECIES_TANGROWTH"
+        },
+                {
+          "method": "EVO_LEVEL",
+          "parameter": "37",
+          "target": "SPECIES_TANGROWTH"
+        }
+      ]
+    },
+    {
+      "species_id": 115,
+      "species_key": "SPECIES_KANGASKHAN",
+      "name": "KANGASKHAN",
+      "evolutions": []
+    },
+    {
+      "species_id": 116,
+      "species_key": "SPECIES_HORSEA",
+      "name": "HORSEA",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 24,
+          "target": "SPECIES_SEADRA"
+        }
+      ]
+    },
+    {
+      "species_id": 117,
+      "species_key": "SPECIES_SEADRA",
+      "name": "SEADRA",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL_WITH_HELD_ITEM_DAY",
+          "parameter": "ITEM_DRAGON_SCALE",
+          "target": "SPECIES_KINGDRA"
+        },
+                {
+          "method": "EVO_LEVEL_WITH_HELD_ITEM_NIGHT",
+          "parameter": "ITEM_DRAGON_SCALE",
+          "target": "SPECIES_KINGDRA"
+        },
+                {
+          "method": "EVO_LEVEL",
+          "parameter": "42",
+          "target": "SPECIES_KINGDRA"
+        },
+      ]
+    },
+    {
+      "species_id": 118,
+      "species_key": "SPECIES_GOLDEEN",
+      "name": "GOLDEEN",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 20,
+          "target": "SPECIES_SEAKING"
+        }
+      ]
+    },
+    {
+      "species_id": 119,
+      "species_key": "SPECIES_SEAKING",
+      "name": "SEAKING",
+      "evolutions": []
+    },
+    {
+      "species_id": 120,
+      "species_key": "SPECIES_STARYU",
+      "name": "STARYU",
+      "evolutions": [
+        {
+          "method": "EVO_USE_ITEM",
+          "parameter": "ITEM_WATER_STONE",
+          "target": "SPECIES_STARMIE"
+        },
+                {
+          "method": "EVO_LEVEL",
+          "parameter": "32",
+          "target": "SPECIES_STARMIE"
+        },
+      ]
+    },
+    {
+      "species_id": 121,
+      "species_key": "SPECIES_STARMIE",
+      "name": "STARMIE",
+      "evolutions": []
+    },
+    {
+      "species_id": 122,
+      "species_key": "SPECIES_MR_MIME",
+      "name": "MR. MIME",
+      "evolutions": []
+    },
+    {
+      "species_id": 123,
+      "species_key": "SPECIES_SCYTHER",
+      "name": "SCYTHER",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL_WITH_HELD_ITEM_DAY",
+          "parameter": "ITEM_METAL_COAT",
+          "target": "SPECIES_SCIZOR"
+        },
+                {
+          "method": "EVO_LEVEL_WITH_HELD_ITEM_NIGHT",
+          "parameter": "ITEM_METAL_COAT",
+          "target": "SPECIES_SCIZOR"
+        },
+                {
+          "method": "EVO_LEVEL",
+          "parameter": "38",
+          "target": "SPECIES_SCIZOR"
+        }
+      ]
+    },
+    {
+      "species_id": 124,
+      "species_key": "SPECIES_JYNX",
+      "name": "JYNX",
+      "evolutions": []
+    },
+    {
+      "species_id": 125,
+      "species_key": "SPECIES_ELECTABUZZ",
+      "name": "ELECTABUZZ",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL_WITH_HELD_ITEM_DAY",
+          "parameter": "ITEM_ELECTIRIZER",
+          "target": "SPECIES_ELECTIVIRE"
+        },
+                {
+          "method": "EVO_LEVEL_WITH_HELD_ITEM_NIGHT",
+          "parameter": "ITEM_ELECTIRIZER",
+          "target": "SPECIES_ELECTIVIRE"
+        },
+                {
+          "method": "EVO_LEVEL",
+          "parameter": "40",
+          "target": "SPECIES_ELECTIVIRE"
+        }
+      ]
+    },
+    {
+      "species_id": 126,
+      "species_key": "SPECIES_MAGMAR",
+      "name": "MAGMAR",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL_WITH_HELD_ITEM_DAY",
+          "parameter": "ITEM_MAGMARIZER",
+          "target": "SPECIES_MAGMORTAR"
+        },
+                {
+          "method": "EVO_LEVEL_WITH_HELD_ITEM_NIGHT",
+          "parameter": "ITEM_MAGMARIZER",
+          "target": "SPECIES_MAGMORTAR"
+        },
+                {
+          "method": "EVO_LEVEL",
+          "parameter": "40",
+          "target": "SPECIES_MAGMORTAR"
+        }
+      ]
+    },
+    {
+      "species_id": 127,
+      "species_key": "SPECIES_PINSIR",
+      "name": "PINSIR",
+      "evolutions": []
+    },
+    {
+      "species_id": 128,
+      "species_key": "SPECIES_TAUROS",
+      "name": "TAUROS",
+      "evolutions": []
+    },
+    {
+      "species_id": 129,
+      "species_key": "SPECIES_MAGIKARP",
+      "name": "MAGIKARP",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 20,
+          "target": "SPECIES_GYARADOS"
+        }
+      ]
+    },
+    {
+      "species_id": 130,
+      "species_key": "SPECIES_GYARADOS",
+      "name": "GYARADOS",
+      "evolutions": []
+    },
+    {
+      "species_id": 131,
+      "species_key": "SPECIES_LAPRAS",
+      "name": "LAPRAS",
+      "evolutions": []
+    },
+    {
+      "species_id": 132,
+      "species_key": "SPECIES_DITTO",
+      "name": "DITTO",
+      "evolutions": []
+    },
+    {
+      "species_id": 133,
+      "species_key": "SPECIES_EEVEE",
+      "name": "EEVEE",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL_MOSS_ROCK",
+          "parameter": null,
+          "target": "SPECIES_LEAFEON"
+        },
+        {
+          "method": "EVO_LEVEL_ICE_ROCK",
+          "parameter": null,
+          "target": "SPECIES_GLACEON"
+        },
+        {
+          "method": "EVO_USE_ITEM",
+          "parameter": "ITEM_THUNDERSTONE",
+          "target": "SPECIES_JOLTEON"
+        },
+        {
+          "method": "EVO_USE_ITEM",
+          "parameter": "ITEM_WATER_STONE",
+          "target": "SPECIES_VAPOREON"
+        },
+        {
+          "method": "EVO_USE_ITEM",
+          "parameter": "ITEM_FIRE_STONE",
+          "target": "SPECIES_FLAREON"
+        },
+        {
+          "method": "EVO_USE_ITEM",
+          "parameter": "ITEM_SUN_STONE",
+          "target": "SPECIES_ESPEON"
+        },
+        {
+          "method": "EVO_USE_ITEM",
+          "parameter": "ITEM_MOON_STONE",
+          "target": "SPECIES_UMBREON"
+        }
+      ]
+    },
+    {
+      "species_id": 134,
+      "species_key": "SPECIES_VAPOREON",
+      "name": "VAPOREON",
+      "evolutions": []
+    },
+    {
+      "species_id": 135,
+      "species_key": "SPECIES_JOLTEON",
+      "name": "JOLTEON",
+      "evolutions": []
+    },
+    {
+      "species_id": 136,
+      "species_key": "SPECIES_FLAREON",
+      "name": "FLAREON",
+      "evolutions": []
+    },
+    {
+      "species_id": 137,
+      "species_key": "SPECIES_PORYGON",
+      "name": "PORYGON",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL_WITH_HELD_ITEM_DAY",
+          "parameter": "ITEM_UPGRADE",
+          "target": "SPECIES_PORYGON2"
+        },
+                {
+          "method": "EVO_LEVEL_WITH_HELD_ITEM_NIGHT",
+          "parameter": "ITEM_UPGRADE",
+          "target": "SPECIES_PORYGON2"
+        },
+                {
+          "method": "EVO_LEVEL",
+          "parameter": "30",
+          "target": "SPECIES_PORYGON2"
+        }
+      ]
+    },
+    {
+      "species_id": 138,
+      "species_key": "SPECIES_OMANYTE",
+      "name": "OMANYTE",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 30,
+          "target": "SPECIES_OMASTAR"
+        }
+      ]
+    },
+    {
+      "species_id": 139,
+      "species_key": "SPECIES_OMASTAR",
+      "name": "OMASTAR",
+      "evolutions": []
+    },
+    {
+      "species_id": 140,
+      "species_key": "SPECIES_KABUTO",
+      "name": "KABUTO",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 30,
+          "target": "SPECIES_KABUTOPS"
+        }
+      ]
+    },
+    {
+      "species_id": 141,
+      "species_key": "SPECIES_KABUTOPS",
+      "name": "KABUTOPS",
+      "evolutions": []
+    },
+    {
+      "species_id": 142,
+      "species_key": "SPECIES_AERODACTYL",
+      "name": "AERODACTYL",
+      "evolutions": []
+    },
+    {
+      "species_id": 143,
+      "species_key": "SPECIES_SNORLAX",
+      "name": "SNORLAX",
+      "evolutions": []
+    },
+    {
+      "species_id": 144,
+      "species_key": "SPECIES_ARTICUNO",
+      "name": "ARTICUNO",
+      "evolutions": []
+    },
+    {
+      "species_id": 145,
+      "species_key": "SPECIES_ZAPDOS",
+      "name": "ZAPDOS",
+      "evolutions": []
+    },
+    {
+      "species_id": 146,
+      "species_key": "SPECIES_MOLTRES",
+      "name": "MOLTRES",
+      "evolutions": []
+    },
+    {
+      "species_id": 147,
+      "species_key": "SPECIES_DRATINI",
+      "name": "DRATINI",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 24,
+          "target": "SPECIES_DRAGONAIR"
+        }
+      ]
+    },
+    {
+      "species_id": 148,
+      "species_key": "SPECIES_DRAGONAIR",
+      "name": "DRAGONAIR",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 50,
+          "target": "SPECIES_DRAGONITE"
+        }
+      ]
+    },
+    {
+      "species_id": 149,
+      "species_key": "SPECIES_DRAGONITE",
+      "name": "DRAGONITE",
+      "evolutions": []
+    },
+    {
+      "species_id": 150,
+      "species_key": "SPECIES_MEWTWO",
+      "name": "MEWTWO",
+      "evolutions": []
+    },
+    {
+      "species_id": 151,
+      "species_key": "SPECIES_MEW",
+      "name": "MEW",
+      "evolutions": []
+    },
+    {
+      "species_id": 152,
+      "species_key": "SPECIES_CHIKORITA",
+      "name": "CHIKORITA",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 16,
+          "target": "SPECIES_BAYLEEF"
+        }
+      ]
+    },
+    {
+      "species_id": 153,
+      "species_key": "SPECIES_BAYLEEF",
+      "name": "BAYLEEF",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 32,
+          "target": "SPECIES_MEGANIUM"
+        }
+      ]
+    },
+    {
+      "species_id": 154,
+      "species_key": "SPECIES_MEGANIUM",
+      "name": "MEGANIUM",
+      "evolutions": []
+    },
+    {
+      "species_id": 155,
+      "species_key": "SPECIES_CYNDAQUIL",
+      "name": "CYNDAQUIL",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 14,
+          "target": "SPECIES_QUILAVA"
+        }
+      ]
+    },
+    {
+      "species_id": 156,
+      "species_key": "SPECIES_QUILAVA",
+      "name": "QUILAVA",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 36,
+          "target": "SPECIES_TYPHLOSION"
+        }
+      ]
+    },
+    {
+      "species_id": 157,
+      "species_key": "SPECIES_TYPHLOSION",
+      "name": "TYPHLOSION",
+      "evolutions": []
+    },
+    {
+      "species_id": 158,
+      "species_key": "SPECIES_TOTODILE",
+      "name": "TOTODILE",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 18,
+          "target": "SPECIES_CROCONAW"
+        }
+      ]
+    },
+    {
+      "species_id": 159,
+      "species_key": "SPECIES_CROCONAW",
+      "name": "CROCONAW",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 30,
+          "target": "SPECIES_FERALIGATR"
+        }
+      ]
+    },
+    {
+      "species_id": 160,
+      "species_key": "SPECIES_FERALIGATR",
+      "name": "FERALIGATR",
+      "evolutions": []
+    },
+    {
+      "species_id": 161,
+      "species_key": "SPECIES_SENTRET",
+      "name": "SENTRET",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 15,
+          "target": "SPECIES_FURRET"
+        }
+      ]
+    },
+    {
+      "species_id": 162,
+      "species_key": "SPECIES_FURRET",
+      "name": "FURRET",
+      "evolutions": []
+    },
+    {
+      "species_id": 163,
+      "species_key": "SPECIES_HOOTHOOT",
+      "name": "HOOTHOOT",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 20,
+          "target": "SPECIES_NOCTOWL"
+        }
+      ]
+    },
+    {
+      "species_id": 164,
+      "species_key": "SPECIES_NOCTOWL",
+      "name": "NOCTOWL",
+      "evolutions": []
+    },
+    {
+      "species_id": 165,
+      "species_key": "SPECIES_LEDYBA",
+      "name": "LEDYBA",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 14,
+          "target": "SPECIES_LEDIAN"
+        }
+      ]
+    },
+    {
+      "species_id": 166,
+      "species_key": "SPECIES_LEDIAN",
+      "name": "LEDIAN",
+      "evolutions": []
+    },
+    {
+      "species_id": 167,
+      "species_key": "SPECIES_SPINARAK",
+      "name": "SPINARAK",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 22,
+          "target": "SPECIES_ARIADOS"
+        }
+      ]
+    },
+    {
+      "species_id": 168,
+      "species_key": "SPECIES_ARIADOS",
+      "name": "ARIADOS",
+      "evolutions": []
+    },
+    {
+      "species_id": 169,
+      "species_key": "SPECIES_CROBAT",
+      "name": "CROBAT",
+      "evolutions": []
+    },
+    {
+      "species_id": 170,
+      "species_key": "SPECIES_CHINCHOU",
+      "name": "CHINCHOU",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 24,
+          "target": "SPECIES_LANTURN"
+        }
+      ]
+    },
+    {
+      "species_id": 171,
+      "species_key": "SPECIES_LANTURN",
+      "name": "LANTURN",
+      "evolutions": []
+    },
+    {
+      "species_id": 172,
+      "species_key": "SPECIES_PICHU",
+      "name": "PICHU",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 12,
+          "target": "SPECIES_PIKACHU"
+        }
+      ]
+    },
+    {
+      "species_id": 173,
+      "species_key": "SPECIES_CLEFFA",
+      "name": "CLEFFA",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 12,
+          "target": "SPECIES_CLEFAIRY"
+        }
+      ]
+    },
+    {
+      "species_id": 174,
+      "species_key": "SPECIES_IGGLYBUFF",
+      "name": "IGGLYBUFF",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 12,
+          "target": "SPECIES_JIGGLYPUFF"
+        }
+      ]
+    },
+    {
+      "species_id": 175,
+      "species_key": "SPECIES_TOGEPI",
+      "name": "TOGEPI",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 20,
+          "target": "SPECIES_TOGETIC"
+        }
+      ]
+    },
+    {
+      "species_id": 176,
+      "species_key": "SPECIES_TOGETIC",
+      "name": "TOGETIC",
+      "evolutions": [
+        {
+          "method": "EVO_USE_ITEM",
+          "parameter": "ITEM_SHINY_STONE",
+          "target": "SPECIES_TOGEKISS"
+        },
+                {
+          "method": "EVO_LEVEL",
+          "parameter": "35",
+          "target": "SPECIES_TOGEKISS"
+        },
+      ]
+    },
+    {
+      "species_id": 177,
+      "species_key": "SPECIES_NATU",
+      "name": "NATU",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 22,
+          "target": "SPECIES_XATU"
+        }
+      ]
+    },
+    {
+      "species_id": 178,
+      "species_key": "SPECIES_XATU",
+      "name": "XATU",
+      "evolutions": []
+    },
+    {
+      "species_id": 179,
+      "species_key": "SPECIES_MAREEP",
+      "name": "MAREEP",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 15,
+          "target": "SPECIES_FLAAFFY"
+        }
+      ]
+    },
+    {
+      "species_id": 180,
+      "species_key": "SPECIES_FLAAFFY",
+      "name": "FLAAFFY",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 30,
+          "target": "SPECIES_AMPHAROS"
+        }
+      ]
+    },
+    {
+      "species_id": 181,
+      "species_key": "SPECIES_AMPHAROS",
+      "name": "AMPHAROS",
+      "evolutions": []
+    },
+    {
+      "species_id": 182,
+      "species_key": "SPECIES_BELLOSSOM",
+      "name": "BELLOSSOM",
+      "evolutions": []
+    },
+    {
+      "species_id": 183,
+      "species_key": "SPECIES_MARILL",
+      "name": "MARILL",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 18,
+          "target": "SPECIES_AZUMARILL"
+        }
+      ]
+    },
+    {
+      "species_id": 184,
+      "species_key": "SPECIES_AZUMARILL",
+      "name": "AZUMARILL",
+      "evolutions": []
+    },
+    {
+      "species_id": 185,
+      "species_key": "SPECIES_SUDOWOODO",
+      "name": "SUDOWOODO",
+      "evolutions": []
+    },
+    {
+      "species_id": 186,
+      "species_key": "SPECIES_POLITOED",
+      "name": "POLITOED",
+      "evolutions": []
+    },
+    {
+      "species_id": 187,
+      "species_key": "SPECIES_HOPPIP",
+      "name": "HOPPIP",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 18,
+          "target": "SPECIES_SKIPLOOM"
+        }
+      ]
+    },
+    {
+      "species_id": 188,
+      "species_key": "SPECIES_SKIPLOOM",
+      "name": "SKIPLOOM",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 27,
+          "target": "SPECIES_JUMPLUFF"
+        }
+      ]
+    },
+    {
+      "species_id": 189,
+      "species_key": "SPECIES_JUMPLUFF",
+      "name": "JUMPLUFF",
+      "evolutions": []
+    },
+    {
+      "species_id": 190,
+      "species_key": "SPECIES_AIPOM",
+      "name": "AIPOM",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL_KNOW_MOVE",
+          "parameter": "MOVE_DOUBLE_HIT",
+          "target": "SPECIES_AMBIPOM"
+        },
+                {
+          "method": "EVO_LEVEL",
+          "parameter": "32",
+          "target": "SPECIES_AMBIPOM"
+        }
+      ]
+    },
+    {
+      "species_id": 191,
+      "species_key": "SPECIES_SUNKERN",
+      "name": "SUNKERN",
+      "evolutions": [
+        {
+          "method": "EVO_USE_ITEM",
+          "parameter": "ITEM_SUN_STONE",
+          "target": "SPECIES_SUNFLORA"
+        },
+                {
+          "method": "EVO_LEVEL",
+          "parameter": "24",
+          "target": "SPECIES_SUNFLORA"
+        },
+      ]
+    },
+    {
+      "species_id": 192,
+      "species_key": "SPECIES_SUNFLORA",
+      "name": "SUNFLORA",
+      "evolutions": []
+    },
+    {
+      "species_id": 193,
+      "species_key": "SPECIES_YANMA",
+      "name": "YANMA",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL_KNOW_MOVE",
+          "parameter": "MOVE_ANCIENT_POWER",
+          "target": "SPECIES_YANMEGA"
+        },
+                {
+          "method": "EVO_LEVEL",
+          "parameter": "30",
+          "target": "SPECIES_YANMEGA"
+        },
+      ]
+    },
+    {
+      "species_id": 194,
+      "species_key": "SPECIES_WOOPER",
+      "name": "WOOPER",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 20,
+          "target": "SPECIES_QUAGSIRE"
+        }
+      ]
+    },
+    {
+      "species_id": 195,
+      "species_key": "SPECIES_QUAGSIRE",
+      "name": "QUAGSIRE",
+      "evolutions": []
+    },
+    {
+      "species_id": 196,
+      "species_key": "SPECIES_ESPEON",
+      "name": "ESPEON",
+      "evolutions": []
+    },
+    {
+      "species_id": 197,
+      "species_key": "SPECIES_UMBREON",
+      "name": "UMBREON",
+      "evolutions": []
+    },
+    {
+      "species_id": 198,
+      "species_key": "SPECIES_MURKROW",
+      "name": "MURKROW",
+      "evolutions": [
+        {
+          "method": "EVO_USE_ITEM",
+          "parameter": "ITEM_DUSK_STONE",
+          "target": "SPECIES_HONCHKROW"
+        },
+                {
+          "method": "EVO_LEVEL",
+          "parameter": "32",
+          "target": "SPECIES_HONCHKROW"
+        },
+      ]
+    },
+    {
+      "species_id": 199,
+      "species_key": "SPECIES_SLOWKING",
+      "name": "SLOWKING",
+      "evolutions": []
+    },
+    {
+      "species_id": 200,
+      "species_key": "SPECIES_MISDREAVUS",
+      "name": "MISDREAVUS",
+      "evolutions": [
+        {
+          "method": "EVO_USE_ITEM",
+          "parameter": "ITEM_DUSK_STONE",
+          "target": "SPECIES_MISMAGIUS"
+        },
+                {
+          "method": "EVO_LEVEL",
+          "parameter": "28",
+          "target": "SPECIES_MISMAGIUS"
+        },
+      ]
+    },
+    {
+      "species_id": 201,
+      "species_key": "SPECIES_UNOWN",
+      "name": "UNOWN",
+      "evolutions": []
+    },
+    {
+      "species_id": 202,
+      "species_key": "SPECIES_WOBBUFFET",
+      "name": "WOBBUFFET",
+      "evolutions": []
+    },
+    {
+      "species_id": 203,
+      "species_key": "SPECIES_GIRAFARIG",
+      "name": "GIRAFARIG",
+      "evolutions": []
+    },
+    {
+      "species_id": 204,
+      "species_key": "SPECIES_PINECO",
+      "name": "PINECO",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 22,
+          "target": "SPECIES_FORRETRESS"
+        }
+      ]
+    },
+    {
+      "species_id": 205,
+      "species_key": "SPECIES_FORRETRESS",
+      "name": "FORRETRESS",
+      "evolutions": []
+    },
+    {
+      "species_id": 206,
+      "species_key": "SPECIES_DUNSPARCE",
+      "name": "DUNSPARCE",
+      "evolutions": []
+    },
+    {
+      "species_id": 207,
+      "species_key": "SPECIES_GLIGAR",
+      "name": "GLIGAR",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL_WITH_HELD_ITEM_NIGHT",
+          "parameter": "ITEM_RAZOR_FANG",
+          "target": "SPECIES_GLISCOR"
+        },
+                {
+          "method": "EVO_LEVEL_WITH_HELD_ITEM_DAY",
+          "parameter": "ITEM_RAZOR_FANG",
+          "target": "SPECIES_GLISCOR"
+        },
+                {
+          "method": "EVO_LEVEL",
+          "parameter": "34",
+          "target": "SPECIES_GLISCOR"
+        }
+      ]
+    },
+    {
+      "species_id": 208,
+      "species_key": "SPECIES_STEELIX",
+      "name": "STEELIX",
+      "evolutions": []
+    },
+    {
+      "species_id": 209,
+      "species_key": "SPECIES_SNUBBULL",
+      "name": "SNUBBULL",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 23,
+          "target": "SPECIES_GRANBULL"
+        }
+      ]
+    },
+    {
+      "species_id": 210,
+      "species_key": "SPECIES_GRANBULL",
+      "name": "GRANBULL",
+      "evolutions": []
+    },
+    {
+      "species_id": 211,
+      "species_key": "SPECIES_QWILFISH",
+      "name": "QWILFISH",
+      "evolutions": []
+    },
+    {
+      "species_id": 212,
+      "species_key": "SPECIES_SCIZOR",
+      "name": "SCIZOR",
+      "evolutions": []
+    },
+    {
+      "species_id": 213,
+      "species_key": "SPECIES_SHUCKLE",
+      "name": "SHUCKLE",
+      "evolutions": []
+    },
+    {
+      "species_id": 214,
+      "species_key": "SPECIES_HERACROSS",
+      "name": "HERACROSS",
+      "evolutions": []
+    },
+    {
+      "species_id": 215,
+      "species_key": "SPECIES_SNEASEL",
+      "name": "SNEASEL",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL_WITH_HELD_ITEM_NIGHT",
+          "parameter": "ITEM_RAZOR_CLAW",
+          "target": "SPECIES_WEAVILE"
+        },
+                {
+          "method": "EVO_LEVEL_WITH_HELD_ITEM_DAY",
+          "parameter": "ITEM_RAZOR_CLAW",
+          "target": "SPECIES_WEAVILE"
+        },
+                {
+          "method": "EVO_LEVEL",
+          "parameter": "34",
+          "target": "SPECIES_WEAVILE"
+        }
+      ]
+    },
+    {
+      "species_id": 216,
+      "species_key": "SPECIES_TEDDIURSA",
+      "name": "TEDDIURSA",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 26,
+          "target": "SPECIES_URSARING"
+        }
+      ]
+    },
+    {
+      "species_id": 217,
+      "species_key": "SPECIES_URSARING",
+      "name": "URSARING",
+      "evolutions": []
+    },
+    {
+      "species_id": 218,
+      "species_key": "SPECIES_SLUGMA",
+      "name": "SLUGMA",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 24,
+          "target": "SPECIES_MAGCARGO"
+        }
+      ]
+    },
+    {
+      "species_id": 219,
+      "species_key": "SPECIES_MAGCARGO",
+      "name": "MAGCARGO",
+      "evolutions": []
+    },
+    {
+      "species_id": 220,
+      "species_key": "SPECIES_SWINUB",
+      "name": "SWINUB",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 24,
+          "target": "SPECIES_PILOSWINE"
+        }
+      ]
+    },
+    {
+      "species_id": 221,
+      "species_key": "SPECIES_PILOSWINE",
+      "name": "PILOSWINE",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL_KNOW_MOVE",
+          "parameter": "MOVE_ANCIENT_POWER",
+          "target": "SPECIES_MAMOSWINE"
+        },
+                {
+          "method": "EVO_LEVEL",
+          "parameter": "35",
+          "target": "SPECIES_MAMOSWINE"
+        }
+      ]
+    },
+    {
+      "species_id": 222,
+      "species_key": "SPECIES_CORSOLA",
+      "name": "CORSOLA",
+      "evolutions": []
+    },
+    {
+      "species_id": 223,
+      "species_key": "SPECIES_REMORAID",
+      "name": "REMORAID",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 25,
+          "target": "SPECIES_OCTILLERY"
+        }
+      ]
+    },
+    {
+      "species_id": 224,
+      "species_key": "SPECIES_OCTILLERY",
+      "name": "OCTILLERY",
+      "evolutions": []
+    },
+    {
+      "species_id": 225,
+      "species_key": "SPECIES_DELIBIRD",
+      "name": "DELIBIRD",
+      "evolutions": []
+    },
+    {
+      "species_id": 226,
+      "species_key": "SPECIES_MANTINE",
+      "name": "MANTINE",
+      "evolutions": []
+    },
+    {
+      "species_id": 227,
+      "species_key": "SPECIES_SKARMORY",
+      "name": "SKARMORY",
+      "evolutions": []
+    },
+    {
+      "species_id": 228,
+      "species_key": "SPECIES_HOUNDOUR",
+      "name": "HOUNDOUR",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 24,
+          "target": "SPECIES_HOUNDOOM"
+        }
+      ]
+    },
+    {
+      "species_id": 229,
+      "species_key": "SPECIES_HOUNDOOM",
+      "name": "HOUNDOOM",
+      "evolutions": []
+    },
+    {
+      "species_id": 230,
+      "species_key": "SPECIES_KINGDRA",
+      "name": "KINGDRA",
+      "evolutions": []
+    },
+    {
+      "species_id": 231,
+      "species_key": "SPECIES_PHANPY",
+      "name": "PHANPY",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 25,
+          "target": "SPECIES_DONPHAN"
+        }
+      ]
+    },
+    {
+      "species_id": 232,
+      "species_key": "SPECIES_DONPHAN",
+      "name": "DONPHAN",
+      "evolutions": []
+    },
+    {
+      "species_id": 233,
+      "species_key": "SPECIES_PORYGON2",
+      "name": "PORYGON2",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL_WITH_HELD_ITEM_DAY",
+          "parameter": "ITEM_DUBIOUS_DISC",
+          "target": "SPECIES_PORYGON_Z"
+        },
+                {
+          "method": "EVO_LEVEL_WITH_HELD_ITEM_NIGHT",
+          "parameter": "ITEM_DUBIOUS_DISC",
+          "target": "SPECIES_PORYGON_Z"
+        },
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "42",
+          "target": "SPECIES_PORYGON_Z"
+        }
+      ]
+    },
+    {
+      "species_id": 234,
+      "species_key": "SPECIES_STANTLER",
+      "name": "STANTLER",
+      "evolutions": []
+    },
+    {
+      "species_id": 235,
+      "species_key": "SPECIES_SMEARGLE",
+      "name": "SMEARGLE",
+      "evolutions": []
+    },
+    {
+      "species_id": 236,
+      "species_key": "SPECIES_TYROGUE",
+      "name": "TYROGUE",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL_ATK_LT_DEF",
+          "parameter": 20,
+          "target": "SPECIES_HITMONCHAN"
+        },
+        {
+          "method": "EVO_LEVEL_ATK_GT_DEF",
+          "parameter": 20,
+          "target": "SPECIES_HITMONLEE"
+        },
+        {
+          "method": "EVO_LEVEL_ATK_EQ_DEF",
+          "parameter": 20,
+          "target": "SPECIES_HITMONTOP"
+        }
+      ]
+    },
+    {
+      "species_id": 237,
+      "species_key": "SPECIES_HITMONTOP",
+      "name": "HITMONTOP",
+      "evolutions": []
+    },
+    {
+      "species_id": 238,
+      "species_key": "SPECIES_SMOOCHUM",
+      "name": "SMOOCHUM",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 22,
+          "target": "SPECIES_JYNX"
+        }
+      ]
+    },
+    {
+      "species_id": 239,
+      "species_key": "SPECIES_ELEKID",
+      "name": "ELEKID",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 22,
+          "target": "SPECIES_ELECTABUZZ"
+        }
+      ]
+    },
+    {
+      "species_id": 240,
+      "species_key": "SPECIES_MAGBY",
+      "name": "MAGBY",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 22,
+          "target": "SPECIES_MAGMAR"
+        }
+      ]
+    },
+    {
+      "species_id": 241,
+      "species_key": "SPECIES_MILTANK",
+      "name": "MILTANK",
+      "evolutions": []
+    },
+    {
+      "species_id": 242,
+      "species_key": "SPECIES_BLISSEY",
+      "name": "BLISSEY",
+      "evolutions": []
+    },
+    {
+      "species_id": 243,
+      "species_key": "SPECIES_RAIKOU",
+      "name": "RAIKOU",
+      "evolutions": []
+    },
+    {
+      "species_id": 244,
+      "species_key": "SPECIES_ENTEI",
+      "name": "ENTEI",
+      "evolutions": []
+    },
+    {
+      "species_id": 245,
+      "species_key": "SPECIES_SUICUNE",
+      "name": "SUICUNE",
+      "evolutions": []
+    },
+    {
+      "species_id": 246,
+      "species_key": "SPECIES_LARVITAR",
+      "name": "LARVITAR",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 24,
+          "target": "SPECIES_PUPITAR"
+        }
+      ]
+    },
+    {
+      "species_id": 247,
+      "species_key": "SPECIES_PUPITAR",
+      "name": "PUPITAR",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 50,
+          "target": "SPECIES_TYRANITAR"
+        }
+      ]
+    },
+    {
+      "species_id": 248,
+      "species_key": "SPECIES_TYRANITAR",
+      "name": "TYRANITAR",
+      "evolutions": []
+    },
+    {
+      "species_id": 249,
+      "species_key": "SPECIES_LUGIA",
+      "name": "LUGIA",
+      "evolutions": []
+    },
+    {
+      "species_id": 250,
+      "species_key": "SPECIES_HO_OH",
+      "name": "HO-OH",
+      "evolutions": []
+    },
+    {
+      "species_id": 251,
+      "species_key": "SPECIES_CELEBI",
+      "name": "CELEBI",
+      "evolutions": []
+    },
+    {
+      "species_id": 252,
+      "species_key": "SPECIES_TREECKO",
+      "name": "TREECKO",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 16,
+          "target": "SPECIES_GROVYLE"
+        }
+      ]
+    },
+    {
+      "species_id": 253,
+      "species_key": "SPECIES_GROVYLE",
+      "name": "GROVYLE",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 36,
+          "target": "SPECIES_SCEPTILE"
+        }
+      ]
+    },
+    {
+      "species_id": 254,
+      "species_key": "SPECIES_SCEPTILE",
+      "name": "SCEPTILE",
+      "evolutions": []
+    },
+    {
+      "species_id": 255,
+      "species_key": "SPECIES_TORCHIC",
+      "name": "TORCHIC",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 16,
+          "target": "SPECIES_COMBUSKEN"
+        }
+      ]
+    },
+    {
+      "species_id": 256,
+      "species_key": "SPECIES_COMBUSKEN",
+      "name": "COMBUSKEN",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 36,
+          "target": "SPECIES_BLAZIKEN"
+        }
+      ]
+    },
+    {
+      "species_id": 257,
+      "species_key": "SPECIES_BLAZIKEN",
+      "name": "BLAZIKEN",
+      "evolutions": []
+    },
+    {
+      "species_id": 258,
+      "species_key": "SPECIES_MUDKIP",
+      "name": "MUDKIP",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 16,
+          "target": "SPECIES_MARSHTOMP"
+        }
+      ]
+    },
+    {
+      "species_id": 259,
+      "species_key": "SPECIES_MARSHTOMP",
+      "name": "MARSHTOMP",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 36,
+          "target": "SPECIES_SWAMPERT"
+        }
+      ]
+    },
+    {
+      "species_id": 260,
+      "species_key": "SPECIES_SWAMPERT",
+      "name": "SWAMPERT",
+      "evolutions": []
+    },
+    {
+      "species_id": 261,
+      "species_key": "SPECIES_POOCHYENA",
+      "name": "POOCHYENA",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 18,
+          "target": "SPECIES_MIGHTYENA"
+        }
+      ]
+    },
+    {
+      "species_id": 262,
+      "species_key": "SPECIES_MIGHTYENA",
+      "name": "MIGHTYENA",
+      "evolutions": []
+    },
+    {
+      "species_id": 263,
+      "species_key": "SPECIES_ZIGZAGOON",
+      "name": "ZIGZAGOON",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 20,
+          "target": "SPECIES_LINOONE"
+        }
+      ]
+    },
+    {
+      "species_id": 264,
+      "species_key": "SPECIES_LINOONE",
+      "name": "LINOONE",
+      "evolutions": []
+    },
+    {
+      "species_id": 265,
+      "species_key": "SPECIES_WURMPLE",
+      "name": "WURMPLE",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL_PID_LOW",
+          "parameter": 7,
+          "target": "SPECIES_SILCOON"
+        },
+        {
+          "method": "EVO_LEVEL_PID_HIGH",
+          "parameter": 7,
+          "target": "SPECIES_CASCOON"
+        }
+      ]
+    },
+    {
+      "species_id": 266,
+      "species_key": "SPECIES_SILCOON",
+      "name": "SILCOON",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 10,
+          "target": "SPECIES_BEAUTIFLY"
+        }
+      ]
+    },
+    {
+      "species_id": 267,
+      "species_key": "SPECIES_BEAUTIFLY",
+      "name": "BEAUTIFLY",
+      "evolutions": []
+    },
+    {
+      "species_id": 268,
+      "species_key": "SPECIES_CASCOON",
+      "name": "CASCOON",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 10,
+          "target": "SPECIES_DUSTOX"
+        }
+      ]
+    },
+    {
+      "species_id": 269,
+      "species_key": "SPECIES_DUSTOX",
+      "name": "DUSTOX",
+      "evolutions": []
+    },
+    {
+      "species_id": 270,
+      "species_key": "SPECIES_LOTAD",
+      "name": "LOTAD",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 14,
+          "target": "SPECIES_LOMBRE"
+        }
+      ]
+    },
+    {
+      "species_id": 271,
+      "species_key": "SPECIES_LOMBRE",
+      "name": "LOMBRE",
+      "evolutions": [
+        {
+          "method": "EVO_USE_ITEM",
+          "parameter": "ITEM_WATER_STONE",
+          "target": "SPECIES_LUDICOLO"
+        },
+                {
+          "method": "EVO_LEVEL",
+          "parameter": "30",
+          "target": "SPECIES_LUDICOLO"
+        }
+      ]
+    },
+    {
+      "species_id": 272,
+      "species_key": "SPECIES_LUDICOLO",
+      "name": "LUDICOLO",
+      "evolutions": []
+    },
+    {
+      "species_id": 273,
+      "species_key": "SPECIES_SEEDOT",
+      "name": "SEEDOT",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 14,
+          "target": "SPECIES_NUZLEAF"
+        }
+      ]
+    },
+    {
+      "species_id": 274,
+      "species_key": "SPECIES_NUZLEAF",
+      "name": "NUZLEAF",
+      "evolutions": [
+        {
+          "method": "EVO_USE_ITEM",
+          "parameter": "ITEM_LEAF_STONE",
+          "target": "SPECIES_SHIFTRY"
+        },
+                {
+          "method": "EVO_LEVEL",
+          "parameter": "30",
+          "target": "SPECIES_SHIFTRY"
+        }
+      ]
+    },
+    {
+      "species_id": 275,
+      "species_key": "SPECIES_SHIFTRY",
+      "name": "SHIFTRY",
+      "evolutions": []
+    },
+    {
+      "species_id": 276,
+      "species_key": "SPECIES_TAILLOW",
+      "name": "TAILLOW",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 22,
+          "target": "SPECIES_SWELLOW"
+        }
+      ]
+    },
+    {
+      "species_id": 277,
+      "species_key": "SPECIES_SWELLOW",
+      "name": "SWELLOW",
+      "evolutions": []
+    },
+    {
+      "species_id": 278,
+      "species_key": "SPECIES_WINGULL",
+      "name": "WINGULL",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 25,
+          "target": "SPECIES_PELIPPER"
+        }
+      ]
+    },
+    {
+      "species_id": 279,
+      "species_key": "SPECIES_PELIPPER",
+      "name": "PELIPPER",
+      "evolutions": []
+    },
+    {
+      "species_id": 280,
+      "species_key": "SPECIES_RALTS",
+      "name": "RALTS",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 14,
+          "target": "SPECIES_KIRLIA"
+        }
+      ]
+    },
+    {
+      "species_id": 281,
+      "species_key": "SPECIES_KIRLIA",
+      "name": "KIRLIA",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 30,
+          "target": "SPECIES_GARDEVOIR"
+        },
+        {
+          "method": "EVO_USE_ITEM_MALE",
+          "parameter": "ITEM_DAWN_STONE",
+          "target": "SPECIES_GALLADE"
+        }
+      ]
+    },
+    {
+      "species_id": 282,
+      "species_key": "SPECIES_GARDEVOIR",
+      "name": "GARDEVOIR",
+      "evolutions": []
+    },
+    {
+      "species_id": 283,
+      "species_key": "SPECIES_SURSKIT",
+      "name": "SURSKIT",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 22,
+          "target": "SPECIES_MASQUERAIN"
+        }
+      ]
+    },
+    {
+      "species_id": 284,
+      "species_key": "SPECIES_MASQUERAIN",
+      "name": "MASQUERAIN",
+      "evolutions": []
+    },
+    {
+      "species_id": 285,
+      "species_key": "SPECIES_SHROOMISH",
+      "name": "SHROOMISH",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 23,
+          "target": "SPECIES_BRELOOM"
+        }
+      ]
+    },
+    {
+      "species_id": 286,
+      "species_key": "SPECIES_BRELOOM",
+      "name": "BRELOOM",
+      "evolutions": []
+    },
+    {
+      "species_id": 287,
+      "species_key": "SPECIES_SLAKOTH",
+      "name": "SLAKOTH",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 18,
+          "target": "SPECIES_VIGOROTH"
+        }
+      ]
+    },
+    {
+      "species_id": 288,
+      "species_key": "SPECIES_VIGOROTH",
+      "name": "VIGOROTH",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 36,
+          "target": "SPECIES_SLAKING"
+        }
+      ]
+    },
+    {
+      "species_id": 289,
+      "species_key": "SPECIES_SLAKING",
+      "name": "SLAKING",
+      "evolutions": []
+    },
+    {
+      "species_id": 290,
+      "species_key": "SPECIES_NINCADA",
+      "name": "NINCADA",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL_NINJASK",
+          "parameter": 20,
+          "target": "SPECIES_NINJASK"
+        },
+        {
+          "method": "EVO_LEVEL_SHEDINJA",
+          "parameter": 20,
+          "target": "SPECIES_SHEDINJA"
+        }
+      ]
+    },
+    {
+      "species_id": 291,
+      "species_key": "SPECIES_NINJASK",
+      "name": "NINJASK",
+      "evolutions": []
+    },
+    {
+      "species_id": 292,
+      "species_key": "SPECIES_SHEDINJA",
+      "name": "SHEDINJA",
+      "evolutions": []
+    },
+    {
+      "species_id": 293,
+      "species_key": "SPECIES_WHISMUR",
+      "name": "WHISMUR",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 18,
+          "target": "SPECIES_LOUDRED"
+        }
+      ]
+    },
+    {
+      "species_id": 294,
+      "species_key": "SPECIES_LOUDRED",
+      "name": "LOUDRED",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 33,
+          "target": "SPECIES_EXPLOUD"
+        }
+      ]
+    },
+    {
+      "species_id": 295,
+      "species_key": "SPECIES_EXPLOUD",
+      "name": "EXPLOUD",
+      "evolutions": []
+    },
+    {
+      "species_id": 296,
+      "species_key": "SPECIES_MAKUHITA",
+      "name": "MAKUHITA",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 24,
+          "target": "SPECIES_HARIYAMA"
+        }
+      ]
+    },
+    {
+      "species_id": 297,
+      "species_key": "SPECIES_HARIYAMA",
+      "name": "HARIYAMA",
+      "evolutions": []
+    },
+    {
+      "species_id": 298,
+      "species_key": "SPECIES_AZURILL",
+      "name": "AZURILL",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 10,
+          "target": "SPECIES_MARILL"
+        }
+      ]
+    },
+    {
+      "species_id": 299,
+      "species_key": "SPECIES_NOSEPASS",
+      "name": "NOSEPASS",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL_MAGNETIC_FIELD",
+          "parameter": null,
+          "target": "SPECIES_PROBOPASS"
+        },
+                {
+          "method": "EVO_LEVEL",
+          "parameter": "30",
+          "target": "SPECIES_PROBOPASS"
+        }
+      ]
+    },
+    {
+      "species_id": 300,
+      "species_key": "SPECIES_SKITTY",
+      "name": "SKITTY",
+      "evolutions": [
+        {
+          "method": "EVO_USE_ITEM",
+          "parameter": "ITEM_MOON_STONE",
+          "target": "SPECIES_DELCATTY"
+        },
+                {
+          "method": "EVO_LEVEL",
+          "parameter": "24",
+          "target": "SPECIES_DELCATTY"
+        }
+      ]
+    },
+    {
+      "species_id": 301,
+      "species_key": "SPECIES_DELCATTY",
+      "name": "DELCATTY",
+      "evolutions": []
+    },
+    {
+      "species_id": 302,
+      "species_key": "SPECIES_SABLEYE",
+      "name": "SABLEYE",
+      "evolutions": []
+    },
+    {
+      "species_id": 303,
+      "species_key": "SPECIES_MAWILE",
+      "name": "MAWILE",
+      "evolutions": []
+    },
+    {
+      "species_id": 304,
+      "species_key": "SPECIES_ARON",
+      "name": "ARON",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 21,
+          "target": "SPECIES_LAIRON"
+        }
+      ]
+    },
+    {
+      "species_id": 305,
+      "species_key": "SPECIES_LAIRON",
+      "name": "LAIRON",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 34,
+          "target": "SPECIES_AGGRON"
+        }
+      ]
+    },
+    {
+      "species_id": 306,
+      "species_key": "SPECIES_AGGRON",
+      "name": "AGGRON",
+      "evolutions": []
+    },
+    {
+      "species_id": 307,
+      "species_key": "SPECIES_MEDITITE",
+      "name": "MEDITITE",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 28,
+          "target": "SPECIES_MEDICHAM"
+        }
+      ]
+    },
+    {
+      "species_id": 308,
+      "species_key": "SPECIES_MEDICHAM",
+      "name": "MEDICHAM",
+      "evolutions": []
+    },
+    {
+      "species_id": 309,
+      "species_key": "SPECIES_ELECTRIKE",
+      "name": "ELECTRIKE",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 26,
+          "target": "SPECIES_MANECTRIC"
+        }
+      ]
+    },
+    {
+      "species_id": 310,
+      "species_key": "SPECIES_MANECTRIC",
+      "name": "MANECTRIC",
+      "evolutions": []
+    },
+    {
+      "species_id": 311,
+      "species_key": "SPECIES_PLUSLE",
+      "name": "PLUSLE",
+      "evolutions": []
+    },
+    {
+      "species_id": 312,
+      "species_key": "SPECIES_MINUN",
+      "name": "MINUN",
+      "evolutions": []
+    },
+    {
+      "species_id": 313,
+      "species_key": "SPECIES_VOLBEAT",
+      "name": "VOLBEAT",
+      "evolutions": []
+    },
+    {
+      "species_id": 314,
+      "species_key": "SPECIES_ILLUMISE",
+      "name": "ILLUMISE",
+      "evolutions": []
+    },
+    {
+      "species_id": 315,
+      "species_key": "SPECIES_ROSELIA",
+      "name": "ROSELIA",
+      "evolutions": [
+        {
+          "method": "EVO_USE_ITEM",
+          "parameter": "ITEM_SHINY_STONE",
+          "target": "SPECIES_ROSERADE"
+        },
+                {
+          "method": "EVO_LEVEL",
+          "parameter": "31",
+          "target": "SPECIES_PORYGON_Z"
+        }
+      ]
+    },
+    {
+      "species_id": 316,
+      "species_key": "SPECIES_GULPIN",
+      "name": "GULPIN",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 24,
+          "target": "SPECIES_SWALOT"
+        }
+      ]
+    },
+    {
+      "species_id": 317,
+      "species_key": "SPECIES_SWALOT",
+      "name": "SWALOT",
+      "evolutions": []
+    },
+    {
+      "species_id": 318,
+      "species_key": "SPECIES_CARVANHA",
+      "name": "CARVANHA",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 28,
+          "target": "SPECIES_SHARPEDO"
+        }
+      ]
+    },
+    {
+      "species_id": 319,
+      "species_key": "SPECIES_SHARPEDO",
+      "name": "SHARPEDO",
+      "evolutions": []
+    },
+    {
+      "species_id": 320,
+      "species_key": "SPECIES_WAILMER",
+      "name": "WAILMER",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 30,
+          "target": "SPECIES_WAILORD"
+        }
+      ]
+    },
+    {
+      "species_id": 321,
+      "species_key": "SPECIES_WAILORD",
+      "name": "WAILORD",
+      "evolutions": []
+    },
+    {
+      "species_id": 322,
+      "species_key": "SPECIES_NUMEL",
+      "name": "NUMEL",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 25,
+          "target": "SPECIES_CAMERUPT"
+        }
+      ]
+    },
+    {
+      "species_id": 323,
+      "species_key": "SPECIES_CAMERUPT",
+      "name": "CAMERUPT",
+      "evolutions": []
+    },
+    {
+      "species_id": 324,
+      "species_key": "SPECIES_TORKOAL",
+      "name": "TORKOAL",
+      "evolutions": []
+    },
+    {
+      "species_id": 325,
+      "species_key": "SPECIES_SPOINK",
+      "name": "SPOINK",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 26,
+          "target": "SPECIES_GRUMPIG"
+        }
+      ]
+    },
+    {
+      "species_id": 326,
+      "species_key": "SPECIES_GRUMPIG",
+      "name": "GRUMPIG",
+      "evolutions": []
+    },
+    {
+      "species_id": 327,
+      "species_key": "SPECIES_SPINDA",
+      "name": "SPINDA",
+      "evolutions": []
+    },
+    {
+      "species_id": 328,
+      "species_key": "SPECIES_TRAPINCH",
+      "name": "TRAPINCH",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 30,
+          "target": "SPECIES_VIBRAVA"
+        }
+      ]
+    },
+    {
+      "species_id": 329,
+      "species_key": "SPECIES_VIBRAVA",
+      "name": "VIBRAVA",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 38,
+          "target": "SPECIES_FLYGON"
+        }
+      ]
+    },
+    {
+      "species_id": 330,
+      "species_key": "SPECIES_FLYGON",
+      "name": "FLYGON",
+      "evolutions": []
+    },
+    {
+      "species_id": 331,
+      "species_key": "SPECIES_CACNEA",
+      "name": "CACNEA",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 28,
+          "target": "SPECIES_CACTURNE"
+        }
+      ]
+    },
+    {
+      "species_id": 332,
+      "species_key": "SPECIES_CACTURNE",
+      "name": "CACTURNE",
+      "evolutions": []
+    },
+    {
+      "species_id": 333,
+      "species_key": "SPECIES_SWABLU",
+      "name": "SWABLU",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 30,
+          "target": "SPECIES_ALTARIA"
+        }
+      ]
+    },
+    {
+      "species_id": 334,
+      "species_key": "SPECIES_ALTARIA",
+      "name": "ALTARIA",
+      "evolutions": []
+    },
+    {
+      "species_id": 335,
+      "species_key": "SPECIES_ZANGOOSE",
+      "name": "ZANGOOSE",
+      "evolutions": []
+    },
+    {
+      "species_id": 336,
+      "species_key": "SPECIES_SEVIPER",
+      "name": "SEVIPER",
+      "evolutions": []
+    },
+    {
+      "species_id": 337,
+      "species_key": "SPECIES_LUNATONE",
+      "name": "LUNATONE",
+      "evolutions": []
+    },
+    {
+      "species_id": 338,
+      "species_key": "SPECIES_SOLROCK",
+      "name": "SOLROCK",
+      "evolutions": []
+    },
+    {
+      "species_id": 339,
+      "species_key": "SPECIES_BARBOACH",
+      "name": "BARBOACH",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 24,
+          "target": "SPECIES_WHISCASH"
+        }
+      ]
+    },
+    {
+      "species_id": 340,
+      "species_key": "SPECIES_WHISCASH",
+      "name": "WHISCASH",
+      "evolutions": []
+    },
+    {
+      "species_id": 341,
+      "species_key": "SPECIES_CORPHISH",
+      "name": "CORPHISH",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 28,
+          "target": "SPECIES_CRAWDAUNT"
+        }
+      ]
+    },
+    {
+      "species_id": 342,
+      "species_key": "SPECIES_CRAWDAUNT",
+      "name": "CRAWDAUNT",
+      "evolutions": []
+    },
+    {
+      "species_id": 343,
+      "species_key": "SPECIES_BALTOY",
+      "name": "BALTOY",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 29,
+          "target": "SPECIES_CLAYDOL"
+        }
+      ]
+    },
+    {
+      "species_id": 344,
+      "species_key": "SPECIES_CLAYDOL",
+      "name": "CLAYDOL",
+      "evolutions": []
+    },
+    {
+      "species_id": 345,
+      "species_key": "SPECIES_LILEEP",
+      "name": "LILEEP",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 30,
+          "target": "SPECIES_CRADILY"
+        }
+      ]
+    },
+    {
+      "species_id": 346,
+      "species_key": "SPECIES_CRADILY",
+      "name": "CRADILY",
+      "evolutions": []
+    },
+    {
+      "species_id": 347,
+      "species_key": "SPECIES_ANORITH",
+      "name": "ANORITH",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 30,
+          "target": "SPECIES_ARMALDO"
+        }
+      ]
+    },
+    {
+      "species_id": 348,
+      "species_key": "SPECIES_ARMALDO",
+      "name": "ARMALDO",
+      "evolutions": []
+    },
+    {
+      "species_id": 349,
+      "species_key": "SPECIES_FEEBAS",
+      "name": "FEEBAS",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL_BEAUTY",
+          "parameter": 170,
+          "target": "SPECIES_MILOTIC"
+        },
+                {
+          "method": "EVO_LEVEL",
+          "parameter": "20",
+          "target": "SPECIES_MILOTIC"
+        }
+      ]
+    },
+    {
+      "species_id": 350,
+      "species_key": "SPECIES_MILOTIC",
+      "name": "MILOTIC",
+      "evolutions": []
+    },
+    {
+      "species_id": 351,
+      "species_key": "SPECIES_CASTFORM",
+      "name": "CASTFORM",
+      "evolutions": []
+    },
+    {
+      "species_id": 352,
+      "species_key": "SPECIES_KECLEON",
+      "name": "KECLEON",
+      "evolutions": []
+    },
+    {
+      "species_id": 353,
+      "species_key": "SPECIES_SHUPPET",
+      "name": "SHUPPET",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 28,
+          "target": "SPECIES_BANETTE"
+        }
+      ]
+    },
+    {
+      "species_id": 354,
+      "species_key": "SPECIES_BANETTE",
+      "name": "BANETTE",
+      "evolutions": []
+    },
+    {
+      "species_id": 355,
+      "species_key": "SPECIES_DUSKULL",
+      "name": "DUSKULL",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 31,
+          "target": "SPECIES_DUSCLOPS"
+        }
+      ]
+    },
+    {
+      "species_id": 356,
+      "species_key": "SPECIES_DUSCLOPS",
+      "name": "DUSCLOPS",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL_WITH_HELD_ITEM_DAY",
+          "parameter": "ITEM_REAPER_CLOTH",
+          "target": "SPECIES_DUSKNOIR"
+        },
+                {
+          "method": "EVO_LEVEL_WITH_HELD_ITEM_NIGHT",
+          "parameter": "ITEM_REAPER_CLOTH",
+          "target": "SPECIES_DUSKNOIR"
+        },
+        {
+          "method": "EVO_LEVEL",
+          "parameter": "39",
+          "target": "SPECIES_DUSKNOIR"
+        }
+      ]
+    },
+    {
+      "species_id": 357,
+      "species_key": "SPECIES_TROPIUS",
+      "name": "TROPIUS",
+      "evolutions": []
+    },
+    {
+      "species_id": 358,
+      "species_key": "SPECIES_CHIMECHO",
+      "name": "CHIMECHO",
+      "evolutions": []
+    },
+    {
+      "species_id": 359,
+      "species_key": "SPECIES_ABSOL",
+      "name": "ABSOL",
+      "evolutions": []
+    },
+    {
+      "species_id": 360,
+      "species_key": "SPECIES_WYNAUT",
+      "name": "WYNAUT",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 15,
+          "target": "SPECIES_WOBBUFFET"
+        }
+      ]
+    },
+    {
+      "species_id": 361,
+      "species_key": "SPECIES_SNORUNT",
+      "name": "SNORUNT",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 28,
+          "target": "SPECIES_GLALIE"
+        },
+        {
+          "method": "EVO_USE_ITEM",
+          "parameter": "ITEM_DAWN_STONE",
+          "target": "SPECIES_FROSLASS"
+        }
+      ]
+    },
+    {
+      "species_id": 362,
+      "species_key": "SPECIES_GLALIE",
+      "name": "GLALIE",
+      "evolutions": []
+    },
+    {
+      "species_id": 363,
+      "species_key": "SPECIES_SPHEAL",
+      "name": "SPHEAL",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 22,
+          "target": "SPECIES_SEALEO"
+        }
+      ]
+    },
+    {
+      "species_id": 364,
+      "species_key": "SPECIES_SEALEO",
+      "name": "SEALEO",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 34,
+          "target": "SPECIES_WALREIN"
+        }
+      ]
+    },
+    {
+      "species_id": 365,
+      "species_key": "SPECIES_WALREIN",
+      "name": "WALREIN",
+      "evolutions": []
+    },
+    {
+      "species_id": 366,
+      "species_key": "SPECIES_CLAMPERL",
+      "name": "CLAMPERL",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL_WITH_HELD_ITEM_DAY",
+          "parameter": "ITEM_DEEPSEATOOTH",
+          "target": "SPECIES_HUNTAIL"
+        },
+        {
+          "method": "EVO_LEVEL_WITH_HELD_ITEM_NIGHT",
+          "parameter": "ITEM_DEEPSEASCALE",
+          "target": "SPECIES_GOREBYSS"
+        },
+                {
+          "method": "EVO_LEVEL_PID_LOW",
+          "parameter": "30",
+          "target": "SPECIES_GOREBYSS"
+        },
+                        {
+          "method": "EVO_LEVEL_PID_HIGH",
+          "parameter": "30",
+          "target": "SPECIES_HUNTAIL"
+        }
+      ]
+    },
+    {
+      "species_id": 367,
+      "species_key": "SPECIES_HUNTAIL",
+      "name": "HUNTAIL",
+      "evolutions": []
+    },
+    {
+      "species_id": 368,
+      "species_key": "SPECIES_GOREBYSS",
+      "name": "GOREBYSS",
+      "evolutions": []
+    },
+    {
+      "species_id": 369,
+      "species_key": "SPECIES_RELICANTH",
+      "name": "RELICANTH",
+      "evolutions": []
+    },
+    {
+      "species_id": 370,
+      "species_key": "SPECIES_LUVDISC",
+      "name": "LUVDISC",
+      "evolutions": []
+    },
+    {
+      "species_id": 371,
+      "species_key": "SPECIES_BAGON",
+      "name": "BAGON",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 24,
+          "target": "SPECIES_SHELGON"
+        }
+      ]
+    },
+    {
+      "species_id": 372,
+      "species_key": "SPECIES_SHELGON",
+      "name": "SHELGON",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 50,
+          "target": "SPECIES_SALAMENCE"
+        }
+      ]
+    },
+    {
+      "species_id": 373,
+      "species_key": "SPECIES_SALAMENCE",
+      "name": "SALAMENCE",
+      "evolutions": []
+    },
+    {
+      "species_id": 374,
+      "species_key": "SPECIES_BELDUM",
+      "name": "BELDUM",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 20,
+          "target": "SPECIES_METANG"
+        }
+      ]
+    },
+    {
+      "species_id": 375,
+      "species_key": "SPECIES_METANG",
+      "name": "METANG",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 45,
+          "target": "SPECIES_METAGROSS"
+        }
+      ]
+    },
+    {
+      "species_id": 376,
+      "species_key": "SPECIES_METAGROSS",
+      "name": "METAGROSS",
+      "evolutions": []
+    },
+    {
+      "species_id": 377,
+      "species_key": "SPECIES_REGIROCK",
+      "name": "REGIROCK",
+      "evolutions": []
+    },
+    {
+      "species_id": 378,
+      "species_key": "SPECIES_REGICE",
+      "name": "REGICE",
+      "evolutions": []
+    },
+    {
+      "species_id": 379,
+      "species_key": "SPECIES_REGISTEEL",
+      "name": "REGISTEEL",
+      "evolutions": []
+    },
+    {
+      "species_id": 380,
+      "species_key": "SPECIES_LATIAS",
+      "name": "LATIAS",
+      "evolutions": []
+    },
+    {
+      "species_id": 381,
+      "species_key": "SPECIES_LATIOS",
+      "name": "LATIOS",
+      "evolutions": []
+    },
+    {
+      "species_id": 382,
+      "species_key": "SPECIES_KYOGRE",
+      "name": "KYOGRE",
+      "evolutions": []
+    },
+    {
+      "species_id": 383,
+      "species_key": "SPECIES_GROUDON",
+      "name": "GROUDON",
+      "evolutions": []
+    },
+    {
+      "species_id": 384,
+      "species_key": "SPECIES_RAYQUAZA",
+      "name": "RAYQUAZA",
+      "evolutions": []
+    },
+    {
+      "species_id": 385,
+      "species_key": "SPECIES_JIRACHI",
+      "name": "JIRACHI",
+      "evolutions": []
+    },
+    {
+      "species_id": 386,
+      "species_key": "SPECIES_DEOXYS",
+      "name": "DEOXYS",
+      "evolutions": []
+    },
+    {
+      "species_id": 387,
+      "species_key": "SPECIES_TURTWIG",
+      "name": "TURTWIG",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 18,
+          "target": "SPECIES_GROTLE"
+        }
+      ]
+    },
+    {
+      "species_id": 388,
+      "species_key": "SPECIES_GROTLE",
+      "name": "GROTLE",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 32,
+          "target": "SPECIES_TORTERRA"
+        }
+      ]
+    },
+    {
+      "species_id": 389,
+      "species_key": "SPECIES_TORTERRA",
+      "name": "TORTERRA",
+      "evolutions": []
+    },
+    {
+      "species_id": 390,
+      "species_key": "SPECIES_CHIMCHAR",
+      "name": "CHIMCHAR",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 14,
+          "target": "SPECIES_MONFERNO"
+        }
+      ]
+    },
+    {
+      "species_id": 391,
+      "species_key": "SPECIES_MONFERNO",
+      "name": "MONFERNO",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 36,
+          "target": "SPECIES_INFERNAPE"
+        }
+      ]
+    },
+    {
+      "species_id": 392,
+      "species_key": "SPECIES_INFERNAPE",
+      "name": "INFERNAPE",
+      "evolutions": []
+    },
+    {
+      "species_id": 393,
+      "species_key": "SPECIES_PIPLUP",
+      "name": "PIPLUP",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 16,
+          "target": "SPECIES_PRINPLUP"
+        }
+      ]
+    },
+    {
+      "species_id": 394,
+      "species_key": "SPECIES_PRINPLUP",
+      "name": "PRINPLUP",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 36,
+          "target": "SPECIES_EMPOLEON"
+        }
+      ]
+    },
+    {
+      "species_id": 395,
+      "species_key": "SPECIES_EMPOLEON",
+      "name": "EMPOLEON",
+      "evolutions": []
+    },
+    {
+      "species_id": 396,
+      "species_key": "SPECIES_STARLY",
+      "name": "STARLY",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 14,
+          "target": "SPECIES_STARAVIA"
+        }
+      ]
+    },
+    {
+      "species_id": 397,
+      "species_key": "SPECIES_STARAVIA",
+      "name": "STARAVIA",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 32,
+          "target": "SPECIES_STARAPTOR"
+        }
+      ]
+    },
+    {
+      "species_id": 398,
+      "species_key": "SPECIES_STARAPTOR",
+      "name": "STARAPTOR",
+      "evolutions": []
+    },
+    {
+      "species_id": 399,
+      "species_key": "SPECIES_BIDOOF",
+      "name": "BIDOOF",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 15,
+          "target": "SPECIES_BIBAREL"
+        }
+      ]
+    },
+    {
+      "species_id": 400,
+      "species_key": "SPECIES_BIBAREL",
+      "name": "BIBAREL",
+      "evolutions": []
+    },
+    {
+      "species_id": 401,
+      "species_key": "SPECIES_KRICKETOT",
+      "name": "KRICKETOT",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 10,
+          "target": "SPECIES_KRICKETUNE"
+        }
+      ]
+    },
+    {
+      "species_id": 402,
+      "species_key": "SPECIES_KRICKETUNE",
+      "name": "KRICKETUNE",
+      "evolutions": []
+    },
+    {
+      "species_id": 403,
+      "species_key": "SPECIES_SHINX",
+      "name": "SHINX",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 15,
+          "target": "SPECIES_LUXIO"
+        }
+      ]
+    },
+    {
+      "species_id": 404,
+      "species_key": "SPECIES_LUXIO",
+      "name": "LUXIO",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 28,
+          "target": "SPECIES_LUXRAY"
+        }
+      ]
+    },
+    {
+      "species_id": 405,
+      "species_key": "SPECIES_LUXRAY",
+      "name": "LUXRAY",
+      "evolutions": []
+    },
+    {
+      "species_id": 406,
+      "species_key": "SPECIES_BUDEW",
+      "name": "BUDEW",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 15,
+          "target": "SPECIES_ROSELIA"
+        }
+      ]
+    },
+    {
+      "species_id": 407,
+      "species_key": "SPECIES_ROSERADE",
+      "name": "ROSERADE",
+      "evolutions": []
+    },
+    {
+      "species_id": 408,
+      "species_key": "SPECIES_CRANIDOS",
+      "name": "CRANIDOS",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 30,
+          "target": "SPECIES_RAMPARDOS"
+        }
+      ]
+    },
+    {
+      "species_id": 409,
+      "species_key": "SPECIES_RAMPARDOS",
+      "name": "RAMPARDOS",
+      "evolutions": []
+    },
+    {
+      "species_id": 410,
+      "species_key": "SPECIES_SHIELDON",
+      "name": "SHIELDON",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 30,
+          "target": "SPECIES_BASTIODON"
+        }
+      ]
+    },
+    {
+      "species_id": 411,
+      "species_key": "SPECIES_BASTIODON",
+      "name": "BASTIODON",
+      "evolutions": []
+    },
+    {
+      "species_id": 412,
+      "species_key": "SPECIES_BURMY",
+      "name": "BURMY",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL_FEMALE",
+          "parameter": 20,
+          "target": "SPECIES_WORMADAM"
+        },
+        {
+          "method": "EVO_LEVEL_MALE",
+          "parameter": 20,
+          "target": "SPECIES_MOTHIM"
+        }
+      ]
+    },
+    {
+      "species_id": 413,
+      "species_key": "SPECIES_WORMADAM",
+      "name": "WORMADAM",
+      "evolutions": []
+    },
+    {
+      "species_id": 414,
+      "species_key": "SPECIES_MOTHIM",
+      "name": "MOTHIM",
+      "evolutions": []
+    },
+    {
+      "species_id": 415,
+      "species_key": "SPECIES_COMBEE",
+      "name": "COMBEE",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL_FEMALE",
+          "parameter": 21,
+          "target": "SPECIES_VESPIQUEN"
+        }
+      ]
+    },
+    {
+      "species_id": 416,
+      "species_key": "SPECIES_VESPIQUEN",
+      "name": "VESPIQUEN",
+      "evolutions": []
+    },
+    {
+      "species_id": 417,
+      "species_key": "SPECIES_PACHIRISU",
+      "name": "PACHIRISU",
+      "evolutions": []
+    },
+    {
+      "species_id": 418,
+      "species_key": "SPECIES_BUIZEL",
+      "name": "BUIZEL",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 23,
+          "target": "SPECIES_FLOATZEL"
+        }
+      ]
+    },
+    {
+      "species_id": 419,
+      "species_key": "SPECIES_FLOATZEL",
+      "name": "FLOATZEL",
+      "evolutions": []
+    },
+    {
+      "species_id": 420,
+      "species_key": "SPECIES_CHERUBI",
+      "name": "CHERUBI",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 20,
+          "target": "SPECIES_CHERRIM"
+        }
+      ]
+    },
+    {
+      "species_id": 421,
+      "species_key": "SPECIES_CHERRIM",
+      "name": "CHERRIM",
+      "evolutions": []
+    },
+    {
+      "species_id": 422,
+      "species_key": "SPECIES_SHELLOS",
+      "name": "SHELLOS",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 25,
+          "target": "SPECIES_GASTRODON"
+        }
+      ]
+    },
+    {
+      "species_id": 423,
+      "species_key": "SPECIES_GASTRODON",
+      "name": "GASTRODON",
+      "evolutions": []
+    },
+    {
+      "species_id": 424,
+      "species_key": "SPECIES_AMBIPOM",
+      "name": "AMBIPOM",
+      "evolutions": []
+    },
+    {
+      "species_id": 425,
+      "species_key": "SPECIES_DRIFLOON",
+      "name": "DRIFLOON",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 28,
+          "target": "SPECIES_DRIFBLIM"
+        }
+      ]
+    },
+    {
+      "species_id": 426,
+      "species_key": "SPECIES_DRIFBLIM",
+      "name": "DRIFBLIM",
+      "evolutions": []
+    },
+    {
+      "species_id": 427,
+      "species_key": "SPECIES_BUNEARY",
+      "name": "BUNEARY",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL_HAPPINESS",
+          "parameter": null,
+          "target": "SPECIES_LOPUNNY"
+        },
+                {
+          "method": "EVO_LEVEL",
+          "parameter": 28,
+          "target": "SPECIES_LOPUNNY"
+        }
+      ]
+    },
+    {
+      "species_id": 428,
+      "species_key": "SPECIES_LOPUNNY",
+      "name": "LOPUNNY",
+      "evolutions": []
+    },
+    {
+      "species_id": 429,
+      "species_key": "SPECIES_MISMAGIUS",
+      "name": "MISMAGIUS",
+      "evolutions": []
+    },
+    {
+      "species_id": 430,
+      "species_key": "SPECIES_HONCHKROW",
+      "name": "HONCHKROW",
+      "evolutions": []
+    },
+    {
+      "species_id": 431,
+      "species_key": "SPECIES_GLAMEOW",
+      "name": "GLAMEOW",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 27,
+          "target": "SPECIES_PURUGLY"
+        }
+      ]
+    },
+    {
+      "species_id": 432,
+      "species_key": "SPECIES_PURUGLY",
+      "name": "PURUGLY",
+      "evolutions": []
+    },
+    {
+      "species_id": 433,
+      "species_key": "SPECIES_CHINGLING",
+      "name": "CHINGLING",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL_HAPPINESS",
+          "parameter": null,
+          "target": "SPECIES_CHIMECHO"
+        },
+                {
+          "method": "EVO_LEVEL",
+          "parameter": 15,
+          "target": "SPECIES_CHIMECHO"
+        }
+      ]
+    },
+    {
+      "species_id": 434,
+      "species_key": "SPECIES_STUNKY",
+      "name": "STUNKY",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 28,
+          "target": "SPECIES_SKUNTANK"
+        }
+      ]
+    },
+    {
+      "species_id": 435,
+      "species_key": "SPECIES_SKUNTANK",
+      "name": "SKUNTANK",
+      "evolutions": []
+    },
+    {
+      "species_id": 436,
+      "species_key": "SPECIES_BRONZOR",
+      "name": "BRONZOR",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 27,
+          "target": "SPECIES_BRONZONG"
+        }
+      ]
+    },
+    {
+      "species_id": 437,
+      "species_key": "SPECIES_BRONZONG",
+      "name": "BRONZONG",
+      "evolutions": []
+    },
+    {
+      "species_id": 438,
+      "species_key": "SPECIES_BONSLY",
+      "name": "BONSLY",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL_KNOW_MOVE",
+          "parameter": "MOVE_MIMIC",
+          "target": "SPECIES_SUDOWOODO"
+        },
+                {
+          "method": "EVO_LEVEL",
+          "parameter": 18,
+          "target": "SPECIES_SUDOWOODO"
+        }
+      ]
+    },
+    {
+      "species_id": 439,
+      "species_key": "SPECIES_MIME_JR",
+      "name": "MIME JR.",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL_KNOW_MOVE",
+          "parameter": "MOVE_MIMIC",
+          "target": "SPECIES_MR_MIME"
+        },
+                        {
+          "method": "EVO_LEVEL",
+          "parameter": 18,
+          "target": "SPECIES_MR_MIME"
+        }
+      ]
+    },
+    {
+      "species_id": 440,
+      "species_key": "SPECIES_HAPPINY",
+      "name": "HAPPINY",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL_WITH_HELD_ITEM_DAY",
+          "parameter": "ITEM_OVAL_STONE",
+          "target": "SPECIES_CHANSEY"
+        },
+                        {
+          "method": "EVO_LEVEL",
+          "parameter": 18,
+          "target": "SPECIES_CHANSEY"
+        }
+      ]
+    },
+    {
+      "species_id": 441,
+      "species_key": "SPECIES_CHATOT",
+      "name": "CHATOT",
+      "evolutions": []
+    },
+    {
+      "species_id": 442,
+      "species_key": "SPECIES_SPIRITOMB",
+      "name": "SPIRITOMB",
+      "evolutions": []
+    },
+    {
+      "species_id": 443,
+      "species_key": "SPECIES_GIBLE",
+      "name": "GIBLE",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 24,
+          "target": "SPECIES_GABITE"
+        }
+      ]
+    },
+    {
+      "species_id": 444,
+      "species_key": "SPECIES_GABITE",
+      "name": "GABITE",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 48,
+          "target": "SPECIES_GARCHOMP"
+        }
+      ]
+    },
+    {
+      "species_id": 445,
+      "species_key": "SPECIES_GARCHOMP",
+      "name": "GARCHOMP",
+      "evolutions": []
+    },
+    {
+      "species_id": 446,
+      "species_key": "SPECIES_MUNCHLAX",
+      "name": "MUNCHLAX",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL_HAPPINESS",
+          "parameter": null,
+          "target": "SPECIES_SNORLAX"
+        },
+                        {
+          "method": "EVO_LEVEL",
+          "parameter": 24,
+          "target": "SPECIES_SUDOWOODO"
+        }
+      ]
+    },
+    {
+      "species_id": 447,
+      "species_key": "SPECIES_RIOLU",
+      "name": "RIOLU",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL_HAPPINESS_DAY",
+          "parameter": null,
+          "target": "SPECIES_LUCARIO"
+        },
+                        {
+          "method": "EVO_LEVEL",
+          "parameter": 25,
+          "target": "SPECIES_SUDOWOODO"
+        }
+      ]
+    },
+    {
+      "species_id": 448,
+      "species_key": "SPECIES_LUCARIO",
+      "name": "LUCARIO",
+      "evolutions": []
+    },
+    {
+      "species_id": 449,
+      "species_key": "SPECIES_HIPPOPOTAS",
+      "name": "HIPPOPOTAS",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 30,
+          "target": "SPECIES_HIPPOWDON"
+        }
+      ]
+    },
+    {
+      "species_id": 450,
+      "species_key": "SPECIES_HIPPOWDON",
+      "name": "HIPPOWDON",
+      "evolutions": []
+    },
+    {
+      "species_id": 451,
+      "species_key": "SPECIES_SKORUPI",
+      "name": "SKORUPI",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 28,
+          "target": "SPECIES_DRAPION"
+        }
+      ]
+    },
+    {
+      "species_id": 452,
+      "species_key": "SPECIES_DRAPION",
+      "name": "DRAPION",
+      "evolutions": []
+    },
+    {
+      "species_id": 453,
+      "species_key": "SPECIES_CROAGUNK",
+      "name": "CROAGUNK",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 24,
+          "target": "SPECIES_TOXICROAK"
+        }
+      ]
+    },
+    {
+      "species_id": 454,
+      "species_key": "SPECIES_TOXICROAK",
+      "name": "TOXICROAK",
+      "evolutions": []
+    },
+    {
+      "species_id": 455,
+      "species_key": "SPECIES_CARNIVINE",
+      "name": "CARNIVINE",
+      "evolutions": []
+    },
+    {
+      "species_id": 456,
+      "species_key": "SPECIES_FINNEON",
+      "name": "FINNEON",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 23,
+          "target": "SPECIES_LUMINEON"
+        }
+      ]
+    },
+    {
+      "species_id": 457,
+      "species_key": "SPECIES_LUMINEON",
+      "name": "LUMINEON",
+      "evolutions": []
+    },
+    {
+      "species_id": 458,
+      "species_key": "SPECIES_MANTYKE",
+      "name": "MANTYKE",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL_SPECIES_IN_PARTY",
+          "parameter": "SPECIES_REMORAID",
+          "target": "SPECIES_MANTINE"
+        },
+                        {
+          "method": "EVO_LEVEL",
+          "parameter": 30,
+          "target": "SPECIES_SUDOWOODO"
+        }
+      ]
+    },
+    {
+      "species_id": 459,
+      "species_key": "SPECIES_SNOVER",
+      "name": "SNOVER",
+      "evolutions": [
+        {
+          "method": "EVO_LEVEL",
+          "parameter": 30,
+          "target": "SPECIES_ABOMASNOW"
+        }
+      ]
+    },
+    {
+      "species_id": 460,
+      "species_key": "SPECIES_ABOMASNOW",
+      "name": "ABOMASNOW",
+      "evolutions": []
+    },
+    {
+      "species_id": 461,
+      "species_key": "SPECIES_WEAVILE",
+      "name": "WEAVILE",
+      "evolutions": []
+    },
+    {
+      "species_id": 462,
+      "species_key": "SPECIES_MAGNEZONE",
+      "name": "MAGNEZONE",
+      "evolutions": []
+    },
+    {
+      "species_id": 463,
+      "species_key": "SPECIES_LICKILICKY",
+      "name": "LICKILICKY",
+      "evolutions": []
+    },
+    {
+      "species_id": 464,
+      "species_key": "SPECIES_RHYPERIOR",
+      "name": "RHYPERIOR",
+      "evolutions": []
+    },
+    {
+      "species_id": 465,
+      "species_key": "SPECIES_TANGROWTH",
+      "name": "TANGROWTH",
+      "evolutions": []
+    },
+    {
+      "species_id": 466,
+      "species_key": "SPECIES_ELECTIVIRE",
+      "name": "ELECTIVIRE",
+      "evolutions": []
+    },
+    {
+      "species_id": 467,
+      "species_key": "SPECIES_MAGMORTAR",
+      "name": "MAGMORTAR",
+      "evolutions": []
+    },
+    {
+      "species_id": 468,
+      "species_key": "SPECIES_TOGEKISS",
+      "name": "TOGEKISS",
+      "evolutions": []
+    },
+    {
+      "species_id": 469,
+      "species_key": "SPECIES_YANMEGA",
+      "name": "YANMEGA",
+      "evolutions": []
+    },
+    {
+      "species_id": 470,
+      "species_key": "SPECIES_LEAFEON",
+      "name": "LEAFEON",
+      "evolutions": []
+    },
+    {
+      "species_id": 471,
+      "species_key": "SPECIES_GLACEON",
+      "name": "GLACEON",
+      "evolutions": []
+    },
+    {
+      "species_id": 472,
+      "species_key": "SPECIES_GLISCOR",
+      "name": "GLISCOR",
+      "evolutions": []
+    },
+    {
+      "species_id": 473,
+      "species_key": "SPECIES_MAMOSWINE",
+      "name": "MAMOSWINE",
+      "evolutions": []
+    },
+    {
+      "species_id": 474,
+      "species_key": "SPECIES_PORYGON_Z",
+      "name": "PORYGON-Z",
+      "evolutions": []
+    },
+    {
+      "species_id": 475,
+      "species_key": "SPECIES_GALLADE",
+      "name": "GALLADE",
+      "evolutions": []
+    },
+    {
+      "species_id": 476,
+      "species_key": "SPECIES_PROBOPASS",
+      "name": "PROBOPASS",
+      "evolutions": []
+    },
+    {
+      "species_id": 477,
+      "species_key": "SPECIES_DUSKNOIR",
+      "name": "DUSKNOIR",
+      "evolutions": []
+    },
+    {
+      "species_id": 478,
+      "species_key": "SPECIES_FROSLASS",
+      "name": "FROSLASS",
+      "evolutions": []
+    },
+    {
+      "species_id": 479,
+      "species_key": "SPECIES_ROTOM",
+      "name": "ROTOM",
+      "evolutions": []
+    },
+    {
+      "species_id": 480,
+      "species_key": "SPECIES_UXIE",
+      "name": "UXIE",
+      "evolutions": []
+    },
+    {
+      "species_id": 481,
+      "species_key": "SPECIES_MESPRIT",
+      "name": "MESPRIT",
+      "evolutions": []
+    },
+    {
+      "species_id": 482,
+      "species_key": "SPECIES_AZELF",
+      "name": "AZELF",
+      "evolutions": []
+    },
+    {
+      "species_id": 483,
+      "species_key": "SPECIES_DIALGA",
+      "name": "DIALGA",
+      "evolutions": []
+    },
+    {
+      "species_id": 484,
+      "species_key": "SPECIES_PALKIA",
+      "name": "PALKIA",
+      "evolutions": []
+    },
+    {
+      "species_id": 485,
+      "species_key": "SPECIES_HEATRAN",
+      "name": "HEATRAN",
+      "evolutions": []
+    },
+    {
+      "species_id": 486,
+      "species_key": "SPECIES_REGIGIGAS",
+      "name": "REGIGIGAS",
+      "evolutions": []
+    },
+    {
+      "species_id": 487,
+      "species_key": "SPECIES_GIRATINA",
+      "name": "GIRATINA",
+      "evolutions": []
+    },
+    {
+      "species_id": 488,
+      "species_key": "SPECIES_CRESSELIA",
+      "name": "CRESSELIA",
+      "evolutions": []
+    },
+    {
+      "species_id": 489,
+      "species_key": "SPECIES_PHIONE",
+      "name": "PHIONE",
+      "evolutions": [
+                        {
+          "method": "EVO_LEVEL",
+          "parameter": 30,
+          "target": "SPECIES_MANAPHY"
+        }
+      ]
+    },
+    {
+      "species_id": 490,
+      "species_key": "SPECIES_MANAPHY",
+      "name": "MANAPHY",
+      "evolutions": []
+    },
+    {
+      "species_id": 491,
+      "species_key": "SPECIES_DARKRAI",
+      "name": "DARKRAI",
+      "evolutions": []
+    },
+    {
+      "species_id": 492,
+      "species_key": "SPECIES_SHAYMIN",
+      "name": "SHAYMIN",
+      "evolutions": []
+    },
+    {
+      "species_id": 493,
+      "species_key": "SPECIES_ARCEUS",
+      "name": "ARCEUS",
+      "evolutions": []
+    }
+  ]
+}

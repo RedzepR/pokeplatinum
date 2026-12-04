@@ -5,7 +5,7 @@
         "using the move\n",
         "Stockpile is absorbed\n",
         "by the user to heal\n",
-        "its HP."
+        "its HP.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_NORMAL",

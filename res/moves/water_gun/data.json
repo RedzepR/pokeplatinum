@@ -1,10 +1,9 @@
 {
     "name": "Water Gun",
     "description": [
-        "The foe is blasted\n",
-        "with a forceful shot\n",
-        "of water.\n",
-        "\n"
+        "Hits both foes. 30%\n",
+        "chance to lower\n",
+        "Attack.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_WATER",
@@ -12,10 +11,10 @@
     "accuracy": 100,
     "pp": 25,
     "effect": {
-        "type": "BATTLE_EFFECT_HIT",
-        "chance": 0
+        "type": "BATTLE_EFFECT_LOWER_ATTACK_HIT",
+        "chance": 30
     },
-    "range": "RANGE_SINGLE_TARGET",
+    "range": "RANGE_ADJACENT_OPPONENTS",
     "priority": 0,
     "flags": [
         "MOVE_FLAG_CAN_PROTECT",

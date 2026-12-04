@@ -5,11 +5,11 @@
         "heated breath on the\n",
         "foe to attack. It may\n",
         "also leave the target\n",
-        "with a burn."
+        "with a burn.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_FIRE",
-    "power": 100,
+    "power": 95,
     "accuracy": 90,
     "pp": 10,
     "effect": {

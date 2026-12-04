@@ -2,10 +2,10 @@
     "name": "Double-Edge",
     "description": [
         "A reckless, life-\n",
-        "risking tackle.\n",
-        "It also damages the\n",
-        "user by a fairly large\n",
-        "amount, however."
+        "risking tackle. It\n",
+        "also damages the user\n",
+        "by a fairly large\n",
+        "amount, however.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_NORMAL",

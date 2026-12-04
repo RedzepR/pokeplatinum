@@ -4,8 +4,8 @@
         "A self-healing move.\n",
         "The user restores its\n",
         "own HP by up to half\n",
-        "of its maximum HP\n",
-        "in the next turn."
+        "of its maximum HP in\n",
+        "the next turn.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_NORMAL",
@@ -19,6 +19,7 @@
     "range": "RANGE_USER",
     "priority": 0,
     "flags": [
+        "MOVE_FLAG_CAN_SNATCH",
         "MOVE_FLAG_HIDES_SHADOWS"
     ],
     "contest": {

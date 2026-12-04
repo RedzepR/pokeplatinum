@@ -1,4 +1,5 @@
 #include "overlay005/fieldmap.h"
+#include "overlay005/pokemon_follower.h"
 
 #include <nitro.h>
 #include <string.h>
@@ -246,6 +247,8 @@ static BOOL FieldMap_Main(ApplicationManager *appMan, int *param1)
 {
     FieldSystem *fieldSystem = ApplicationManager_Args(appMan);
 
+    PokemonFollower_Update(fieldSystem);
+
     if (FieldSystem_UpdateLocationToPlayerPosition(fieldSystem)) {
         BerryPatches_UpdateGrowthStates(fieldSystem);
         ov5_021D13B4(fieldSystem);
@@ -270,6 +273,7 @@ static BOOL FieldMap_Exit(ApplicationManager *appMan, int *param1)
 
     switch (*param1) {
     case 0:
+        PokemonFollower_Remove(fieldSystem);
         DynamicMapFeatures_Free(fieldSystem);
         LandDataManager_ForgetTrackedTarget(fieldSystem->landDataMan);
 

@@ -3,14 +3,14 @@
     "description": [
         "Sharp pins are shot\n",
         "at the foe in rapid\n",
-        "succession.\n",
-        "They hit two to five\n",
-        "times in a row."
+        "succession. They hit\n",
+        "two to five times in a\n",
+        "row.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_BUG",
-    "power": 14,
-    "accuracy": 85,
+    "power": 25,
+    "accuracy": 95,
     "pp": 20,
     "effect": {
         "type": "BATTLE_EFFECT_MULTI_HIT",

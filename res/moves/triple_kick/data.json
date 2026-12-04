@@ -1,19 +1,18 @@
 {
     "name": "Triple Kick",
     "description": [
-        "A consecutive three-\n",
-        "kick attack that\n",
-        "becomes more\n",
-        "powerful with each \n",
-        "successive hit."
+        "Hits up to 3 times: 20,\n",
+        "40, then 60 power.\n",
+        "Each hit checks\n",
+        "accuracy.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_FIGHTING",
-    "power": 10,
+    "power": 20,
     "accuracy": 90,
     "pp": 10,
     "effect": {
-        "type": "BATTLE_EFFECT_HIT_THREE_TIMES",
+        "type": "BATTLE_EFFECT_ESCALATING_THREE_HIT",
         "chance": 0
     },
     "range": "RANGE_SINGLE_TARGET",

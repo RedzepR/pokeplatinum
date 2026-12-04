@@ -2,9 +2,9 @@
     "name": "Stomp",
     "description": [
         "The foe is stomped\n",
-        "with a big foot.\n",
-        "It may also make the\n",
-        "target flinch.\n"
+        "with a big foot. It may\n",
+        "also make the target\n",
+        "flinch.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_NORMAL",

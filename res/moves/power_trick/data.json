@@ -3,9 +3,8 @@
     "description": [
         "The user employs its\n",
         "psychic power to\n",
-        "switch its Attack\n",
-        "with its Defense\n",
-        "stat."
+        "switch its Attack with\n",
+        "its Defense stat.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_PSYCHIC",
@@ -19,6 +18,7 @@
     "range": "RANGE_USER",
     "priority": 0,
     "flags": [
+        "MOVE_FLAG_CAN_SNATCH",
         "MOVE_FLAG_HIDES_HP_GAUGES"
     ],
     "contest": {

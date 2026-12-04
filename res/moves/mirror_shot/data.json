@@ -1,22 +1,19 @@
 {
     "name": "Mirror Shot",
     "description": [
-        "The user looses a\n",
-        "flash of energy from\n",
-        "its polished body.\n",
-        "It may also lower the\n",
-        "target’s accuracy."
+        "Hits both foes.\n",
+        "Strikes twice.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_STEEL",
     "power": 65,
-    "accuracy": 85,
+    "accuracy": 90,
     "pp": 10,
     "effect": {
-        "type": "BATTLE_EFFECT_LOWER_ACCURACY_HIT",
+        "type": "BATTLE_EFFECT_HIT_TWICE",
         "chance": 30
     },
-    "range": "RANGE_SINGLE_TARGET",
+    "range": "RANGE_ADJACENT_OPPONENTS",
     "priority": 0,
     "flags": [
         "MOVE_FLAG_CAN_PROTECT",

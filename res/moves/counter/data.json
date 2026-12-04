@@ -5,7 +5,7 @@
         "that counters any\n",
         "physical attack,\n",
         "inflicting double the\n",
-        "damage taken."
+        "damage taken.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_FIGHTING",
@@ -19,7 +19,8 @@
     "range": "RANGE_SINGLE_TARGET_SPECIAL",
     "priority": -5,
     "flags": [
-        "MOVE_FLAG_MAKES_CONTACT"
+        "MOVE_FLAG_MAKES_CONTACT",
+        "MOVE_FLAG_CAN_PROTECT"
     ],
     "contest": {
         "effect": "CONTEST_EFFECT_DOUBLE_FINAL_ACT",

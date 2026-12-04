@@ -1,11 +1,9 @@
 {
     "name": "Flare Blitz",
     "description": [
-        "The user cloaks\n",
-        "itself in fire and\n",
-        "charges at the foe.\n",
-        "The user sustains\n",
-        "serious damage, too."
+        "Hits the target.\n",
+        "Recoil: 1/3 damage.\n",
+        "10% chance to burn.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_FIRE",

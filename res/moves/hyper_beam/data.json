@@ -3,9 +3,9 @@
     "description": [
         "The foe is attacked\n",
         "with a powerful beam.\n",
-        "The user must rest\n",
-        "on the next turn to\n",
-        "regain its energy."
+        "The user must rest on\n",
+        "the next turn to\n",
+        "regain its energy.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_NORMAL",

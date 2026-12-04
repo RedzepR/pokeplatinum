@@ -2,16 +2,16 @@
     "name": "Leech Life",
     "description": [
         "A blood-draining\n",
-        "attack. The user’s\n",
-        "HP is restored by\n",
-        "half the damage taken\n",
-        "by the target."
+        "attack. The user’s HP\n",
+        "is restored by half\n",
+        "the damage taken by\n",
+        "the target.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_BUG",
-    "power": 20,
+    "power": 80,
     "accuracy": 100,
-    "pp": 15,
+    "pp": 10,
     "effect": {
         "type": "BATTLE_EFFECT_RECOVER_HALF_DAMAGE_DEALT",
         "chance": 0

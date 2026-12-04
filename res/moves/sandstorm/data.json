@@ -2,10 +2,10 @@
     "name": "Sandstorm",
     "description": [
         "A five-turn sand-\n",
-        "storm is summoned\n",
-        "to hurt all combatant\n",
-        "types except Rock, \n",
-        "Ground, and Steel."
+        "storm is summoned to\n",
+        "hurt all combatant\n",
+        "types except Rock,\n",
+        "Ground, and Steel.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_ROCK",

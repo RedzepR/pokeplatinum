@@ -3,14 +3,13 @@
     "description": [
         "A cloud of poison gas\n",
         "is sprayed in the\n",
-        "foe’s face.\n",
-        "It may poison the\n",
-        "target."
+        "foe’s face. It may\n",
+        "poison the target.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_POISON",
     "power": 0,
-    "accuracy": 55,
+    "accuracy": 90,
     "pp": 40,
     "effect": {
         "type": "BATTLE_EFFECT_STATUS_POISON",

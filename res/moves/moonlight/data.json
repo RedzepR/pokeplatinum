@@ -2,13 +2,12 @@
     "name": "Moonlight",
     "description": [
         "The user restores its\n",
-        "own HP.\n",
-        "The amount of HP\n",
-        "regained varies with\n",
-        "the weather."
+        "own HP. The amount of\n",
+        "HP regained varies\n",
+        "with the weather.\n"
     ],
     "class": "CLASS_STATUS",
-    "type": "TYPE_NORMAL",
+    "type": "TYPE_FAIRY",
     "power": 0,
     "accuracy": 0,
     "pp": 5,

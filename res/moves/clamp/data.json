@@ -1,17 +1,15 @@
 {
     "name": "Clamp",
     "description": [
-        "The foe is clamped\n",
-        "and squeezed by\n",
-        "the user’s very thick\n",
-        "and sturdy shell for\n",
-        "two to five turns."
+        "Hits the target.\n",
+        "Traps and hurts the\n",
+        "target for 2-5 turns.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_WATER",
     "power": 35,
-    "accuracy": 75,
-    "pp": 10,
+    "accuracy": 100,
+    "pp": 15,
     "effect": {
         "type": "BATTLE_EFFECT_BIND_HIT",
         "chance": 0

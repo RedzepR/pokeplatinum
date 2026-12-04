@@ -1,11 +1,11 @@
 {
     "name": "Focus Blast",
     "description": [
-        "The user heightens\n",
-        "its mental focus and\n",
+        "The user heightens its\n",
+        "mental focus and\n",
         "unleashes its power.\n",
         "It may also lower the\n",
-        "target’s Sp. Def."
+        "target’s Sp. Def.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_FIGHTING",

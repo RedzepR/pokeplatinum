@@ -5,7 +5,7 @@
         "pressure to stress\n",
         "points, sharply\n",
         "boosting one of its\n",
-        "stats."
+        "stats.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_NORMAL",
@@ -19,7 +19,6 @@
     "range": "RANGE_USER_OR_ALLY",
     "priority": 0,
     "flags": [
-        "MOVE_FLAG_CAN_SNATCH",
         "MOVE_FLAG_HIDES_HP_GAUGES"
     ],
     "contest": {

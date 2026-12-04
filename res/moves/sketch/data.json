@@ -3,9 +3,9 @@
     "description": [
         "It enables the user\n",
         "to learn a move used\n",
-        "by the foe.\n",
-        "Once used, the move\n",
-        "Sketch disappears."
+        "by the foe. Once\n",
+        "used, the move Sketch\n",
+        "disappears.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_NORMAL",

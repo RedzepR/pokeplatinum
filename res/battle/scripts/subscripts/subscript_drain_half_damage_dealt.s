@@ -24,7 +24,7 @@ _031:
     PrintMessage BattleStrings_Text_PokemonHadItsEnergyDrained_Ally, TAG_NICKNAME, BTLSCR_DEFENDER
     Wait 
     WaitButtonABTime 30
-    End 
+    GoTo _Matcha
 
 _064:
     UpdateVar OPCODE_SET, BTLVAR_MSG_MOVE_TEMP, MOVE_HEAL_BLOCK
@@ -32,7 +32,7 @@ _064:
     PrintMessage BattleStrings_Text_PokemonWasPreventedFromHealingDueToMove_Ally, TAG_NICKNAME_MOVE, BTLSCR_ATTACKER, BTLSCR_MSG_TEMP
     Wait 
     WaitButtonABTime 30
-    End 
+    GoTo _Matcha
 
 _077:
     CheckAbility CHECK_HAVE, BTLSCR_ATTACKER, ABILITY_MAGIC_GUARD, _090
@@ -43,4 +43,14 @@ _077:
     WaitButtonABTime 30
 
 _090:
-    End 
+    GoTo _Matcha
+
+_Matcha:
+    CompareVarToValue OPCODE_NEQ, BTLVAR_CURRENT_MOVE, MOVE_MATCHA_GOTCHA, _Done
+    CheckAbility CHECK_HAVE, BTLSCR_ATTACKER, ABILITY_SHEER_FORCE, _Done
+    UpdateVarFromVar OPCODE_SET, BTLVAR_SIDE_EFFECT_MON, BTLVAR_DEFENDER
+    UpdateVar OPCODE_SET, BTLVAR_SIDE_EFFECT_TYPE, SIDE_EFFECT_TYPE_INDIRECT
+    CheckEffectActivation _Done
+    Call BATTLE_SUBSCRIPT_BURN
+_Done:
+    End

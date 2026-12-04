@@ -1,15 +1,13 @@
 {
     "name": "GrassWhistle",
     "description": [
-        "The user plays a\n",
-        "pleasant melody that\n",
-        "lulls the foe into a\n",
-        "deep sleep.\n"
+        "Puts the target to\n",
+        "sleep.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_GRASS",
     "power": 0,
-    "accuracy": 55,
+    "accuracy": 60,
     "pp": 15,
     "effect": {
         "type": "BATTLE_EFFECT_STATUS_SLEEP",

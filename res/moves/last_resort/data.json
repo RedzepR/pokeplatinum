@@ -3,13 +3,13 @@
     "description": [
         "This move can be used\n",
         "only after the user\n",
-        "has used all the\n",
-        "other moves it knows\n",
-        "in the battle."
+        "has used all the other\n",
+        "moves it knows in the\n",
+        "battle.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_NORMAL",
-    "power": 130,
+    "power": 140,
     "accuracy": 100,
     "pp": 5,
     "effect": {

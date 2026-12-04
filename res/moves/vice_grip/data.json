@@ -1,10 +1,9 @@
 {
     "name": "ViceGrip",
     "description": [
-        "Huge, impressive\n",
-        "pincers grip and\n",
-        "squeeze the foe.\n",
-        "\n"
+        "Hits the target.\n",
+        "Traps and hurts the\n",
+        "target for 2-5 turns.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_NORMAL",
@@ -12,7 +11,7 @@
     "accuracy": 100,
     "pp": 30,
     "effect": {
-        "type": "BATTLE_EFFECT_HIT",
+        "type": "BATTLE_EFFECT_BIND_HIT",
         "chance": 0
     },
     "range": "RANGE_SINGLE_TARGET",

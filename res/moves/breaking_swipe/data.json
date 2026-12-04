@@ -1,0 +1,31 @@
+{
+    "name": "Breaking Swipe",
+    "description": [
+        "Hits both foes and\n",
+        "lowers their Attack\n",
+        "one stage.\n"
+    ],
+    "class": "CLASS_PHYSICAL",
+    "type": "TYPE_DRAGON",
+    "power": 60,
+    "accuracy": 100,
+    "pp": 15,
+    "effect": {
+        "type": "BATTLE_EFFECT_LOWER_ATTACK_HIT",
+        "chance": 100
+    },
+    "range": "RANGE_ADJACENT_OPPONENTS",
+    "priority": 0,
+    "flags": [
+        "MOVE_FLAG_MAKES_CONTACT",
+        "MOVE_FLAG_CAN_PROTECT",
+        "MOVE_FLAG_CAN_MIRROR_MOVE",
+        "MOVE_FLAG_TRIGGERS_KINGS_ROCK",
+        "MOVE_FLAG_HIDES_HP_GAUGES",
+        "MOVE_FLAG_HIDES_SHADOWS"
+    ],
+    "contest": {
+        "effect": "CONTEST_EFFECT_LOWERS_VOLTAGE",
+        "type": "CONTEST_TYPE_TOUGH"
+    }
+}

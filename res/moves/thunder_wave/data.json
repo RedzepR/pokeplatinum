@@ -1,23 +1,20 @@
 {
     "name": "Thunder Wave",
     "description": [
-        "A weak electric\n",
-        "charge is launched at\n",
-        "the foe.\n",
-        "It causes paralysis if\n",
-        "it hits."
+        "Priority +1. Paralyzes\n",
+        "the target if it hits.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_ELECTRIC",
     "power": 0,
-    "accuracy": 100,
+    "accuracy": 90,
     "pp": 20,
     "effect": {
         "type": "BATTLE_EFFECT_STATUS_PARALYZE",
         "chance": 0
     },
     "range": "RANGE_SINGLE_TARGET",
-    "priority": 0,
+    "priority": 1,
     "flags": [
         "MOVE_FLAG_CAN_PROTECT",
         "MOVE_FLAG_CAN_MAGIC_COAT",

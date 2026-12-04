@@ -3,9 +3,8 @@
     "description": [
         "A full-power attack\n",
         "that grows more\n",
-        "powerful the more\n",
-        "the user likes its\n",
-        "Trainer."
+        "powerful the more the\n",
+        "user likes its Trainer.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_NORMAL",

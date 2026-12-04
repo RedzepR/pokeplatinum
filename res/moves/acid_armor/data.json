@@ -3,15 +3,15 @@
     "description": [
         "The user alters its\n",
         "cellular structure to\n",
-        "liquefy itself,\n",
-        "sharply raising its\n",
-        "Defense stat."
+        "liquefy itself, sharply\n",
+        "raising its Defense\n",
+        "stat.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_POISON",
     "power": 0,
     "accuracy": 0,
-    "pp": 40,
+    "pp": 20,
     "effect": {
         "type": "BATTLE_EFFECT_DEF_UP_2",
         "chance": 0

@@ -42,6 +42,7 @@
 #include "journal.h"
 #include "menu.h"
 #include "message.h"
+#include "move_reminder_data.h"
 #include "narc.h"
 #include "network_icon.h"
 #include "overlay_manager.h"
@@ -1752,7 +1753,8 @@ static void sub_0207FFC8(PartyMenuApplication *application)
     u8 v1;
 
     Window_EraseMessageBox(&application->windows[32], 1);
-    v0 = Heap_Alloc(HEAP_ID_PARTY_MENU, 8);
+    // Summary, four field moves, Switch, Remember Move, Item/Mail, Cancel.
+    v0 = Heap_Alloc(HEAP_ID_PARTY_MENU, 9);
 
     switch (application->partyMenu->mode) {
     case PARTY_MENU_MODE_FIELD:
@@ -1818,6 +1820,12 @@ static u8 GetContextMenuEntriesForPartyMon(PartyMenuApplication *application, u8
 
             menuEntriesBuffer[count] = 0;
             count++;
+
+            u16 *reminderMoves = MoveReminderData_GetMoves(mon, HEAP_ID_PARTY_MENU);
+            if (MoveReminderData_HasMoves(reminderMoves)) {
+                menuEntriesBuffer[count++] = ACTION_REMEMBER_MOVE;
+            }
+            Heap_Free(reminderMoves);
 
             if (Item_IsMail(application->partyMembers[application->currPartySlot].heldItem) == TRUE) {
                 menuEntriesBuffer[count] = 5;

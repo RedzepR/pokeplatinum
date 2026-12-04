@@ -1,11 +1,9 @@
 {
     "name": "Acid",
     "description": [
-        "The foe is attacked\n",
-        "with a spray of harsh\n",
-        "acid. It may also\n",
-        "lower the target’s\n",
-        "Sp. Def stat."
+        "Hits both foes.\n",
+        "Lowers Sp. Def one\n",
+        "stage.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_POISON",
@@ -14,7 +12,7 @@
     "pp": 30,
     "effect": {
         "type": "BATTLE_EFFECT_LOWER_SP_DEF_HIT",
-        "chance": 10
+        "chance": 100
     },
     "range": "RANGE_ADJACENT_OPPONENTS",
     "priority": 0,

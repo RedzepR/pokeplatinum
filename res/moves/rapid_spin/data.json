@@ -1,15 +1,13 @@
 {
     "name": "Rapid Spin",
     "description": [
-        "A spin attack that\n",
-        "can also eliminate\n",
-        "such moves as Bind,\n",
-        "Wrap, Leech Seed,\n",
-        "and Spikes."
+        "Hits and clears traps\n",
+        "and hazards from the\n",
+        "user. Raises Speed.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_NORMAL",
-    "power": 20,
+    "power": 50,
     "accuracy": 100,
     "pp": 40,
     "effect": {

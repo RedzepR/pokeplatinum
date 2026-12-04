@@ -1,0 +1,194 @@
+move_id,move_key,name,field,before,after
+14,MOVE_SWORDS_DANCE,Swords Dance,pp,30,20
+18,MOVE_WHIRLWIND,Whirlwind,accuracy,100,0
+18,MOVE_WHIRLWIND,Whirlwind,FLAG_CAN_PROTECT,1,0
+20,MOVE_BIND,Bind,accuracy,75,85
+22,MOVE_VINE_WHIP,Vine Whip,power,35,45
+22,MOVE_VINE_WHIP,Vine Whip,pp,15,25
+26,MOVE_JUMP_KICK,Jump Kick,power,85,100
+26,MOVE_JUMP_KICK,Jump Kick,pp,25,10
+33,MOVE_TACKLE,Tackle,power,35,40
+33,MOVE_TACKLE,Tackle,accuracy,95,100
+35,MOVE_WRAP,Wrap,accuracy,85,90
+37,MOVE_THRASH,Thrash,power,90,120
+37,MOVE_THRASH,Thrash,pp,20,10
+42,MOVE_PIN_MISSILE,Pin Missile,power,14,25
+42,MOVE_PIN_MISSILE,Pin Missile,accuracy,85,95
+46,MOVE_ROAR,Roar,accuracy,100,0
+46,MOVE_ROAR,Roar,FLAG_CAN_PROTECT,1,0
+50,MOVE_DISABLE,Disable,accuracy,80,100
+50,MOVE_DISABLE,Disable,custom_effect_notes,,GEN9 IMPORT REVIEW: Use a fixed four-turn duration.
+53,MOVE_FLAMETHROWER,Flamethrower,power,95,90
+56,MOVE_HYDRO_PUMP,Hydro Pump,power,120,110
+57,MOVE_SURF,Surf,power,95,90
+58,MOVE_ICE_BEAM,Ice Beam,power,95,90
+59,MOVE_BLIZZARD,Blizzard,power,120,110
+66,MOVE_SUBMISSION,Submission,pp,25,20
+68,MOVE_COUNTER,Counter,FLAG_CAN_PROTECT,0,1
+74,MOVE_GROWTH,Growth,pp,40,20
+74,MOVE_GROWTH,Growth,custom_effect_notes,,"GEN9 IMPORT REVIEW: Raise Attack and Sp. Atk one stage each, or two each in active harsh sunlight."
+80,MOVE_PETAL_DANCE,Petal Dance,power,90,120
+80,MOVE_PETAL_DANCE,Petal Dance,pp,20,10
+81,MOVE_STRING_SHOT,String Shot,effect,BATTLE_EFFECT_SPEED_DOWN,BATTLE_EFFECT_SPEED_DOWN_2
+83,MOVE_FIRE_SPIN,Fire Spin,power,15,35
+83,MOVE_FIRE_SPIN,Fire Spin,accuracy,70,85
+85,MOVE_THUNDERBOLT,Thunderbolt,power,95,90
+86,MOVE_THUNDER_WAVE,Thunder Wave,accuracy,100,90
+87,MOVE_THUNDER,Thunder,power,120,110
+92,MOVE_TOXIC,Toxic,accuracy,85,90
+92,MOVE_TOXIC,Toxic,custom_effect_notes,,GEN9 IMPORT REVIEW: Bypass accuracy checks when used by a Poison-type Pokemon.
+100,MOVE_TELEPORT,Teleport,priority,0,-6
+100,MOVE_TELEPORT,Teleport,custom_effect_notes,,GEN9 IMPORT REVIEW: Switch the user out in trainer battles with priority -6; retain wild-battle escape behavior.
+105,MOVE_RECOVER,Recover,pp,10,5
+107,MOVE_MINIMIZE,Minimize,pp,20,10
+107,MOVE_MINIMIZE,Minimize,custom_effect_notes,,GEN9 IMPORT REVIEW: Raise evasion two stages and use modern anti-Minimize move interactions.
+112,MOVE_BARRIER,Barrier,pp,30,20
+122,MOVE_LICK,Lick,power,20,30
+123,MOVE_SMOG,Smog,power,20,30
+126,MOVE_FIRE_BLAST,Fire Blast,power,120,110
+128,MOVE_CLAMP,Clamp,accuracy,75,85
+128,MOVE_CLAMP,Clamp,pp,10,15
+130,MOVE_SKULL_BASH,Skull Bash,power,100,130
+130,MOVE_SKULL_BASH,Skull Bash,pp,15,10
+130,MOVE_SKULL_BASH,Skull Bash,custom_effect_notes,,GEN9 IMPORT REVIEW: Raise Defense during the charging turn.
+135,MOVE_SOFTBOILED,Softboiled,pp,10,5
+136,MOVE_HI_JUMP_KICK,Hi Jump Kick,power,100,130
+136,MOVE_HI_JUMP_KICK,Hi Jump Kick,pp,20,10
+137,MOVE_GLARE,Glare,accuracy,75,100
+137,MOVE_GLARE,Glare,custom_effect_notes,,GEN9 IMPORT REVIEW: Modern paralysis immunity and speed reduction need global-rule review.
+139,MOVE_POISON_GAS,Poison Gas,accuracy,55,90
+141,MOVE_LEECH_LIFE,Leech Life,power,20,80
+141,MOVE_LEECH_LIFE,Leech Life,pp,15,10
+145,MOVE_BUBBLE,Bubble,power,20,40
+149,MOVE_PSYWAVE,Psywave,accuracy,80,100
+151,MOVE_ACID_ARMOR,Acid Armor,pp,40,20
+152,MOVE_CRABHAMMER,Crabhammer,power,90,100
+152,MOVE_CRABHAMMER,Crabhammer,accuracy,85,90
+156,MOVE_REST,Rest,pp,10,5
+160,MOVE_CONVERSION,Conversion,FLAG_CAN_SNATCH,0,1
+168,MOVE_THIEF,Thief,power,40,60
+168,MOVE_THIEF,Thief,pp,10,25
+173,MOVE_SNORE,Snore,power,40,50
+174,MOVE_CURSE,Curse,type,TYPE_MYSTERY,TYPE_GHOST
+174,MOVE_CURSE,Curse,custom_effect_notes,,GEN9 IMPORT REVIEW: Use Ghost typing and preserve the different Ghost/non-Ghost targeting and effects.
+178,MOVE_COTTON_SPORE,Cotton Spore,accuracy,85,100
+182,MOVE_PROTECT,Protect,priority,3,4
+184,MOVE_SCARY_FACE,Scary Face,accuracy,90,100
+186,MOVE_SWEET_KISS,Sweet Kiss,type,TYPE_NORMAL,TYPE_FAIRY
+195,MOVE_PERISH_SONG,Perish Song,is_sound,0,1
+197,MOVE_DETECT,Detect,priority,3,4
+198,MOVE_BONE_RUSH,Bone Rush,accuracy,80,90
+200,MOVE_OUTRAGE,Outrage,pp,15,10
+202,MOVE_GIGA_DRAIN,Giga Drain,power,60,75
+203,MOVE_ENDURE,Endure,priority,3,4
+204,MOVE_CHARM,Charm,type,TYPE_NORMAL,TYPE_FAIRY
+207,MOVE_SWAGGER,Swagger,accuracy,90,85
+208,MOVE_MILK_DRINK,Milk Drink,pp,10,5
+210,MOVE_FURY_CUTTER,Fury Cutter,power,10,40
+212,MOVE_MEAN_LOOK,Mean Look,FLAG_CAN_PROTECT,1,0
+215,MOVE_HEAL_BELL,Heal Bell,is_sound,0,1
+227,MOVE_ENCORE,Encore,custom_effect_notes,,GEN9 IMPORT REVIEW: Use a fixed three-turn duration.
+229,MOVE_RAPID_SPIN,Rapid Spin,power,20,50
+229,MOVE_RAPID_SPIN,Rapid Spin,custom_effect_notes,,GEN9 IMPORT REVIEW: Also raise user Speed one stage after a successful hit.
+230,MOVE_SWEET_SCENT,Sweet Scent,effect,BATTLE_EFFECT_EVA_DOWN,BATTLE_EFFECT_EVA_DOWN_2
+232,MOVE_METAL_CLAW,Metal Claw,is_slicing,1,0
+236,MOVE_MOONLIGHT,Moonlight,type,TYPE_NORMAL,TYPE_FAIRY
+237,MOVE_HIDDEN_POWER,Hidden Power,power,1,60
+237,MOVE_HIDDEN_POWER,Hidden Power,custom_effect_notes,,GEN9 IMPORT REVIEW: Use fixed base power 60 instead of IV-dependent power; type remains IV-dependent.
+243,MOVE_MIRROR_COAT,Mirror Coat,FLAG_CAN_PROTECT,0,1
+244,MOVE_PSYCH_UP,Psych Up,FLAG_CAN_SNATCH,1,0
+245,MOVE_EXTREME_SPEED,ExtremeSpeed,priority,1,2
+248,MOVE_FUTURE_SIGHT,Future Sight,power,80,120
+248,MOVE_FUTURE_SIGHT,Future Sight,accuracy,90,100
+248,MOVE_FUTURE_SIGHT,Future Sight,pp,15,10
+248,MOVE_FUTURE_SIGHT,Future Sight,custom_effect_notes,,GEN9 IMPORT REVIEW: Use modern delayed-damage calculation and type-effectiveness rules.
+250,MOVE_WHIRLPOOL,Whirlpool,power,15,35
+250,MOVE_WHIRLPOOL,Whirlpool,accuracy,70,85
+251,MOVE_BEAT_UP,Beat Up,power,10,0
+251,MOVE_BEAT_UP,Beat Up,custom_effect_notes,,GEN9 IMPORT REVIEW: Use modern per-participant base power (base Attack / 10 + 5) and modern damage/stat rules.
+252,MOVE_FAKE_OUT,Fake Out,priority,1,3
+253,MOVE_UPROAR,Uproar,power,50,90
+253,MOVE_UPROAR,Uproar,custom_effect_notes,,GEN9 IMPORT REVIEW: Use a fixed three-turn duration.
+257,MOVE_HEAT_WAVE,Heat Wave,power,100,95
+258,MOVE_HAIL,Hail,FLAG_CAN_PROTECT,1,0
+261,MOVE_WILL_O_WISP,Will-O-Wisp,accuracy,75,85
+261,MOVE_WILL_O_WISP,Will-O-Wisp,custom_effect_notes,,"GEN9 IMPORT REVIEW: Modern burn residual damage is 1/16 max HP; this is a global status rule, not a CSV parameter."
+265,MOVE_SMELLING_SALT,SmellingSalt,power,60,70
+266,MOVE_FOLLOW_ME,Follow Me,priority,3,2
+273,MOVE_WISH,Wish,FLAG_CAN_SNATCH,0,1
+278,MOVE_RECYCLE,Recycle,FLAG_CAN_SNATCH,0,1
+282,MOVE_KNOCK_OFF,Knock Off,power,20,65
+282,MOVE_KNOCK_OFF,Knock Off,custom_effect_notes,,GEN9 IMPORT REVIEW: Apply 1.5x damage when the target holds an item that this move can remove; preserve Mega Stone protection.
+286,MOVE_IMPRISON,Imprison,FLAG_CAN_SNATCH,0,1
+294,MOVE_TAIL_GLOW,Tail Glow,custom_effect_notes,,GEN9 IMPORT REVIEW: Raise Sp. Atk three stages; existing native effect only raises two.
+295,MOVE_LUSTER_PURGE,Luster Purge,power,70,95
+296,MOVE_MIST_BALL,Mist Ball,power,70,95
+303,MOVE_SLACK_OFF,Slack Off,pp,10,5
+305,MOVE_POISON_FANG,Poison Fang,effect_chance,30,50
+306,MOVE_CRUSH_CLAW,Crush Claw,is_slicing,1,0
+309,MOVE_METEOR_MASH,Meteor Mash,power,100,90
+309,MOVE_METEOR_MASH,Meteor Mash,accuracy,85,90
+314,MOVE_AIR_CUTTER,Air Cutter,power,55,60
+315,MOVE_OVERHEAT,Overheat,power,140,130
+317,MOVE_ROCK_TOMB,Rock Tomb,power,50,60
+317,MOVE_ROCK_TOMB,Rock Tomb,accuracy,80,95
+317,MOVE_ROCK_TOMB,Rock Tomb,pp,10,15
+326,MOVE_EXTRASENSORY,Extrasensory,pp,30,20
+328,MOVE_SAND_TOMB,Sand Tomb,power,15,35
+328,MOVE_SAND_TOMB,Sand Tomb,accuracy,70,85
+329,MOVE_SHEER_COLD,Sheer Cold,custom_effect_notes,,"GEN9 IMPORT REVIEW: Fail against Ice types; use 20% baseline accuracy for non-Ice users versus 30% for Ice users, plus level difference."
+330,MOVE_MUDDY_WATER,Muddy Water,power,95,90
+331,MOVE_BULLET_SEED,Bullet Seed,power,10,25
+333,MOVE_ICICLE_SPEAR,Icicle Spear,power,10,25
+335,MOVE_BLOCK,Block,FLAG_CAN_PROTECT,1,0
+336,MOVE_HOWL,Howl,is_sound,0,1
+336,MOVE_HOWL,Howl,custom_effect_notes,,GEN9 IMPORT REVIEW: Raise Attack for the user and adjacent allies.
+337,MOVE_DRAGON_CLAW,Dragon Claw,is_slicing,1,0
+343,MOVE_COVET,Covet,power,40,60
+343,MOVE_COVET,Covet,pp,40,25
+350,MOVE_ROCK_BLAST,Rock Blast,accuracy,80,90
+353,MOVE_DOOM_DESIRE,Doom Desire,power,120,140
+353,MOVE_DOOM_DESIRE,Doom Desire,accuracy,85,100
+353,MOVE_DOOM_DESIRE,Doom Desire,custom_effect_notes,,GEN9 IMPORT REVIEW: Use modern delayed-damage calculation and type-effectiveness rules.
+355,MOVE_ROOST,Roost,pp,10,5
+358,MOVE_WAKE_UP_SLAP,Wake-Up Slap,power,60,70
+361,MOVE_HEALING_WISH,Healing Wish,FLAG_CAN_SNATCH,0,1
+361,MOVE_HEALING_WISH,Healing Wish,custom_effect_notes,,GEN9 IMPORT REVIEW: Review Gen 9 delayed activation when the incoming Pokemon does not need healing.
+363,MOVE_NATURAL_GIFT,Natural Gift,custom_effect_notes,,GEN9 IMPORT REVIEW: Use modern berry-dependent power and type tables.
+364,MOVE_FEINT,Feint,power,50,30
+364,MOVE_FEINT,Feint,FLAG_CAN_MIRROR_MOVE,0,1
+364,MOVE_FEINT,Feint,custom_effect_notes,,GEN9 IMPORT REVIEW: Can hit even without Protect; remove modern protection effects as applicable.
+366,MOVE_TAILWIND,Tailwind,pp,30,15
+366,MOVE_TAILWIND,Tailwind,custom_effect_notes,,GEN9 IMPORT REVIEW: Last four turns instead of three.
+367,MOVE_ACUPRESSURE,Acupressure,FLAG_CAN_SNATCH,1,0
+368,MOVE_METAL_BURST,Metal Burst,FLAG_CAN_PROTECT,0,1
+372,MOVE_ASSURANCE,Assurance,power,50,60
+375,MOVE_PSYCHO_SHIFT,Psycho Shift,accuracy,90,100
+379,MOVE_POWER_TRICK,Power Trick,FLAG_CAN_SNATCH,0,1
+381,MOVE_LUCKY_CHANT,Lucky Chant,FLAG_CAN_SNATCH,0,1
+387,MOVE_LAST_RESORT,Last Resort,power,130,140
+389,MOVE_SUCKER_PUNCH,Sucker Punch,power,80,70
+392,MOVE_AQUA_RING,Aqua Ring,FLAG_CAN_SNATCH,0,1
+393,MOVE_MAGNET_RISE,Magnet Rise,FLAG_CAN_SNATCH,0,1
+396,MOVE_AURA_SPHERE,Aura Sphere,power,90,80
+403,MOVE_AIR_SLASH,Air Slash,pp,20,15
+406,MOVE_DRAGON_PULSE,Dragon Pulse,power,90,85
+408,MOVE_POWER_GEM,Power Gem,power,70,80
+409,MOVE_DRAIN_PUNCH,Drain Punch,power,60,75
+409,MOVE_DRAIN_PUNCH,Drain Punch,pp,5,10
+412,MOVE_ENERGY_BALL,Energy Ball,power,80,90
+421,MOVE_SHADOW_CLAW,Shadow Claw,is_slicing,1,0
+432,MOVE_DEFOG,Defog,custom_effect_notes,,"GEN9 IMPORT REVIEW: Use modern removal of hazards on both sides and terrain, plus applicable target-side screens; lower evasion one stage."
+434,MOVE_DRACO_METEOR,Draco Meteor,power,140,130
+437,MOVE_LEAF_STORM,Leaf Storm,power,140,130
+441,MOVE_GUNK_SHOT,Gunk Shot,accuracy,70,80
+448,MOVE_CHATTER,Chatter,power,60,65
+448,MOVE_CHATTER,Chatter,effect_chance,0,100
+448,MOVE_CHATTER,Chatter,FLAG_CAN_MIRROR_MOVE,0,1
+448,MOVE_CHATTER,Chatter,custom_effect_notes,,GEN9 IMPORT REVIEW: Always confuse on a successful hit; remove microphone-recording dependence.
+461,MOVE_LUNAR_DANCE,Lunar Dance,FLAG_CAN_SNATCH,0,1
+461,MOVE_LUNAR_DANCE,Lunar Dance,custom_effect_notes,,GEN9 IMPORT REVIEW: Review Gen 9 delayed activation when the incoming Pokemon does not need healing/PP recovery.
+463,MOVE_MAGMA_STORM,Magma Storm,power,120,100
+463,MOVE_MAGMA_STORM,Magma Storm,accuracy,70,75
+464,MOVE_DARK_VOID,Dark Void,accuracy,80,50
+464,MOVE_DARK_VOID,Dark Void,custom_effect_notes,,GEN9 IMPORT REVIEW: Only Darkrai can successfully use the move.

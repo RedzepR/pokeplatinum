@@ -2,10 +2,10 @@
     "name": "Snatch",
     "description": [
         "The user steals the\n",
-        "effects of any\n",
-        "healing or stat-\n",
-        "changing move the foe\n",
-        "attempts to use."
+        "effects of any healing\n",
+        "or stat- changing\n",
+        "move the foe attempts\n",
+        "to use.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_DARK",

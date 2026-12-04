@@ -1,10 +1,8 @@
 {
     "name": "Double Kick",
     "description": [
-        "The foe is quickly\n",
-        "kicked twice in\n",
-        "succession using both\n",
-        "feet.\n"
+        "Hits both foes.\n",
+        "Strikes twice.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_FIGHTING",
@@ -15,7 +13,7 @@
         "type": "BATTLE_EFFECT_HIT_TWICE",
         "chance": 0
     },
-    "range": "RANGE_SINGLE_TARGET",
+    "range": "RANGE_ADJACENT_OPPONENTS",
     "priority": 0,
     "flags": [
         "MOVE_FLAG_MAKES_CONTACT",

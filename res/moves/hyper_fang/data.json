@@ -3,9 +3,9 @@
     "description": [
         "The user bites hard\n",
         "on the foe with its\n",
-        "sharp front fangs.\n",
-        "It may also make the\n",
-        "target flinch."
+        "sharp front fangs. It\n",
+        "may also make the\n",
+        "target flinch.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_NORMAL",

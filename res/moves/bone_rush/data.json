@@ -1,15 +1,14 @@
 {
     "name": "Bone Rush",
     "description": [
-        "The user strikes at\n",
-        "the foe with a hard\n",
-        "bone two to five\n",
-        "times in a row.\n"
+        "Hits the target 2-5\n",
+        "times with a hard\n",
+        "bone.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_GROUND",
     "power": 25,
-    "accuracy": 80,
+    "accuracy": 90,
     "pp": 10,
     "effect": {
         "type": "BATTLE_EFFECT_MULTI_HIT",

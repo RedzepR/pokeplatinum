@@ -32,6 +32,7 @@ typedef struct FieldConditions {
     u16 futureSightMove[MAX_BATTLERS];
     int futureSightAttacker[MAX_BATTLERS];
     s32 futureSightDamage[MAX_BATTLERS];
+    BattleMon futureSightSource[MAX_BATTLERS];
     u8 wishTarget[MAX_BATTLERS];
 } FieldConditions;
 
@@ -52,6 +53,7 @@ typedef struct SideConditions {
     u32 spikesLayers : 2;
     u32 toxicSpikesLayers : 2;
     u32 padding04_04 : 28;
+    u8 tailwindTurns;
 } SideConditions;
 
 typedef struct TurnFlags {
@@ -327,6 +329,7 @@ struct BattleContext {
     int parentalBondActive;
     int parentalBondRecoilPending;
     u32 parentalBondDeferredSelfFlags;
+    BOOL moveSelfEffectApplied;
 };
 
 #endif // POKEPLATINUM_BATTLE_BATTLE_CONTEXT_H

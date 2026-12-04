@@ -1,11 +1,10 @@
 {
     "name": "Hydro Cannon",
     "description": [
-        "The foe is hit with\n",
-        "a watery blast.\n",
-        "The user must rest\n",
-        "on the next turn,\n",
-        "however."
+        "The foe is hit with a\n",
+        "watery blast. The\n",
+        "user must rest on the\n",
+        "next turn, however.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_WATER",

@@ -5,7 +5,7 @@
         "light is put up to\n",
         "suppress damage from\n",
         "physical attacks for\n",
-        "five turns."
+        "five turns.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_PSYCHIC",

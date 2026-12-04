@@ -1,4 +1,5 @@
 #include "battle/battle_lib.h"
+#include "battle/mega_evolution.h"
 
 #include <nitro.h>
 #include <string.h>
@@ -1269,6 +1270,7 @@ void BattleSystem_TryParentalBond(BattleSystem *battleSys, BattleContext *battle
     case MOVE_SKULL_BASH:
     case MOVE_SKY_ATTACK:
     case MOVE_SOLAR_BEAM:
+    case MOVE_SOLAR_BLADE:
         return;
     default:
         break;
@@ -1749,6 +1751,9 @@ static BOOL MoveHasSheerForceEffect(u16 effect, u8 chance, u8 moveClass)
     case BATTLE_EFFECT_BURN_HIT:
     case BATTLE_EFFECT_FLINCH_DOUBLE_DAMAGE_FLY_OR_BOUNCE:
     case BATTLE_EFFECT_THAW_AND_BURN_HIT:
+    case BATTLE_EFFECT_HURRICANE:
+    case BATTLE_EFFECT_RAISE_SPEED_HIT:
+    case BATTLE_EFFECT_DRAIN_HALF_BURN_HIT:
     case BATTLE_EFFECT_THUNDER:
     case BATTLE_EFFECT_LOWER_ATTACK_HIT:
     case BATTLE_EFFECT_LOWER_SP_DEF_2_HIT:
@@ -1776,6 +1781,9 @@ BOOL BattleSystem_SheerForceApplies(BattleContext *battleCtx, int attacker, u16 
 
 static u32 SheerForceSecondaryFlags(u32 flags, u16 effect)
 {
+    if (effect == BATTLE_EFFECT_DRAIN_HALF_BURN_HIT) {
+        return flags; // Preserve draining; its subscript suppresses only the burn.
+    }
     // These native secondary scripts combine recoil with status. Retain the
     // recoil script, while removing only its chance to burn/paralyze.
     if (flags && (effect == BATTLE_EFFECT_RECOIL_BURN_HIT || effect == BATTLE_EFFECT_RECOIL_PARALYZE_HIT)) {
@@ -1790,6 +1798,9 @@ BOOL BattleSystem_TriggerSecondaryEffect(BattleSystem *battleSys, BattleContext 
         battleCtx->sideEffectIndirectFlags = 0;
     }
     u32 selfFlags = battleCtx->sideEffectIndirectFlags;
+    if ((selfFlags & MOVE_SIDE_EFFECT_TO_ATTACKER) && battleCtx->moveSelfEffectApplied) {
+        battleCtx->sideEffectIndirectFlags = 0;
+    }
     if (battleCtx->parentalBondActive && battleCtx->multiHitCounter == 2
         && (selfFlags & MOVE_SIDE_EFFECT_ON_HIT) && (selfFlags & MOVE_SIDE_EFFECT_TO_ATTACKER)) {
         if (!(battleCtx->moveStatusFlags & MOVE_STATUS_NO_EFFECTS)) {
@@ -1878,6 +1889,9 @@ BOOL BattleSystem_TriggerSecondaryEffect(BattleSystem *battleSys, BattleContext 
         }
     }
 
+    if (result && (selfFlags & MOVE_SIDE_EFFECT_TO_ATTACKER)) {
+        battleCtx->moveSelfEffectApplied = TRUE;
+    }
     if (result && battleCtx->multiHitCounter == 1 && selfFlags == battleCtx->parentalBondDeferredSelfFlags) {
         battleCtx->parentalBondDeferredSelfFlags = 0;
     }
@@ -2279,6 +2293,7 @@ void BattleContext_Init(BattleContext *battleCtx)
     battleCtx->parentalBondActive = FALSE;
     battleCtx->parentalBondRecoilPending = 0;
     battleCtx->parentalBondDeferredSelfFlags = 0;
+    battleCtx->moveSelfEffectApplied = FALSE;
     battleCtx->multiHitCounter = 0;
     battleCtx->multiHitNumHits = 0;
     battleCtx->battlerCounter = 0;
@@ -3839,12 +3854,17 @@ static u16 sSoundMoves[] = {
     MOVE_SUPERSONIC,
     MOVE_SCREECH,
     MOVE_SNORE,
+    MOVE_PERISH_SONG,
+    MOVE_HEAL_BELL,
     MOVE_UPROAR,
+    MOVE_HYPER_VOICE,
     MOVE_METAL_SOUND,
     MOVE_GRASS_WHISTLE,
-    MOVE_HYPER_VOICE,
+    MOVE_HOWL,
     MOVE_BUG_BUZZ,
     MOVE_CHATTER,
+    MOVE_BOOMBURST,
+    MOVE_SNARL,
 };
 
 int BattleSystem_TriggerImmunityAbility(BattleContext *battleCtx, int attacker, int defender)
@@ -6925,21 +6945,22 @@ static const Fraction sStatStageBoosts[] = {
 };
 
 static const u16 sPunchingMoves[] = {
-    MOVE_ICE_PUNCH,
-    MOVE_FIRE_PUNCH,
-    MOVE_THUNDER_PUNCH,
-    MOVE_MACH_PUNCH,
-    MOVE_FOCUS_PUNCH,
-    MOVE_DIZZY_PUNCH,
-    MOVE_DYNAMIC_PUNCH,
-    MOVE_HAMMER_ARM,
-    MOVE_MEGA_PUNCH,
     MOVE_COMET_PUNCH,
+    MOVE_MEGA_PUNCH,
+    MOVE_FIRE_PUNCH,
+    MOVE_ICE_PUNCH,
+    MOVE_THUNDER_PUNCH,
+    MOVE_DIZZY_PUNCH,
+    MOVE_MACH_PUNCH,
+    MOVE_DYNAMIC_PUNCH,
+    MOVE_FOCUS_PUNCH,
     MOVE_METEOR_MASH,
     MOVE_SHADOW_PUNCH,
+    MOVE_SKY_UPPERCUT,
+    MOVE_HAMMER_ARM,
     MOVE_DRAIN_PUNCH,
     MOVE_BULLET_PUNCH,
-    MOVE_SKY_UPPERCUT
+    MOVE_ICE_HAMMER,
 };
 
 typedef struct DamageCalcParams {
@@ -6985,21 +7006,23 @@ static u16 BoostSpecialMovePower(u16 power, u16 move, u8 ability, u16 effect, u8
     }
     if (ability == ABILITY_MEGA_LAUNCHER) {
         switch (move) {
+        case MOVE_WATER_PULSE:
         case MOVE_AURA_SPHERE:
         case MOVE_DARK_PULSE:
         case MOVE_DRAGON_PULSE:
-        case MOVE_WATER_PULSE:
+        case MOVE_NIGHT_DAZE:
             return (power * 6144 + 2047) / 4096;
         }
     } else if (ability == ABILITY_STRONG_JAW) {
         switch (move) {
         case MOVE_BITE:
-        case MOVE_CRUNCH:
-        case MOVE_FIRE_FANG:
-        case MOVE_ICE_FANG:
-        case MOVE_THUNDER_FANG:
-        case MOVE_POISON_FANG:
         case MOVE_HYPER_FANG:
+        case MOVE_CRUNCH:
+        case MOVE_POISON_FANG:
+        case MOVE_THUNDER_FANG:
+        case MOVE_ICE_FANG:
+        case MOVE_FIRE_FANG:
+        case MOVE_PSYCHIC_FANGS:
             return (power * 6144 + 2047) / 4096;
         }
     } else if (ability == ABILITY_SHEER_FORCE && MoveHasSheerForceEffect(effect, chance, moveClass)) {
@@ -7014,22 +7037,21 @@ static u16 BoostSharpnessMovePower(u16 power, u16 move, u8 ability)
         return power;
     }
     switch (move) {
-    case MOVE_AERIAL_ACE:
-    case MOVE_AIR_CUTTER:
-    case MOVE_AIR_SLASH:
-    case MOVE_CROSS_POISON:
-    case MOVE_CRUSH_CLAW:
-    case MOVE_CUT:
-    case MOVE_DRAGON_CLAW:
-    case MOVE_FURY_CUTTER:
-    case MOVE_LEAF_BLADE:
-    case MOVE_METAL_CLAW:
-    case MOVE_NIGHT_SLASH:
-    case MOVE_PSYCHO_CUT:
-    case MOVE_RAZOR_LEAF:
-    case MOVE_SHADOW_CLAW:
-    case MOVE_SLASH:
-    case MOVE_X_SCISSOR:
+        case MOVE_CUT:
+        case MOVE_RAZOR_LEAF:
+        case MOVE_SLASH:
+        case MOVE_FURY_CUTTER:
+        case MOVE_AIR_CUTTER:
+        case MOVE_AERIAL_ACE:
+        case MOVE_LEAF_BLADE:
+        case MOVE_NIGHT_SLASH:
+        case MOVE_AIR_SLASH:
+        case MOVE_X_SCISSOR:
+        case MOVE_PSYCHO_CUT:
+        case MOVE_CROSS_POISON:
+        case MOVE_DUAL_CHOP:
+        case MOVE_SECRET_SWORD:
+        case MOVE_BITTER_BLADE:
         return (power * 6144 + 2047) / 4096;
     default:
         return power;
@@ -7157,6 +7179,17 @@ int BattleSystem_CalcMoveDamage(BattleSystem *battleSys,
         movePower = movePower * 15 / 10;
     }
 
+    if (move == MOVE_KNOCK_OFF && battleCtx->battleMons[defender].heldItem != ITEM_NONE
+        && !MegaEvolution_ItemIsLocked(&battleCtx->battleMons[defender])
+        && !Item_IsMail(battleCtx->battleMons[defender].heldItem)
+        && !(battleCtx->battleMons[defender].species == SPECIES_ARCEUS
+            && Battler_Ability(battleCtx, defender) == ABILITY_MULTITYPE)) {
+        movePower = movePower * 3 / 2;
+    }
+    if ((move == MOVE_BODY_SLAM || move == MOVE_DRAGON_RUSH)
+        && (battleCtx->battleMons[defender].moveEffectsMask & MOVE_EFFECT_MINIMIZE)) {
+        movePower *= 2;
+    }
     moveClass = MOVE_DATA(move).class;
 
     if (attackerParams.ability == ABILITY_HUGE_POWER || attackerParams.ability == ABILITY_PURE_POWER) {
@@ -8673,4 +8706,53 @@ int Move_CalcVariableType(BattleSystem *battleSys, BattleContext *battleCtx, Pok
     }
 
     return type;
+}
+
+// Delayed damage uses the original attacker, current defender and current field.
+int BattleSystem_CalcDelayedDamage(BattleSystem *battleSys, BattleContext *battleCtx, int target)
+{
+    int attacker = battleCtx->fieldConditions.futureSightAttacker[target];
+    int move = battleCtx->fieldConditions.futureSightMove[target];
+    BattleMon saved = battleCtx->battleMons[attacker];
+    int savedMove = battleCtx->moveCur;
+    int savedPower = battleCtx->movePower;
+    int savedMul = battleCtx->powerMul;
+    u32 savedMask = battleCtx->battleStatusMask;
+    battleCtx->battleMons[attacker] = battleCtx->fieldConditions.futureSightSource[target];
+    battleCtx->moveCur = move;
+    battleCtx->movePower = 0;
+    battleCtx->powerMul = 10;
+    battleCtx->battleStatusMask &= ~(SYSCTL_IGNORE_TYPE_CHECKS | SYSCTL_IGNORE_IMMUNITIES);
+    int side = BattleSystem_GetBattlerSide(battleSys, target);
+    int damage = -BattleSystem_CalcMoveDamage(battleSys, battleCtx, move,
+        battleCtx->sideConditionsMask[side], battleCtx->fieldConditionsMask,
+        0, 0, attacker, target, 1);
+    u32 status = 0;
+    damage = BattleSystem_ApplyTypeChart(battleSys, battleCtx, move, MOVE_DATA(move).type,
+        attacker, target, damage, &status);
+    if (status & MOVE_STATUS_INEFFECTIVE) {
+        damage = 0;
+    }
+    damage = BattleSystem_CalcDamageVariance(battleSys, battleCtx, damage);
+    battleCtx->battleMons[attacker] = saved;
+    battleCtx->moveCur = savedMove;
+    battleCtx->movePower = savedPower;
+    battleCtx->powerMul = savedMul;
+    battleCtx->battleStatusMask = savedMask;
+    return damage;
+}
+
+// A spread attack starts a fresh hit sequence for each target. Self-stat
+// changes remain limited to once across the entire move.
+void BattleSystem_ResetTargetHits(BattleContext *battleCtx)
+{
+    battleCtx->multiHitCounter = 0;
+    battleCtx->multiHitNumHits = 0;
+    battleCtx->multiHitLoop = 0;
+    battleCtx->multiHitAccuracyCheck = 0;
+    battleCtx->parentalBondActive = FALSE;
+    battleCtx->parentalBondDeferredSelfFlags = 0;
+    battleCtx->movePower = 0;
+    battleCtx->powerMul = 10;
+    battleCtx->criticalBoosts = 0;
 }

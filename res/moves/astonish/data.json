@@ -2,14 +2,14 @@
     "name": "Astonish",
     "description": [
         "The user attacks the\n",
-        "foe while shouting in\n",
-        "a startling fashion.\n",
-        "It may also make the\n",
-        "target flinch."
+        "foe while shouting in a\n",
+        "startling fashion. It\n",
+        "may also make the\n",
+        "target flinch.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_GHOST",
-    "power": 30,
+    "power": 45,
     "accuracy": 100,
     "pp": 15,
     "effect": {

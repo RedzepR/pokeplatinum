@@ -1,17 +1,15 @@
 {
     "name": "Petal Dance",
     "description": [
-        "The user attacks by\n",
-        "scattering petals for\n",
-        "two to three turns.\n",
-        "The user then\n",
-        "becomes confused."
+        "Attacks for 2-3\n",
+        "turns, then confuses\n",
+        "the user.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_GRASS",
-    "power": 90,
+    "power": 120,
     "accuracy": 100,
-    "pp": 20,
+    "pp": 10,
     "effect": {
         "type": "BATTLE_EFFECT_CONTINUE_AND_CONFUSE_SELF",
         "chance": 0

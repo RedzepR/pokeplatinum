@@ -3,9 +3,9 @@
     "description": [
         "The user slashes with\n",
         "a sharp claw made\n",
-        "from shadows.\n",
-        "It has a high\n",
-        "critical-hit ratio."
+        "from shadows. It has\n",
+        "a high critical-hit\n",
+        "ratio.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_GHOST",

@@ -2,10 +2,10 @@
     "name": "Eruption",
     "description": [
         "The user attacks in\n",
-        "an explosive fury.\n",
-        "The lower the user’s\n",
-        "HP, the less powerful\n",
-        "this attack becomes."
+        "an explosive fury. The\n",
+        "lower the user’s HP,\n",
+        "the less powerful this\n",
+        "attack becomes.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_FIRE",

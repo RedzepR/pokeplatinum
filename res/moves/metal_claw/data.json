@@ -1,10 +1,10 @@
 {
     "name": "Metal Claw",
     "description": [
-        "The foe is raked\n",
-        "with steel claws.\n",
-        "It may also raise the\n",
-        "user’s Attack stat.\n"
+        "The foe is raked with\n",
+        "steel claws. It may\n",
+        "also raise the user’s\n",
+        "Attack stat.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_STEEL",

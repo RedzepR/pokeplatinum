@@ -1,16 +1,16 @@
 {
     "name": "Seed Flare",
     "description": [
-        "The user generates\n",
-        "a shock wave from\n",
-        "within its body.\n",
-        "It may also lower the\n",
-        "target’s Sp. Def."
+        "The user generates a\n",
+        "shock wave from within\n",
+        "its body. It may also\n",
+        "lower the target’s\n",
+        "Sp. Def.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_GRASS",
     "power": 120,
-    "accuracy": 85,
+    "accuracy": 95,
     "pp": 5,
     "effect": {
         "type": "BATTLE_EFFECT_LOWER_SP_DEF_2_HIT",

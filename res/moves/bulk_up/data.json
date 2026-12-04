@@ -2,10 +2,10 @@
     "name": "Bulk Up",
     "description": [
         "The user tenses its\n",
-        "muscles to bulk up\n",
-        "its body, boosting\n",
-        "both its Attack and\n",
-        "Defense stats."
+        "muscles to bulk up its\n",
+        "body, boosting both\n",
+        "its Attack and\n",
+        "Defense stats.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_FIGHTING",

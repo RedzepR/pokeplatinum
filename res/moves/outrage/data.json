@@ -1,17 +1,17 @@
 {
     "name": "Outrage",
     "description": [
-        "The user rampages\n",
-        "and attacks for two\n",
-        "to three turns.\n",
-        "However, it then\n",
-        "becomes confused."
+        "The user rampages and\n",
+        "attacks for two to\n",
+        "three turns. However,\n",
+        "it then becomes\n",
+        "confused.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_DRAGON",
     "power": 120,
     "accuracy": 100,
-    "pp": 15,
+    "pp": 10,
     "effect": {
         "type": "BATTLE_EFFECT_CONTINUE_AND_CONFUSE_SELF",
         "chance": 0

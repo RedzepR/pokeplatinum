@@ -2036,7 +2036,11 @@ static BOOL ScrCmd_ApplyMovement(ScriptContext *ctx)
         return FALSE;
     }
 
-    SysTask *task = MapObject_StartAnimation(object, (MapObjectAnimCmd *)(ctx->scriptPtr + movementOffset));
+    const MapObjectAnimCmd *movement = (MapObjectAnimCmd *)(ctx->scriptPtr + movementOffset);
+    if (ScriptManager_IsFollowerCutsceneMovement(movement)) {
+        FieldSystem_MarkFollowerCutscene(ctx->fieldSystem);
+    }
+    SysTask *task = MapObject_StartAnimation(object, movement);
     u8 *movementCount = FieldSystem_GetScriptMemberPtr(ctx->fieldSystem, SCRIPT_MANAGER_MOVEMENT_COUNT);
     (*movementCount)++;
     sub_02040F28(ctx->fieldSystem, task, NULL);
@@ -2373,6 +2377,7 @@ static BOOL ScrCmd_RemoveObject(ScriptContext *ctx)
 
 static BOOL ScrCmd_AddFreeCamera(ScriptContext *ctx)
 {
+    FieldSystem_MarkFollowerCutscene(ctx->fieldSystem);
     u16 xPos = ScriptContext_GetVar(ctx);
     u16 zPos = ScriptContext_GetVar(ctx);
     MapObject **cameraObject = FieldSystem_GetScriptMemberPtr(ctx->fieldSystem, SCRIPT_MANAGER_CAMERA_OBJECT);
@@ -2409,6 +2414,7 @@ static BOOL ScrCmd_RestoreCamera(ScriptContext *ctx)
 
 static BOOL ScrCmd_AddCameraOverrideObject(ScriptContext *ctx)
 {
+    FieldSystem_MarkFollowerCutscene(ctx->fieldSystem);
     u16 xPos = ScriptContext_GetVar(ctx);
     u16 zPos = ScriptContext_GetVar(ctx);
     MapObject **cameraObject = FieldSystem_GetScriptMemberPtr(ctx->fieldSystem, SCRIPT_MANAGER_CAMERA_OBJECT);
@@ -2482,6 +2488,7 @@ static BOOL ScrCmd_GetPlayerDir(ScriptContext *ctx)
 
 static BOOL ScrCmd_MoveCamera(ScriptContext *ctx)
 {
+    FieldSystem_MarkFollowerCutscene(ctx->fieldSystem);
     FieldSystem *fieldSystem = ctx->fieldSystem;
 
     u16 x = ScriptContext_GetVar(ctx);
@@ -4575,6 +4582,7 @@ static BOOL ScrCmd_SetObjectEventPos(ScriptContext *ctx)
 
 static BOOL ScrCmd_SetPosition(ScriptContext *ctx)
 {
+    FieldSystem_MarkFollowerCutscene(ctx->fieldSystem);
     u16 localID = ScriptContext_GetVar(ctx);
     u16 x = ScriptContext_GetVar(ctx);
     u16 y = ScriptContext_GetVar(ctx);

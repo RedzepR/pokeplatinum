@@ -4,8 +4,8 @@
         "The user bites the\n",
         "foe. If the foe is\n",
         "holding a Berry, the\n",
-        "user eats it and\n",
-        "gains its effect."
+        "user eats it and gains\n",
+        "its effect.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_BUG",

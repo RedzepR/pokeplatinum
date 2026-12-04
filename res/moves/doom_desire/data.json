@@ -1,16 +1,14 @@
 {
     "name": "Doom Desire",
     "description": [
-        "Two turns after this\n",
-        "move is used, the\n",
-        "user blasts the foe\n",
-        "with a concentrated\n",
-        "bundle of light."
+        "A steel attack\n",
+        "strikes the target\n",
+        "two turns later.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_STEEL",
-    "power": 120,
-    "accuracy": 85,
+    "power": 140,
+    "accuracy": 100,
     "pp": 5,
     "effect": {
         "type": "BATTLE_EFFECT_HIT_IN_3_TURNS",

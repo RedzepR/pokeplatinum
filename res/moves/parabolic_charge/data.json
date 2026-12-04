@@ -1,0 +1,29 @@
+{
+    "name": "Parabolic Charge",
+    "description": [
+        "Hits all nearby\n",
+        "Pokémon. Drains half\n",
+        "the damage as HP.\n",
+        "Never misses.\n"
+    ],
+    "class": "CLASS_SPECIAL",
+    "type": "TYPE_ELECTRIC",
+    "power": 65,
+    "accuracy": 0,
+    "pp": 20,
+    "effect": {
+        "type": "BATTLE_EFFECT_RECOVER_HALF_DAMAGE_DEALT",
+        "chance": 0
+    },
+    "range": "RANGE_ALL_ADJACENT",
+    "priority": 0,
+    "flags": [
+        "MOVE_FLAG_CAN_PROTECT",
+        "MOVE_FLAG_CAN_MIRROR_MOVE",
+        "MOVE_FLAG_TRIGGERS_KINGS_ROCK"
+    ],
+    "contest": {
+        "effect": "CONTEST_EFFECT_HIGH_SCORE_LATER_TURN",
+        "type": "CONTEST_TYPE_SMART"
+    }
+}

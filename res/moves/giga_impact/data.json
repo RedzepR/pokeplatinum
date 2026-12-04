@@ -3,9 +3,9 @@
     "description": [
         "The user charges at\n",
         "the foe using every\n",
-        "bit of its power.\n",
-        "The user must rest\n",
-        "on the next turn."
+        "bit of its power. The\n",
+        "user must rest on the\n",
+        "next turn.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_NORMAL",

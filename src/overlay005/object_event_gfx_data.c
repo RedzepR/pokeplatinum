@@ -462,6 +462,9 @@ const ObjectEventGfxRendererEntry gObjectEventGfxRenderersTable[] = {
     { OBJ_EVENT_GFX_PLAYER_F_SAVE_HEARTHOME_GYM, &Unk_ov5_021FAFB0 },
     { OBJ_EVENT_GFX_PLAYER_M_POKETCH_HEARTHOME_GYM, &Unk_ov5_021FB0DC },
     { OBJ_EVENT_GFX_PLAYER_F_POKETCH_HEARTHOME_GYM, &Unk_ov5_021FB0DC },
+#define FOLLOWER_GFX(id, texture, model) { OBJ_EVENT_GFX_FOLLOWER_BASE + id, &Unk_ov5_021FAFD8 }, { OBJ_EVENT_GFX_FOLLOWER_SHINY_BASE + id, &Unk_ov5_021FAFD8 },
+#include "overlay005/pokemon_follower_graphics.h"
+#undef FOLLOWER_GFX
     { OBJ_EVENT_GFX_SENTINEL_ID, NULL }
 };
 
@@ -906,6 +909,9 @@ const ObjectEventGfxFileEntry gObjectEventGfxTexturesTable[] = {
     { OBJ_EVENT_GFX_PLAYER_F_SAVE_HEARTHOME_GYM, player_f_save_nsbtx },
     { OBJ_EVENT_GFX_PLAYER_M_POKETCH_HEARTHOME_GYM, player_m_poketch_nsbtx },
     { OBJ_EVENT_GFX_PLAYER_F_POKETCH_HEARTHOME_GYM, player_f_poketch_nsbtx },
+#define FOLLOWER_GFX(id, texture, model) { OBJ_EVENT_GFX_FOLLOWER_BASE + id, texture }, { OBJ_EVENT_GFX_FOLLOWER_SHINY_BASE + id, texture },
+#include "overlay005/pokemon_follower_graphics.h"
+#undef FOLLOWER_GFX
     { OBJ_EVENT_GFX_SENTINEL_ID, 0 }
 };
 
@@ -955,6 +961,8 @@ const ObjectEventGfxFileEntry gObjectEventGfxFrameSeqsTable[] = {
     { BILLBOARD_FRAME_SEQ_HEATRAN, heatran_bin },
     { BILLBOARD_FRAME_SEQ_GIRATINA_ORIGIN, giratina_origin_bin },
     { BILLBOARD_FRAME_SEQ_VS_SEEKER, vs_seeker_bin },
+    { BILLBOARD_FRAME_SEQ_FOLLOWER, follower_bin },
+    { BILLBOARD_FRAME_SEQ_FOLLOWER_SHINY, follower_shiny_bin },
     { BILLBOARD_FRAME_SEQ_SENTINEL_ID, 0 }
 };
 
@@ -1565,6 +1573,9 @@ const ObjectEventGfxModelAnimEntry gObjectEventGfxModelAnimsTable[] = {
     { OBJ_EVENT_GFX_PLAYER_F_SAVE_HEARTHOME_GYM, BILLBOARD_MODEL_HEARTHOME_GYM_PLAYER, BILLBOARD_FRAME_SEQ_SAVE, sSaveBillboardAnims },
     { OBJ_EVENT_GFX_PLAYER_M_POKETCH_HEARTHOME_GYM, BILLBOARD_MODEL_HEARTHOME_GYM_PLAYER, BILLBOARD_FRAME_SEQ_POKETCH, sPoketchBillboardAnims },
     { OBJ_EVENT_GFX_PLAYER_F_POKETCH_HEARTHOME_GYM, BILLBOARD_MODEL_HEARTHOME_GYM_PLAYER, BILLBOARD_FRAME_SEQ_POKETCH, sPoketchBillboardAnims },
+#define FOLLOWER_GFX(id, texture, model) { OBJ_EVENT_GFX_FOLLOWER_BASE + id, model, BILLBOARD_FRAME_SEQ_FOLLOWER, sWalkBillboardAnims }, { OBJ_EVENT_GFX_FOLLOWER_SHINY_BASE + id, model, BILLBOARD_FRAME_SEQ_FOLLOWER_SHINY, sWalkBillboardAnims },
+#include "overlay005/pokemon_follower_graphics.h"
+#undef FOLLOWER_GFX
     { OBJ_EVENT_GFX_SENTINEL_ID, BILLBOARD_MODEL_SENTINEL_ID, BILLBOARD_FRAME_SEQ_SENTINEL_ID, NULL }
 };
 
@@ -1833,6 +1844,9 @@ const ObjectEventGfxRenderDetailsEntry gObjectEventGfxRenderDetailsTable[] = {
     { OBJ_EVENT_GFX_PLAYER_F_SAVE_HEARTHOME_GYM, MODEL_TYPE_BILLBOARD, .hasShadow = FALSE, TRACK_TYPE_FOOTSTEPS, .hasReflection = TRUE },
     { OBJ_EVENT_GFX_PLAYER_M_POKETCH_HEARTHOME_GYM, MODEL_TYPE_BILLBOARD, .hasShadow = FALSE, TRACK_TYPE_FOOTSTEPS, .hasReflection = TRUE },
     { OBJ_EVENT_GFX_PLAYER_F_POKETCH_HEARTHOME_GYM, MODEL_TYPE_BILLBOARD, .hasShadow = FALSE, TRACK_TYPE_FOOTSTEPS, .hasReflection = TRUE },
+#define FOLLOWER_GFX(id, texture, model) { OBJ_EVENT_GFX_FOLLOWER_BASE + id, MODEL_TYPE_BILLBOARD, .hasShadow = TRUE, TRACK_TYPE_NONE, .hasReflection = TRUE }, { OBJ_EVENT_GFX_FOLLOWER_SHINY_BASE + id, MODEL_TYPE_BILLBOARD, .hasShadow = TRUE, TRACK_TYPE_NONE, .hasReflection = TRUE },
+#include "overlay005/pokemon_follower_graphics.h"
+#undef FOLLOWER_GFX
     { OBJ_EVENT_GFX_SENTINEL_ID, 0, 0, 0, 0 }
 };
 

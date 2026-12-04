@@ -5,13 +5,13 @@
         "uplift the fighting\n",
         "spirit. It sharply\n",
         "raises the user’s\n",
-        "Attack stat."
+        "Attack stat.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_NORMAL",
     "power": 0,
     "accuracy": 0,
-    "pp": 30,
+    "pp": 20,
     "effect": {
         "type": "BATTLE_EFFECT_ATK_UP_2",
         "chance": 0

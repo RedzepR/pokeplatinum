@@ -1,11 +1,10 @@
 {
     "name": "Belly Drum",
     "description": [
-        "The user maximizes\n",
-        "its Attack stat in\n",
-        "exchange for HP\n",
-        "equal to half its max\n",
-        "HP."
+        "The user maximizes its\n",
+        "Attack stat in\n",
+        "exchange for HP equal\n",
+        "to half its max HP.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_NORMAL",

@@ -5,11 +5,11 @@
         "attack, the user\n",
         "rushes back to switch\n",
         "places with a party\n",
-        "Pokémon in waiting."
+        "Pokémon in waiting.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_BUG",
-    "power": 70,
+    "power": 40,
     "accuracy": 100,
     "pp": 20,
     "effect": {

@@ -1,15 +1,15 @@
 {
     "name": "Ice Beam",
     "description": [
-        "The foe is struck\n",
-        "with an icy-cold\n",
-        "beam of energy.\n",
-        "It may also freeze\n",
-        "the target solid."
+        "The foe is struck with\n",
+        "an icy-cold beam of\n",
+        "energy. It may also\n",
+        "freeze the target\n",
+        "solid.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_ICE",
-    "power": 95,
+    "power": 90,
     "accuracy": 100,
     "pp": 10,
     "effect": {

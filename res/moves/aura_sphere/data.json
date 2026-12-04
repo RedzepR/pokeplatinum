@@ -5,11 +5,11 @@
         "blast of aura power\n",
         "from deep within its\n",
         "body. This move is\n",
-        "certain to hit."
+        "certain to hit.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_FIGHTING",
-    "power": 90,
+    "power": 80,
     "accuracy": 0,
     "pp": 20,
     "effect": {

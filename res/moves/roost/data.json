@@ -2,16 +2,16 @@
     "name": "Roost",
     "description": [
         "The user lands and\n",
-        "rests its body.\n",
-        "It restores the\n",
-        "user’s HP by up to\n",
-        "half of its max HP."
+        "rests its body. It\n",
+        "restores the user’s\n",
+        "HP by up to half of its\n",
+        "max HP.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_FLYING",
     "power": 0,
     "accuracy": 0,
-    "pp": 10,
+    "pp": 5,
     "effect": {
         "type": "BATTLE_EFFECT_HEAL_HALF_REMOVE_FLYING_TYPE",
         "chance": 0

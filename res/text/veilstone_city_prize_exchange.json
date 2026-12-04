@@ -114,6 +114,13 @@
         "They have prizes I really want.\n",
         "But Coins, I have none!"
       ]
+    },
+    {
+      "id": "VeilstoneCityPrizeExchange_Text_AlreadyOwnTM",
+      "en_US": [
+        "You already have that TM.\n",
+        "TMs can be used as often as you like!"
+      ]
     }
   ]
 }

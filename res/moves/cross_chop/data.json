@@ -3,13 +3,13 @@
     "description": [
         "The user delivers a\n",
         "double chop with its\n",
-        "forearms crossed.\n",
-        "It has a high\n",
-        "critical-hit ratio."
+        "forearms crossed. It\n",
+        "has a high critical-hit\n",
+        "ratio.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_FIGHTING",
-    "power": 100,
+    "power": 110,
     "accuracy": 80,
     "pp": 5,
     "effect": {

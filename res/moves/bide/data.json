@@ -1,11 +1,11 @@
 {
     "name": "Bide",
     "description": [
-        "The user endures\n",
-        "attacks for two\n",
-        "turns, then strikes\n",
-        "back to cause double\n",
-        "the damage taken."
+        "Priority +3. Takes\n",
+        "hits for two turns,\n",
+        "then deals twice the\n",
+        "damage received.\n",
+        "Never misses.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_NORMAL",
@@ -17,7 +17,7 @@
         "chance": 0
     },
     "range": "RANGE_USER",
-    "priority": 1,
+    "priority": 3,
     "flags": [
         "MOVE_FLAG_MAKES_CONTACT",
         "MOVE_FLAG_CAN_PROTECT",

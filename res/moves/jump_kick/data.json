@@ -1,17 +1,15 @@
 {
     "name": "Jump Kick",
     "description": [
-        "The user jumps up\n",
-        "high, then strikes\n",
-        "with a kick. If the\n",
-        "kick misses, the\n",
-        "user hurts itself."
+        "Hits the target. User\n",
+        "takes crash damage on\n",
+        "a miss.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_FIGHTING",
-    "power": 85,
+    "power": 100,
     "accuracy": 95,
-    "pp": 25,
+    "pp": 10,
     "effect": {
         "type": "BATTLE_EFFECT_CRASH_ON_MISS",
         "chance": 0

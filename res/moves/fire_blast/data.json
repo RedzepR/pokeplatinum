@@ -5,11 +5,11 @@
         "with an intense blast\n",
         "of all-consuming fire.\n",
         "It may also leave the\n",
-        "target with a burn."
+        "target with a burn.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_FIRE",
-    "power": 120,
+    "power": 110,
     "accuracy": 85,
     "pp": 5,
     "effect": {

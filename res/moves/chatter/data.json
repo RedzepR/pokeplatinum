@@ -1,25 +1,24 @@
 {
     "name": "Chatter",
     "description": [
-        "The user attacks\n",
-        "using a sound wave\n",
-        "based on words it has\n",
-        "learned. It may also\n",
-        "confuse the foe."
+        "A sound attack that\n",
+        "confuses the target\n",
+        "on a successful hit.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_FLYING",
-    "power": 60,
+    "power": 65,
     "accuracy": 100,
     "pp": 20,
     "effect": {
         "type": "BATTLE_EFFECT_CHATTER",
-        "chance": 0
+        "chance": 100
     },
     "range": "RANGE_SINGLE_TARGET",
     "priority": 0,
     "flags": [
         "MOVE_FLAG_CAN_PROTECT",
+        "MOVE_FLAG_CAN_MIRROR_MOVE",
         "MOVE_FLAG_HIDES_HP_GAUGES"
     ],
     "contest": {

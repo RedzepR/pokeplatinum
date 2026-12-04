@@ -1,17 +1,15 @@
 {
     "name": "Future Sight",
     "description": [
-        "Two turns after this\n",
-        "move is used, the foe\n",
-        "is attacked with a\n",
-        "hunk of psychic\n",
-        "energy."
+        "A psychic attack\n",
+        "strikes the target\n",
+        "two turns later.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_PSYCHIC",
-    "power": 80,
-    "accuracy": 90,
-    "pp": 15,
+    "power": 120,
+    "accuracy": 100,
+    "pp": 10,
     "effect": {
         "type": "BATTLE_EFFECT_HIT_IN_3_TURNS",
         "chance": 0

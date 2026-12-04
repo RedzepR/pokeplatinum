@@ -3,8 +3,8 @@
     "description": [
         "An attack move that\n",
         "varies in power and\n",
-        "type depending on\n",
-        "the weather.\n"
+        "type depending on the\n",
+        "weather.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_NORMAL",

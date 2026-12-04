@@ -1,11 +1,10 @@
 {
     "name": "Bullet Punch",
     "description": [
-        "The user strikes\n",
-        "with a tough punch as\n",
-        "fast as a bullet.\n",
-        "This move always goes\n",
-        "first."
+        "The user strikes with\n",
+        "a tough punch as fast\n",
+        "as a bullet. This move\n",
+        "always goes first.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_STEEL",

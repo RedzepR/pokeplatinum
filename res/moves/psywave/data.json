@@ -1,19 +1,16 @@
 {
     "name": "Psywave",
     "description": [
-        "The foe is attacked\n",
-        "with an odd, hot\n",
-        "energy wave.\n",
-        "The attack varies in\n",
-        "intensity."
+        "Deals damage equal to\n",
+        "the user’s level.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_PSYCHIC",
     "power": 1,
-    "accuracy": 80,
+    "accuracy": 100,
     "pp": 15,
     "effect": {
-        "type": "BATTLE_EFFECT_RANDOM_DAMAGE_1_TO_150_LEVEL",
+        "type": "BATTLE_EFFECT_LEVEL_DAMAGE_FLAT",
         "chance": 0
     },
     "range": "RANGE_SINGLE_TARGET",

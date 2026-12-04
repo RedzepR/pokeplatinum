@@ -2,9 +2,8 @@
     "name": "Spore",
     "description": [
         "The user scatters\n",
-        "bursts of spores\n",
-        "that induce sleep.\n",
-        "\n"
+        "bursts of spores that\n",
+        "induce sleep.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_GRASS",

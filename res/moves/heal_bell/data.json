@@ -1,11 +1,10 @@
 {
     "name": "Heal Bell",
     "description": [
-        "The user makes a\n",
-        "soothing bell chime\n",
-        "to heal the status\n",
-        "problems of all the\n",
-        "party Pokémon."
+        "Priority +1. Cures\n",
+        "status problems for\n",
+        "the user’s whole\n",
+        "party.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_NORMAL",
@@ -17,7 +16,7 @@
         "chance": 0
     },
     "range": "RANGE_USER_SIDE",
-    "priority": 0,
+    "priority": 1,
     "flags": [
         "MOVE_FLAG_CAN_SNATCH",
         "MOVE_FLAG_HIDES_HP_GAUGES"

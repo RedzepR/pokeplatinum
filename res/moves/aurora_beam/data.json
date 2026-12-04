@@ -1,22 +1,20 @@
 {
     "name": "Aurora Beam",
     "description": [
-        "The foe is hit with a\n",
-        "rainbow-colored beam.\n",
-        "It may also lower the\n",
-        "target’s Attack\n",
-        "stat."
+        "Hits both foes. 10%\n",
+        "chance to lower\n",
+        "Attack.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_ICE",
-    "power": 65,
+    "power": 70,
     "accuracy": 100,
     "pp": 20,
     "effect": {
         "type": "BATTLE_EFFECT_LOWER_ATTACK_HIT",
         "chance": 10
     },
-    "range": "RANGE_SINGLE_TARGET",
+    "range": "RANGE_ADJACENT_OPPONENTS",
     "priority": 0,
     "flags": [
         "MOVE_FLAG_CAN_PROTECT",

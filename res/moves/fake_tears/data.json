@@ -1,11 +1,8 @@
 {
     "name": "Fake Tears",
     "description": [
-        "The user feigns\n",
-        "crying to make the\n",
-        "foe feel flustered,\n",
-        "sharply lowering its\n",
-        "Sp. Def stat."
+        "Lowers both foes’ Sp.\n",
+        "Def two stages.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_DARK",
@@ -16,7 +13,7 @@
         "type": "BATTLE_EFFECT_SP_DEF_DOWN_2",
         "chance": 0
     },
-    "range": "RANGE_SINGLE_TARGET",
+    "range": "RANGE_ADJACENT_OPPONENTS",
     "priority": 0,
     "flags": [
         "MOVE_FLAG_CAN_PROTECT",

@@ -2,13 +2,13 @@
     "name": "Ice Fang",
     "description": [
         "The user bites with\n",
-        "cold-infused fangs.\n",
-        "It may also make the\n",
-        "foe flinch or freeze.\n"
+        "cold-infused fangs. It\n",
+        "may also make the foe\n",
+        "flinch or freeze.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_ICE",
-    "power": 65,
+    "power": 70,
     "accuracy": 95,
     "pp": 15,
     "effect": {

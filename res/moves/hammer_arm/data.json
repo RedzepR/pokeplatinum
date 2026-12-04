@@ -1,16 +1,14 @@
 {
     "name": "Hammer Arm",
     "description": [
-        "The user swings and\n",
-        "hits with its strong\n",
-        "and heavy fist.\n",
-        "It lowers the user’s\n",
-        "Speed, however."
+        "Hits the target.\n",
+        "Lowers user Speed one\n",
+        "stage. Never misses.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_FIGHTING",
     "power": 100,
-    "accuracy": 90,
+    "accuracy": 0,
     "pp": 10,
     "effect": {
         "type": "BATTLE_EFFECT_SPEED_DOWN_HIT",

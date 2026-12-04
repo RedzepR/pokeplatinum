@@ -69,4 +69,5 @@ _164:
     WaitButtonABTime 30
 
 _181:
+    ClearFieldHazards
     End 

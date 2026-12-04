@@ -1,19 +1,19 @@
 {
     "name": "Poison Fang",
     "description": [
-        "The user bites the\n",
-        "foe with toxic fangs.\n",
-        "It may also leave the\n",
-        "foe badly poisoned.\n"
+        "The user bites the foe\n",
+        "with toxic fangs. It\n",
+        "may also leave the foe\n",
+        "badly poisoned.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_POISON",
-    "power": 50,
+    "power": 60,
     "accuracy": 100,
     "pp": 15,
     "effect": {
         "type": "BATTLE_EFFECT_BADLY_POISON_HIT",
-        "chance": 30
+        "chance": 50
     },
     "range": "RANGE_SINGLE_TARGET",
     "priority": 0,

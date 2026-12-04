@@ -344,6 +344,35 @@ static void BattleAI_SetHeldItem(BattleContext *battleCtx, u8 battler, u16 item)
 static void BattleScript_GetExpTask(SysTask *task, void *inData);
 static void BattleScript_CatchMonTask(SysTask *task, void *inData);
 
+static BOOL BtlCmd_SelectSideBoostTarget(BattleSystem *battleSys, BattleContext *battleCtx)
+{
+    BattleScript_Iter(battleCtx, 1);
+    int partner = BattleScript_Read(battleCtx);
+    int jump = BattleScript_Read(battleCtx);
+    int target = partner ? BattleSystem_GetPartner(battleSys, battleCtx->attacker) : battleCtx->attacker;
+    if (target >= BattleSystem_GetMaxBattlers(battleSys)
+        || (partner && target == battleCtx->attacker)
+        || battleCtx->battleMons[target].curHP == 0) {
+        BattleScript_Iter(battleCtx, jump);
+    } else {
+        battleCtx->sideEffectMon = target;
+        battleCtx->sideEffectType = SIDE_EFFECT_TYPE_DIRECT;
+    }
+    return FALSE;
+}
+
+static BOOL BtlCmd_ClearFieldHazards(BattleSystem *battleSys, BattleContext *battleCtx)
+{
+    BattleScript_Iter(battleCtx, 1);
+    for (int side = 0; side < 2; side++) {
+        battleCtx->sideConditionsMask[side] &= ~(SIDE_CONDITION_SPIKES | SIDE_CONDITION_TOXIC_SPIKES | SIDE_CONDITION_STEALTH_ROCK);
+        battleCtx->sideConditions[side].spikesLayers = 0;
+        battleCtx->sideConditions[side].toxicSpikesLayers = 0;
+    }
+    battleCtx->fieldConditionsMask &= ~FIELD_CONDITION_DEEP_FOG;
+    return FALSE;
+}
+
 static const BtlCmd sBattleCommands[] = {
 #include "data/scripts/btlcmd.h"
 };
@@ -1374,6 +1403,10 @@ static void BattleScript_CalcMoveDamage(BattleSystem *battleSys, BattleContext *
 static BOOL BtlCmd_CalcDamage(BattleSystem *battleSys, BattleContext *battleCtx)
 {
     BattleScript_Iter(battleCtx, 1);
+    if (CURRENT_MOVE_DATA.effect == BATTLE_EFFECT_ESCALATING_THREE_HIT) {
+        battleCtx->movePower = CURRENT_MOVE_DATA.power * (battleCtx->multiHitNumHits - battleCtx->multiHitCounter + 1);
+    }
+
 
     BattleScript_CalcMoveDamage(battleSys, battleCtx);
     battleCtx->damage = BattleSystem_CalcDamageVariance(battleSys, battleCtx, battleCtx->damage);
@@ -4361,6 +4394,14 @@ static BOOL BtlCmd_TryOHKOMove(BattleSystem *battleSys, BattleContext *battleCtx
     BattleScript_Iter(battleCtx, 1);
     battleCtx->battleStatusMask |= SYSCTL_NONSTANDARD_ACC_CHECK;
 
+    if (battleCtx->moveCur == MOVE_SHEER_COLD && MON_HAS_TYPE(battleCtx->defender, TYPE_ICE)) {
+        battleCtx->moveStatusFlags |= MOVE_STATUS_INEFFECTIVE;
+        return FALSE;
+    }
+    int baseAccuracy = CURRENT_MOVE_DATA.accuracy;
+    if (battleCtx->moveCur == MOVE_SHEER_COLD && !MON_HAS_TYPE(battleCtx->attacker, TYPE_ICE)) {
+        baseAccuracy = 20;
+    }
     if (Battler_IgnorableAbility(battleCtx, battleCtx->attacker, battleCtx->defender, ABILITY_STURDY) == TRUE) {
         battleCtx->moveStatusFlags |= MOVE_STATUS_STURDY;
     } else {
@@ -4369,7 +4410,7 @@ static BOOL BtlCmd_TryOHKOMove(BattleSystem *battleSys, BattleContext *battleCtx
             && Battler_Ability(battleCtx, battleCtx->defender) != ABILITY_NO_GUARD) {
             // Use the usual OHKO accuracy check: scale upwards with the difference between the attacker and
             // defender's levels.
-            hit = CURRENT_MOVE_DATA.accuracy + (ATTACKING_MON.level - DEFENDING_MON.level);
+            hit = baseAccuracy + (ATTACKING_MON.level - DEFENDING_MON.level);
 
             if ((BattleSystem_RandNext(battleSys) % 100) < hit && ATTACKING_MON.level >= DEFENDING_MON.level) {
                 hit = TRUE;
@@ -4386,7 +4427,7 @@ static BOOL BtlCmd_TryOHKOMove(BattleSystem *battleSys, BattleContext *battleCtx
                 hit = TRUE;
             } else {
                 // Fallback to the usual OHKO accuracy check, for some reason.
-                hit = CURRENT_MOVE_DATA.accuracy + (ATTACKING_MON.level - DEFENDING_MON.level);
+                hit = baseAccuracy + (ATTACKING_MON.level - DEFENDING_MON.level);
 
                 if ((BattleSystem_RandNext(battleSys) % 100) < hit && ATTACKING_MON.level >= DEFENDING_MON.level) {
                     hit = TRUE;
@@ -4615,7 +4656,7 @@ static BOOL BtlCmd_TryDisable(BattleSystem *battleSys, BattleContext *battleCtx)
         && DEFENDER_LAST_MOVE) {
         battleCtx->msgMoveTemp = DEFENDER_LAST_MOVE;
         DEFENDING_MON.moveEffectsData.disabledMove = battleCtx->msgMoveTemp;
-        DEFENDING_MON.moveEffectsData.disabledTurns = BattleSystem_RandNext(battleSys) % 4 + 3; // range: [3-6]
+        DEFENDING_MON.moveEffectsData.disabledTurns = 4; // Fixed modern Disable duration.
     } else {
         BattleScript_Iter(battleCtx, jumpOnFail);
     }
@@ -4763,7 +4804,7 @@ static BOOL BtlCmd_TryEncore(BattleSystem *battleSys, BattleContext *battleCtx)
         battleCtx->msgMoveTemp = DEFENDER_LAST_MOVE;
         DEFENDING_MON.moveEffectsData.encoredMove = battleCtx->msgMoveTemp;
         DEFENDING_MON.moveEffectsData.encoredMoveSlot = moveSlot;
-        DEFENDING_MON.moveEffectsData.encoredTurns = BattleSystem_RandNext(battleSys) % 5 + 3; // range: [3-7]
+        DEFENDING_MON.moveEffectsData.encoredTurns = 3; // Fixed modern Encore duration.
     } else {
         battleCtx->moveStatusFlags |= MOVE_STATUS_FAILED;
         BattleScript_Iter(battleCtx, jumpOnFail);
@@ -6048,7 +6089,7 @@ static BOOL BtlCmd_CalcHiddenPowerParams(BattleSystem *battleSys, BattleContext 
         | ((ATTACKING_MON.spAttackIV & 1) << 4)
         | ((ATTACKING_MON.spDefenseIV & 1) << 5);
 
-    battleCtx->movePower = battleCtx->movePower * 40 / 63 + 30;
+    battleCtx->movePower = 60;
     battleCtx->moveType = battleCtx->moveType * 15 / 63 + 1;
 
     if (battleCtx->moveType >= TYPE_MYSTERY) {
@@ -6099,6 +6140,7 @@ static BOOL BtlCmd_TryFutureSight(BattleSystem *battleSys, BattleContext *battle
         battleCtx->fieldConditions.futureSightTurns[battleCtx->defender] = 3;
         battleCtx->fieldConditions.futureSightMove[battleCtx->defender] = battleCtx->moveCur;
         battleCtx->fieldConditions.futureSightAttacker[battleCtx->defender] = battleCtx->attacker;
+        battleCtx->fieldConditions.futureSightSource[battleCtx->defender] = ATTACKING_MON;
 
         // Calculate the damage at the time of Future Sight setup.
         // Do not check for type effectiveness nor crits.
@@ -6229,17 +6271,11 @@ static BOOL BtlCmd_BeatUp(BattleSystem *battleSys, BattleContext *battleCtx)
     form = Pokemon_GetValue(mon, MON_DATA_FORM, NULL);
     level = Pokemon_GetValue(mon, MON_DATA_LEVEL, NULL);
 
-    battleCtx->damage = SpeciesData_GetFormValue(species, form, SPECIES_DATA_BASE_ATK);
-    battleCtx->damage *= CURRENT_MOVE_DATA.power;
-    battleCtx->damage *= (level * 2 / 5) + 2;
-    battleCtx->damage /= SpeciesData_GetFormValue(DEFENDING_MON.species, DEFENDING_MON.formNum, SPECIES_DATA_BASE_DEF);
-    battleCtx->damage /= 50;
-    battleCtx->damage += 2;
-    battleCtx->damage *= battleCtx->criticalMul;
-
-    if (battleCtx->turnFlags[battleCtx->attacker].helpingHand) {
-        battleCtx->damage = battleCtx->damage * 15 / 10;
-    }
+    int basePower = SpeciesData_GetFormValue(species, form, SPECIES_DATA_BASE_ATK) / 10 + 5;
+    int side = BattleSystem_GetBattlerSide(battleSys, battleCtx->defender);
+    battleCtx->damage = BattleSystem_CalcMoveDamage(battleSys, battleCtx, battleCtx->moveCur,
+        battleCtx->sideConditionsMask[side], battleCtx->fieldConditionsMask,
+        basePower, 0, battleCtx->attacker, battleCtx->defender, battleCtx->criticalMul);
 
     battleCtx->damage = BattleSystem_CalcDamageVariance(battleSys, battleCtx, battleCtx->damage);
     battleCtx->damage *= -1;
@@ -7550,7 +7586,7 @@ static BOOL BtlCmd_TryFeint(BattleSystem *battleSys, BattleContext *battleCtx)
     BattleScript_Iter(battleCtx, 1);
     int jumpOnFail = BattleScript_Read(battleCtx);
 
-    if (DEFENDER_TURN_FLAGS.protecting == FALSE) {
+    if (FALSE) {
         BattleScript_Iter(battleCtx, jumpOnFail);
     }
 
@@ -8122,7 +8158,7 @@ static BOOL BtlCmd_CalcNaturalGiftParams(BattleSystem *battleSys, BattleContext 
 
     int power = Battler_NaturalGiftPower(battleCtx, battleCtx->attacker);
     if (power) {
-        battleCtx->movePower = power;
+        battleCtx->movePower = power + 20;
         battleCtx->moveType = Battler_NaturalGiftType(battleCtx, battleCtx->attacker);
     } else {
         BattleScript_Iter(battleCtx, jumpInvalidItem);
@@ -8428,40 +8464,9 @@ static BOOL BtlCmd_CheckChatterActivation(BattleSystem *battleSys, BattleContext
 {
     BattleScript_Iter(battleCtx, 1);
     int jumpNoEffect = BattleScript_Read(battleCtx);
-
-    if (ATTACKING_MON.species == SPECIES_CHATOT
-        && DEFENDING_MON.curHP
-        && (ATTACKING_MON.statusVolatile & VOLATILE_CONDITION_TRANSFORM) == FALSE) {
-        int chatter;
-        if ((BattleSystem_GetBattleStatusMask(battleSys) & BATTLE_STATUS_RECORDING) == FALSE) {
-            chatter = Sound_GetChatterActivationParameter(BattleSystem_GetChatotCry(battleSys, battleCtx->attacker));
-        } else {
-            chatter = BattleSystem_GetRecordedChatter(battleSys, battleCtx->attacker);
-        }
-
-        u16 effectChance;
-        switch (chatter) {
-        default:
-        case 0:
-            effectChance = 0;
-            break;
-
-        case 1:
-            effectChance = 10;
-            break;
-
-        case 2:
-            effectChance = 30;
-            break;
-        }
-
-        if (BattleSystem_RandNext(battleSys) % 100 > effectChance) {
-            BattleScript_Iter(battleCtx, jumpNoEffect);
-        }
-    } else {
+    if (DEFENDING_MON.curHP == 0 || BattleSystem_SheerForceApplies(battleCtx, battleCtx->attacker, battleCtx->moveCur)) {
         BattleScript_Iter(battleCtx, jumpNoEffect);
     }
-
     return FALSE;
 }
 

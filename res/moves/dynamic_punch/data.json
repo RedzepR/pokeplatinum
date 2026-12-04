@@ -1,16 +1,14 @@
 {
     "name": "DynamicPunch",
     "description": [
-        "The foe is punched\n",
-        "with the user’s full,\n",
-        "concentrated power.\n",
-        "It confuses the foe\n",
-        "if it hits."
+        "Hits the target.\n",
+        "Causes confusion on a\n",
+        "successful hit.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_FIGHTING",
     "power": 100,
-    "accuracy": 50,
+    "accuracy": 60,
     "pp": 5,
     "effect": {
         "type": "BATTLE_EFFECT_CONFUSE_HIT",

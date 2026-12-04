@@ -1,10 +1,9 @@
 {
     "name": "Howl",
     "description": [
-        "The user howls loudly\n",
-        "to raise its spirit,\n",
-        "boosting its Attack\n",
-        "stat.\n"
+        "Raises Attack one\n",
+        "stage for the user\n",
+        "and its active ally.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_NORMAL",
@@ -12,10 +11,10 @@
     "accuracy": 0,
     "pp": 40,
     "effect": {
-        "type": "BATTLE_EFFECT_ATK_UP",
+        "type": "BATTLE_EFFECT_SIDE_ATK_UP",
         "chance": 0
     },
-    "range": "RANGE_USER",
+    "range": "RANGE_USER_SIDE",
     "priority": 0,
     "flags": [
         "MOVE_FLAG_CAN_SNATCH"

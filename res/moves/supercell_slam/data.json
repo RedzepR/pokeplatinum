@@ -1,0 +1,31 @@
+{
+    "name": "Supercell Slam",
+    "description": [
+        "Hits the target. If it\n",
+        "misses, the user\n",
+        "takes crash damage.\n"
+    ],
+    "class": "CLASS_PHYSICAL",
+    "type": "TYPE_ELECTRIC",
+    "power": 130,
+    "accuracy": 95,
+    "pp": 15,
+    "effect": {
+        "type": "BATTLE_EFFECT_CRASH_ON_MISS",
+        "chance": 15
+    },
+    "range": "RANGE_SINGLE_TARGET",
+    "priority": 0,
+    "flags": [
+        "MOVE_FLAG_MAKES_CONTACT",
+        "MOVE_FLAG_CAN_PROTECT",
+        "MOVE_FLAG_CAN_MIRROR_MOVE",
+        "MOVE_FLAG_TRIGGERS_KINGS_ROCK",
+        "MOVE_FLAG_HIDES_HP_GAUGES",
+        "MOVE_FLAG_HIDES_SHADOWS"
+    ],
+    "contest": {
+        "effect": "CONTEST_EFFECT_FINAL_PERFORMANCE_ADVANTAGE",
+        "type": "CONTEST_TYPE_TOUGH"
+    }
+}

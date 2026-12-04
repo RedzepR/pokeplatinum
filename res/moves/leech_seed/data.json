@@ -1,11 +1,10 @@
 {
     "name": "Leech Seed",
     "description": [
-        "A seed is planted on\n",
-        "the foe. It steals\n",
-        "some HP from the foe\n",
-        "to heal the user on\n",
-        "every turn."
+        "Priority +1. Seeds the\n",
+        "target, draining HP\n",
+        "each turn to heal the\n",
+        "user.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_GRASS",
@@ -17,7 +16,7 @@
         "chance": 0
     },
     "range": "RANGE_SINGLE_TARGET",
-    "priority": 0,
+    "priority": 1,
     "flags": [
         "MOVE_FLAG_CAN_PROTECT",
         "MOVE_FLAG_CAN_MAGIC_COAT",

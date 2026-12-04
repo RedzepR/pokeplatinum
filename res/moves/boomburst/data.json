@@ -1,0 +1,29 @@
+{
+    "name": "Boomburst",
+    "description": [
+        "A booming sound hits\n",
+        "all nearby Pokémon,\n",
+        "including allies.\n"
+    ],
+    "class": "CLASS_SPECIAL",
+    "type": "TYPE_NORMAL",
+    "power": 140,
+    "accuracy": 100,
+    "pp": 10,
+    "effect": {
+        "type": "BATTLE_EFFECT_HIT",
+        "chance": 0
+    },
+    "range": "RANGE_ALL_ADJACENT",
+    "priority": 0,
+    "flags": [
+        "MOVE_FLAG_CAN_PROTECT",
+        "MOVE_FLAG_CAN_MIRROR_MOVE",
+        "MOVE_FLAG_TRIGGERS_KINGS_ROCK",
+        "MOVE_FLAG_HIDES_SHADOWS"
+    ],
+    "contest": {
+        "effect": "CONTEST_EFFECT_MAX_VOLTAGE_ADVANTAGE",
+        "type": "CONTEST_TYPE_TOUGH"
+    }
+}

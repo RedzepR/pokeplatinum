@@ -4,12 +4,12 @@
         "The user draws up to\n",
         "the foe disarmingly,\n",
         "then throws a sucker\n",
-        "punch.\n",
-        "It hits without fail."
+        "punch. It hits without\n",
+        "fail.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_DARK",
-    "power": 60,
+    "power": 70,
     "accuracy": 0,
     "pp": 20,
     "effect": {

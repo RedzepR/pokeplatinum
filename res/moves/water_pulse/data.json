@@ -3,9 +3,8 @@
     "description": [
         "The user attacks the\n",
         "foe with a pulsing\n",
-        "blast of water.\n",
-        "It may also confuse\n",
-        "the foe."
+        "blast of water. It may\n",
+        "also confuse the foe.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_WATER",

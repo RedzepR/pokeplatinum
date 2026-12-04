@@ -1,10 +1,9 @@
 {
     "name": "Trump Card",
     "description": [
-        "The fewer PP this\n",
-        "move has, the more\n",
-        "power it has for\n",
-        "attack.\n"
+        "The fewer PP this move\n",
+        "has, the more power it\n",
+        "has for attack.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_NORMAL",

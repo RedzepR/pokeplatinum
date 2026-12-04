@@ -1,10 +1,9 @@
 {
     "name": "Rock Throw",
     "description": [
-        "The user picks up\n",
-        "and throws a small\n",
-        "rock at the foe to\n",
-        "attack.\n"
+        "The user picks up and\n",
+        "throws a small rock at\n",
+        "the foe to attack.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_ROCK",

@@ -1,22 +1,19 @@
 {
     "name": "Poison Sting",
     "description": [
-        "The foe is stabbed\n",
-        "with a poisonous\n",
-        "barb of some sort.\n",
-        "It may also poison\n",
-        "the target."
+        "Hits both foes. 30%\n",
+        "chance to poison.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_POISON",
-    "power": 15,
+    "power": 20,
     "accuracy": 100,
     "pp": 35,
     "effect": {
         "type": "BATTLE_EFFECT_POISON_HIT",
         "chance": 30
     },
-    "range": "RANGE_SINGLE_TARGET",
+    "range": "RANGE_ADJACENT_OPPONENTS",
     "priority": 0,
     "flags": [
         "MOVE_FLAG_CAN_PROTECT",

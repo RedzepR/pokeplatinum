@@ -900,6 +900,17 @@ static u8 Shop_SelectBuyMenu(ShopMenu *shopMenu)
         shopMenu->itemAmount = 1;
         shopMenu->itemPrice = Shop_GetItemPrice(shopMenu, shopMenu->itemId);
 
+        if ((shopMenu->martType == MART_TYPE_NORMAL || shopMenu->martType == MART_TYPE_FRONTIER)
+            && Item_IsTM(shopMenu->itemId)) {
+            if (Bag_GetItemQuantity(shopMenu->destInventory, shopMenu->itemId, HEAP_ID_FIELD2) != 0) {
+                string = MessageLoader_GetNewString(shopMenu->msgLoader, Shop_Text_AlreadyOwnTM);
+                StringTemplate_Format(shopMenu->strTemplate, shopMenu->string, string);
+                String_Free(string);
+                shopMenu->fieldMsgPrinterId = FieldMessage_Print(&shopMenu->windows[SHOP_WINDOW_MESSAGE], shopMenu->string, shopMenu->options, TRUE);
+                return SHOP_STATE_FINISH_PURCHASE;
+            }
+        }
+
         currMoney = Shop_GetCurrentMoney(shopMenu);
 
         if (currMoney < shopMenu->itemPrice) {
@@ -917,6 +928,12 @@ static u8 Shop_SelectBuyMenu(ShopMenu *shopMenu)
         }
 
         if (shopMenu->martType == MART_TYPE_DECOR) {
+            Sound_PlayEffect(SE_CONFIRM_sseq_3);
+            return Shop_ShowPurchaseMessage(shopMenu);
+        }
+
+        if ((shopMenu->martType == MART_TYPE_NORMAL || shopMenu->martType == MART_TYPE_FRONTIER)
+            && Item_IsTM(shopMenu->itemId)) {
             Sound_PlayEffect(SE_CONFIRM_sseq_3);
             return Shop_ShowPurchaseMessage(shopMenu);
         }
@@ -1040,9 +1057,9 @@ static u8 Shop_ShowPurchaseMessage(ShopMenu *shopMenu)
     BOOL canFitItem;
 
     if (shopMenu->martType == MART_TYPE_NORMAL) {
-        canFitItem = Bag_CanFitItem(shopMenu->destInventory, shopMenu->itemId, shopMenu->itemAmount, HEAP_ID_FIELD2);
+        canFitItem = Bag_CanBuyItem(shopMenu->destInventory, shopMenu->itemId, shopMenu->itemAmount, HEAP_ID_FIELD2);
     } else if (shopMenu->martType == MART_TYPE_FRONTIER) {
-        canFitItem = Bag_CanFitItem(shopMenu->destInventory, shopMenu->itemId, shopMenu->itemAmount, HEAP_ID_FIELD2);
+        canFitItem = Bag_CanBuyItem(shopMenu->destInventory, shopMenu->itemId, shopMenu->itemAmount, HEAP_ID_FIELD2);
     } else if (shopMenu->martType == MART_TYPE_DECOR) {
         if (Underground_GetGoodsCountPC(shopMenu->destInventory) == MAX_GOODS_PC_SLOTS) {
             canFitItem = FALSE;

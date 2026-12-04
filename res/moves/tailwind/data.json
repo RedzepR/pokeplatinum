@@ -1,17 +1,15 @@
 {
     "name": "Tailwind",
     "description": [
-        "The user whips up a\n",
-        "turbulent whirlwind\n",
-        "that ups the Speed\n",
-        "of all party Pokémon\n",
-        "for three turns."
+        "Doubles the user’s\n",
+        "side’s Speed for four\n",
+        "turns.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_FLYING",
     "power": 0,
     "accuracy": 0,
-    "pp": 30,
+    "pp": 15,
     "effect": {
         "type": "BATTLE_EFFECT_DOUBLE_SPEED_3_TURNS",
         "chance": 0

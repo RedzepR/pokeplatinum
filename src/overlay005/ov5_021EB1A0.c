@@ -9,6 +9,7 @@
 
 #include "overlay005/field_effect_manager.h"
 #include "overlay005/object_event_gfx_data.h"
+#include "overlay005/pokemon_follower.h"
 #include "overlay005/ov5_021ECA70.h"
 #include "overlay005/ov5_021ECC20.h"
 #include "overlay005/ov5_021ECE40.h"
@@ -246,14 +247,16 @@ void ov5_021EB398(MapObject *mapObj)
         return;
     }
 
-    v0 = MapObject_GetFacingDir(mapObj);
-    v1 = sub_02062A14(mapObj);
+    if (!PokemonFollower_AnimateIdle(mapObj, v3)) {
+        v0 = MapObject_GetFacingDir(mapObj);
+        v1 = sub_02062A14(mapObj);
 
-    GF_ASSERT(v1 < (0x8 + 1));
-    Unk_ov5_021FF3D4[v1](mapObj, v3, v2, v0);
+        GF_ASSERT(v1 < (0x8 + 1));
+        Unk_ov5_021FF3D4[v1](mapObj, v3, v2, v0);
 
-    v2->unk_02 = v0;
-    v2->unk_03 = sub_02062A14(mapObj);
+        v2->unk_02 = v0;
+        v2->unk_03 = sub_02062A14(mapObj);
+    }
 
     ov5_021EDEB4(mapObj, v3);
     ov5_021EC6C0(mapObj, v3);

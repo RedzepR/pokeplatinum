@@ -1063,7 +1063,12 @@ static void BattleControllerPlayer_CheckFieldConditions(BattleSystem *battleSys,
                 side = battleCtx->fieldConditionCheckTemp;
 
                 if (battleCtx->sideConditionsMask[side] & SIDE_CONDITION_TAILWIND) {
-                    battleCtx->sideConditionsMask[side] -= SIDE_CONDITION_TAILWIND_SHIFT;
+                    if (battleCtx->sideConditions[side].tailwindTurns == 0) {
+                        battleCtx->sideConditions[side].tailwindTurns = 4;
+                    }
+                    if (--battleCtx->sideConditions[side].tailwindTurns == 0) {
+                        battleCtx->sideConditionsMask[side] &= ~SIDE_CONDITION_TAILWIND;
+                    }
 
                     if ((battleCtx->sideConditionsMask[side] & SIDE_CONDITION_TAILWIND) == FALSE) {
                         PrepareSubroutineSequence(battleCtx, subscript_tailwind_end);
@@ -1799,7 +1804,7 @@ static void BattleControllerPlayer_CheckSideConditions(BattleSystem *battleSys, 
                 battleCtx->msgBattlerTemp = battler;
                 battleCtx->msgAttacker = battleCtx->fieldConditions.futureSightAttacker[battler];
                 battleCtx->msgMoveTemp = battleCtx->fieldConditions.futureSightMove[battler];
-                battleCtx->hpCalcTemp = battleCtx->fieldConditions.futureSightDamage[battler];
+                battleCtx->hpCalcTemp = BattleSystem_CalcDelayedDamage(battleSys, battleCtx, battler);
 
                 PrepareSubroutineSequence(battleCtx, subscript_future_sight_damage);
                 return;
@@ -2913,6 +2918,13 @@ static int BattleControllerPlayer_CheckMoveHitAccuracy(BattleSystem *battleSys, 
         sumStages = 12;
     }
 
+    if ((move == MOVE_STOMP || move == MOVE_BODY_SLAM || move == MOVE_DRAGON_RUSH)
+        && (battleCtx->battleMons[defender].moveEffectsMask & MOVE_EFFECT_MINIMIZE)) {
+        return 0;
+    }
+    if (move == MOVE_TOXIC && MON_HAS_TYPE(attacker, TYPE_POISON)) {
+        return 0;
+    }
     u16 hitRate = MOVE_DATA(move).accuracy;
     if (hitRate == 0) {
         return 0;
@@ -2928,7 +2940,7 @@ static int BattleControllerPlayer_CheckMoveHitAccuracy(BattleSystem *battleSys, 
         return 0;
     }
 
-    if (NO_CLOUD_NINE && WEATHER_IS_SUN && MOVE_DATA(move).effect == BATTLE_EFFECT_THUNDER) {
+    if (NO_CLOUD_NINE && WEATHER_IS_SUN && (MOVE_DATA(move).effect == BATTLE_EFFECT_THUNDER || MOVE_DATA(move).effect == BATTLE_EFFECT_HURRICANE)) {
         hitRate = 50;
     }
 
@@ -3038,7 +3050,7 @@ static int BattleControllerPlayer_CheckMoveHitOverrides(BattleSystem *battleSys,
     }
 
     if (NO_CLOUD_NINE) {
-        if (WEATHER_IS_RAIN && MOVE_DATA(move).effect == BATTLE_EFFECT_THUNDER) {
+        if (WEATHER_IS_RAIN && (MOVE_DATA(move).effect == BATTLE_EFFECT_THUNDER || MOVE_DATA(move).effect == BATTLE_EFFECT_HURRICANE)) {
             battleCtx->moveStatusFlags &= ~MOVE_STATUS_MISSED;
         }
 
@@ -3928,6 +3940,7 @@ static void BattleControllerPlayer_LoopSpreadMoves(BattleSystem *battleSys, Batt
                 if (((battlerType & BATTLER_THEM) && (BattlerData_GetBattlerType(battlerData) & BATTLER_THEM) == FALSE)
                     || ((battlerType & BATTLER_THEM) == FALSE && (BattlerData_GetBattlerType(battlerData) & BATTLER_THEM))) {
                     BattleSystem_SetupLoop(battleSys, battleCtx);
+                    BattleSystem_ResetTargetHits(battleCtx);
                     battleCtx->defender = battler;
                     battleCtx->command = BATTLE_CONTROL_BEFORE_MOVE;
                     break;
@@ -3948,6 +3961,7 @@ static void BattleControllerPlayer_LoopSpreadMoves(BattleSystem *battleSys, Batt
                 && battleCtx->battleMons[battler].curHP
                 && battler != battleCtx->attacker) {
                 BattleSystem_SetupLoop(battleSys, battleCtx);
+                    BattleSystem_ResetTargetHits(battleCtx);
                 battleCtx->defender = battler;
                 battleCtx->command = BATTLE_CONTROL_BEFORE_MOVE;
                 break;

@@ -4,8 +4,8 @@
         "The user flings its\n",
         "held item at the foe\n",
         "to attack. Its power\n",
-        "and effects depend\n",
-        "on the item."
+        "and effects depend on\n",
+        "the item.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_DARK",

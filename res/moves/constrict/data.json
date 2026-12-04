@@ -3,9 +3,9 @@
     "description": [
         "The foe is attacked\n",
         "with long, creeping\n",
-        "tentacles or vines.\n",
-        "It may also lower the\n",
-        "target’s Speed."
+        "tentacles or vines. It\n",
+        "may also lower the\n",
+        "target’s Speed.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_NORMAL",

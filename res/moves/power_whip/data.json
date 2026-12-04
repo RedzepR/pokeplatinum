@@ -1,18 +1,16 @@
 {
     "name": "Power Whip",
     "description": [
-        "The user violently\n",
-        "whirls its vines or\n",
-        "tentacles to harshly\n",
-        "lash the foe.\n"
+        "Hits the target. High\n",
+        "critical-hit ratio.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_GRASS",
     "power": 120,
-    "accuracy": 85,
+    "accuracy": 90,
     "pp": 10,
     "effect": {
-        "type": "BATTLE_EFFECT_HIT",
+        "type": "BATTLE_EFFECT_HIGH_CRITICAL",
         "chance": 0
     },
     "range": "RANGE_SINGLE_TARGET",

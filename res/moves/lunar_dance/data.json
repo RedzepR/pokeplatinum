@@ -1,11 +1,9 @@
 {
     "name": "Lunar Dance",
     "description": [
-        "The user faints. In\n",
-        "return, the Pokémon\n",
-        "taking its place will\n",
-        "have its status and\n",
-        "HP fully restored."
+        "User faints to fully\n",
+        "heal a replacement’s\n",
+        "HP, PP and status.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_PSYCHIC",
@@ -19,6 +17,7 @@
     "range": "RANGE_USER",
     "priority": 0,
     "flags": [
+        "MOVE_FLAG_CAN_SNATCH",
         "MOVE_FLAG_HIDES_SHADOWS"
     ],
     "contest": {

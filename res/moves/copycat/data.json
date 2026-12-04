@@ -5,7 +5,7 @@
         "move used immediately\n",
         "before it. The move\n",
         "fails if no other move\n",
-        "has been used yet."
+        "has been used yet.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_NORMAL",

@@ -2,10 +2,10 @@
     "name": "Psycho Boost",
     "description": [
         "The user attacks the\n",
-        "foe at full power.\n",
-        "The attack’s recoil\n",
+        "foe at full power. The\n",
+        "attack’s recoil\n",
         "sharply reduces the\n",
-        "user’s Sp. Atk stat."
+        "user’s Sp. Atk stat.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_PSYCHIC",

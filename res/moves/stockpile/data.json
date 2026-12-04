@@ -1,11 +1,11 @@
 {
     "name": "Stockpile",
     "description": [
-        "The user charges\n",
-        "up power, and raises\n",
+        "The user charges up\n",
+        "power, and raises\n",
         "both its Defense and\n",
         "Sp. Def. The move can\n",
-        "be used three times."
+        "be used three times.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_NORMAL",

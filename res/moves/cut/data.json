@@ -1,19 +1,18 @@
 {
     "name": "Cut",
     "description": [
-        "The foe is cut with a\n",
-        "scythe or a claw.\n",
-        "It can also be used\n",
-        "to cut down thin\n",
-        "trees."
+        "Hits and steals the\n",
+        "target’s item if\n",
+        "empty-handed. Cuts\n",
+        "thin trees.\n"
     ],
     "class": "CLASS_PHYSICAL",
-    "type": "TYPE_NORMAL",
+    "type": "TYPE_STEEL",
     "power": 50,
-    "accuracy": 95,
+    "accuracy": 100,
     "pp": 30,
     "effect": {
-        "type": "BATTLE_EFFECT_HIT",
+        "type": "BATTLE_EFFECT_STEAL_HELD_ITEM",
         "chance": 0
     },
     "range": "RANGE_SINGLE_TARGET",

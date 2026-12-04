@@ -1,16 +1,14 @@
 {
     "name": "Iron Tail",
     "description": [
-        "The foe is slammed\n",
-        "with a steel-hard\n",
-        "tail. It may also\n",
-        "lower the target’s\n",
-        "Defense stat."
+        "Hits the target. 30%\n",
+        "chance to lower\n",
+        "Defense.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_STEEL",
     "power": 100,
-    "accuracy": 75,
+    "accuracy": 95,
     "pp": 15,
     "effect": {
         "type": "BATTLE_EFFECT_LOWER_DEFENSE_HIT",

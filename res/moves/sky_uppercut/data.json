@@ -1,10 +1,8 @@
 {
     "name": "Sky Uppercut",
     "description": [
-        "The user attacks the\n",
-        "foe with an uppercut\n",
-        "thrown skyward\n",
-        "with force.\n"
+        "Hits the target, even\n",
+        "during Fly or Bounce.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_FIGHTING",

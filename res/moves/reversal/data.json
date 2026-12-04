@@ -3,8 +3,8 @@
     "description": [
         "An all-out attack\n",
         "that becomes more\n",
-        "powerful the less\n",
-        "HP the user has.\n"
+        "powerful the less HP\n",
+        "the user has.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_FIGHTING",

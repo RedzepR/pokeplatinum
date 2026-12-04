@@ -4,12 +4,12 @@
         "The foe is scorched\n",
         "with an intense blast\n",
         "of fire. The target\n",
-        "may also be left with\n",
-        "a burn."
+        "may also be left with a\n",
+        "burn.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_FIRE",
-    "power": 95,
+    "power": 90,
     "accuracy": 100,
     "pp": 15,
     "effect": {

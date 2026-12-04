@@ -1,10 +1,8 @@
 {
     "name": "Rolling Kick",
     "description": [
-        "The user cuts a\n",
-        "quick spin and lashes\n",
-        "out with a sharp\n",
-        "kick.\n"
+        "Hits the target. 30%\n",
+        "chance to flinch.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_FIGHTING",

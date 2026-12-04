@@ -1,11 +1,10 @@
 {
     "name": "Shadow Force",
     "description": [
-        "The user disappears,\n",
-        "then strikes the foe\n",
-        "on the second turn.\n",
-        "It hits even if the\n",
-        "foe used Protect."
+        "Vanishes, then\n",
+        "strikes next turn,\n",
+        "even through\n",
+        "Protect.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_GHOST",

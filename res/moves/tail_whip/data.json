@@ -2,10 +2,10 @@
     "name": "Tail Whip",
     "description": [
         "The user wags its tail\n",
-        "cutely, making the\n",
-        "foe less wary.\n",
-        "The target’s Defense\n",
-        "stat is lowered."
+        "cutely, making the foe\n",
+        "less wary. The\n",
+        "target’s Defense stat\n",
+        "is lowered.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_NORMAL",

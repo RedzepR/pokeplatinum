@@ -1,19 +1,17 @@
 {
     "name": "Mega Punch",
     "description": [
-        "The foe is slugged\n",
-        "by a punch thrown\n",
-        "with muscle-packed\n",
-        "power.\n"
+        "Hits the target. 30%\n",
+        "chance to flinch.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_NORMAL",
     "power": 80,
-    "accuracy": 85,
+    "accuracy": 90,
     "pp": 20,
     "effect": {
-        "type": "BATTLE_EFFECT_HIT",
-        "chance": 0
+        "type": "BATTLE_EFFECT_FLINCH_HIT",
+        "chance": 30
     },
     "range": "RANGE_SINGLE_TARGET",
     "priority": 0,

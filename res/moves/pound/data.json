@@ -3,11 +3,10 @@
     "description": [
         "The foe is physically\n",
         "pounded with a long\n",
-        "tail or a foreleg,\n",
-        "etc.\n"
+        "tail or a foreleg, etc.\n"
     ],
     "class": "CLASS_PHYSICAL",
-    "type": "TYPE_NORMAL",
+    "type": "TYPE_FAIRY",
     "power": 40,
     "accuracy": 100,
     "pp": 35,

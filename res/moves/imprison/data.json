@@ -3,9 +3,9 @@
     "description": [
         "If the foe knows any\n",
         "move also known by\n",
-        "the user, the foe\n",
-        "is prevented\n",
-        "from using it."
+        "the user, the foe is\n",
+        "prevented from using\n",
+        "it.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_PSYCHIC",
@@ -18,7 +18,9 @@
     },
     "range": "RANGE_USER",
     "priority": 0,
-    "flags": [],
+    "flags": [
+        "MOVE_FLAG_CAN_SNATCH"
+    ],
     "contest": {
         "effect": "CONTEST_EFFECT_TWO_VOLTAGE_IN_A_ROW_ADVANTAGE",
         "type": "CONTEST_TYPE_SMART"

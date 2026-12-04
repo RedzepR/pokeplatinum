@@ -1,15 +1,15 @@
 {
     "name": "Assurance",
     "description": [
-        "If the foe has\n",
-        "already taken some\n",
-        "damage in the same\n",
-        "turn, this attack’s\n",
-        "power is doubled."
+        "If the foe has already\n",
+        "taken some damage in\n",
+        "the same turn, this\n",
+        "attack’s power is\n",
+        "doubled.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_DARK",
-    "power": 50,
+    "power": 60,
     "accuracy": 100,
     "pp": 10,
     "effect": {

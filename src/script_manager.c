@@ -5,8 +5,10 @@
 
 #include "constants/approach_type.h"
 #include "constants/battle.h"
+#include "constants/scrcmd.h"
 #include "generated/bg_event_types.h"
 #include "generated/map_headers.h"
+#include "generated/movement_actions.h"
 
 #include "data/field/hidden_items.h"
 #include "field/field_system.h"
@@ -152,6 +154,7 @@ static BOOL FieldTask_RunScript(FieldTask *taskManager)
             String_Free(scriptManager->msgBuf);
             String_Free(scriptManager->tmpBuf);
             scriptManager->magic = 0;
+            taskManager->env = NULL;
             Heap_Free(scriptManager);
 
             if (scriptFunction != NULL) {
@@ -165,6 +168,59 @@ static BOOL FieldTask_RunScript(FieldTask *taskManager)
     }
 
     return FALSE;
+}
+
+BOOL FieldSystem_IsFollowerCutscene(FieldSystem *fieldSystem)
+{
+    for (FieldTask *task = fieldSystem->task; task != NULL; task = task->prev) {
+        if (task->func == FieldTask_RunScript) {
+            ScriptManager *manager = task->env;
+            if (manager != NULL && manager->followerCutscene) {
+                return TRUE;
+            }
+        }
+    }
+    return FALSE;
+}
+
+void FieldSystem_MarkFollowerCutscene(FieldSystem *fieldSystem)
+{
+    for (FieldTask *task = fieldSystem->task; task != NULL; task = task->prev) {
+        if (task->func == FieldTask_RunScript) {
+            ScriptManager *manager = task->env;
+            if (manager != NULL) {
+                manager->followerCutscene = TRUE;
+            }
+        }
+    }
+    // Hide before the first scripted step/camera change, keeping the object
+    // alive so existing movement tasks can finish safely.
+    if (fieldSystem->mapObjMan != NULL) {
+        MapObject *follower = MapObjMan_LocalMapObjByIndex(fieldSystem->mapObjMan, LOCALID_LEAD_MON);
+        if (follower != NULL) {
+            MapObject_SetHidden(follower, TRUE);
+        }
+    }
+}
+
+BOOL ScriptManager_IsFollowerCutsceneMovement(const MapObjectAnimCmd *movement)
+{
+    for (int i = 0; i < 256; i++) {
+        int action = movement[i].movementAction;
+        if (action == MOVEMENT_ACTION_END) {
+            return FALSE;
+        }
+        // Turning, waiting and stationary gestures are ordinary conversation.
+        if (action <= MOVEMENT_ACTION_FACE_EAST
+            || (action >= MOVEMENT_ACTION_WALK_ON_SPOT_SLOWER_NORTH && action <= MOVEMENT_ACTION_JUMP_ON_SPOT_FAST_EAST)
+            || (action >= MOVEMENT_ACTION_DELAY_1 && action <= MOVEMENT_ACTION_DELAY_32)
+            || (action >= MOVEMENT_ACTION_LOCK_DIR && action <= MOVEMENT_ACTION_EMOTE_EXCLAMATION_MARK)
+            || action == MOVEMENT_ACTION_PLAYER_RECEIVE) {
+            continue;
+        }
+        return TRUE;
+    }
+    return TRUE;
 }
 
 static ScriptManager *ScriptManager_New()
@@ -193,6 +249,7 @@ static void ScriptManager_Init(FieldSystem *fieldSystem, ScriptManager *scriptMa
     scriptManager->targetObject = object;
     scriptManager->scriptID = scriptID;
     scriptManager->saveType = saveType;
+    scriptManager->followerCutscene = FieldSystem_IsFollowerCutscene(fieldSystem);
 
     if (object != NULL) {
         *targetID = MapObject_GetLocalID(object);

@@ -3,14 +3,13 @@
     "description": [
         "The user scatters a\n",
         "cloud of paralyzing\n",
-        "powder.\n",
-        "It may paralyze the\n",
-        "target."
+        "powder. It may\n",
+        "paralyze the target.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_GRASS",
     "power": 0,
-    "accuracy": 75,
+    "accuracy": 85,
     "pp": 30,
     "effect": {
         "type": "BATTLE_EFFECT_STATUS_PARALYZE",

@@ -1,11 +1,10 @@
 {
     "name": "Me First",
     "description": [
-        "The user tries to cut\n",
-        "ahead of the foe to\n",
-        "steal and use the\n",
-        "foe’s intended move\n",
-        "with greater power."
+        "Priority +4. Uses the\n",
+        "target’s pending\n",
+        "damaging move at 1.5\n",
+        "times power.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_NORMAL",
@@ -17,7 +16,7 @@
         "chance": 0
     },
     "range": "RANGE_SINGLE_TARGET_ME_FIRST",
-    "priority": 0,
+    "priority": 4,
     "flags": [
         "MOVE_FLAG_CAN_PROTECT"
     ],

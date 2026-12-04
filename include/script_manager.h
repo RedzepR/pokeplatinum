@@ -8,6 +8,7 @@
 
 #include "field/field_system_decl.h"
 #include "overlay005/field_menu.h"
+#include "overlay005/map_object_anim_cmd.h"
 #include "overlay005/save_info_window.h"
 
 #include "bg_window.h"
@@ -170,8 +171,12 @@ typedef struct ScriptManager {
     Window specialCurrencyWindow;
     Window moneyWindow;
     SaveInfoWindow *saveInfoWin;
+    BOOL followerCutscene;
 } ScriptManager;
 
+BOOL FieldSystem_IsFollowerCutscene(FieldSystem *fieldSystem);
+void FieldSystem_MarkFollowerCutscene(FieldSystem *fieldSystem);
+BOOL ScriptManager_IsFollowerCutsceneMovement(const MapObjectAnimCmd *movement);
 void ScriptManager_Set(FieldSystem *fieldSystem, u16 scriptID, MapObject *object);
 void ScriptManager_SetApproachingTrainer(FieldSystem *fieldSystem, MapObject *object, int sightRange, int direction, int scriptID, int trainerID, enum ApproachType approachType, int approachNum);
 void ScriptManager_Start(FieldTask *taskManager, u16 scriptID, MapObject *object, void *saveType);

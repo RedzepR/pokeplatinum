@@ -1,20 +1,17 @@
 {
     "name": "Smog",
     "description": [
-        "The foe is attacked\n",
-        "with a discharge of\n",
-        "filthy gases.\n",
-        "It may also poison\n",
-        "the target."
+        "Hits the target. 10%\n",
+        "chance to poison.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_POISON",
-    "power": 20,
-    "accuracy": 70,
+    "power": 30,
+    "accuracy": 100,
     "pp": 20,
     "effect": {
         "type": "BATTLE_EFFECT_POISON_HIT",
-        "chance": 40
+        "chance": 10
     },
     "range": "RANGE_SINGLE_TARGET",
     "priority": 0,

@@ -1240,3 +1240,13 @@
 _start:
 
     .endif // ASM_BATTLE_SCRIPT_INC
+
+    .macro SelectSideBoostTarget partner, jump
+    .long BTLCMD_SELECTSIDEBOOSTTARGET
+    .long \partner
+    .long (\jump-.) / 4 - 1
+    .endm
+
+    .macro ClearFieldHazards
+    .long BTLCMD_CLEARFIELDHAZARDS
+    .endm

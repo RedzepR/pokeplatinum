@@ -1,17 +1,17 @@
 {
     "name": "Thrash",
     "description": [
-        "The user rampages\n",
-        "and attacks for two\n",
-        "to three turns.\n",
-        "It then becomes\n",
-        "confused, however."
+        "The user rampages and\n",
+        "attacks for two to\n",
+        "three turns. It then\n",
+        "becomes confused,\n",
+        "however.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_NORMAL",
-    "power": 90,
+    "power": 120,
     "accuracy": 100,
-    "pp": 20,
+    "pp": 10,
     "effect": {
         "type": "BATTLE_EFFECT_CONTINUE_AND_CONFUSE_SELF",
         "chance": 0

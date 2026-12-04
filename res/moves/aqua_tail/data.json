@@ -1,19 +1,18 @@
 {
     "name": "Aqua Tail",
     "description": [
-        "The user attacks by\n",
-        "swinging its tail as if\n",
-        "it were a vicious wave\n",
-        "in a raging storm.\n"
+        "Hits the target. 20%\n",
+        "chance to lower\n",
+        "Defense.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_WATER",
     "power": 90,
-    "accuracy": 90,
+    "accuracy": 95,
     "pp": 10,
     "effect": {
-        "type": "BATTLE_EFFECT_HIT",
-        "chance": 0
+        "type": "BATTLE_EFFECT_LOWER_DEFENSE_HIT",
+        "chance": 20
     },
     "range": "RANGE_SINGLE_TARGET",
     "priority": 0,

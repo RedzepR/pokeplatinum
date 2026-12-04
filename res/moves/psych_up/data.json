@@ -2,9 +2,9 @@
     "name": "Psych Up",
     "description": [
         "The user hypnotizes\n",
-        "itself into copying\n",
-        "any stat change\n",
-        "made by the foe.\n"
+        "itself into copying any\n",
+        "stat change made by\n",
+        "the foe.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_NORMAL",
@@ -18,7 +18,6 @@
     "range": "RANGE_SINGLE_TARGET",
     "priority": 0,
     "flags": [
-        "MOVE_FLAG_CAN_SNATCH",
         "MOVE_FLAG_HIDES_HP_GAUGES"
     ],
     "contest": {

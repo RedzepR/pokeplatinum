@@ -4,8 +4,8 @@
         "The foe is thrown\n",
         "using the power of\n",
         "gravity. It inflicts\n",
-        "damage equal to\n",
-        "the user’s level."
+        "damage equal to the\n",
+        "user’s level.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_FIGHTING",

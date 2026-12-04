@@ -1,11 +1,10 @@
 {
     "name": "Natural Gift",
     "description": [
-        "The user draws power\n",
-        "to attack by using\n",
-        "its held Berry.\n",
-        "The Berry determines\n",
-        "its type and power."
+        "Consumes the held\n",
+        "Berry. The Berry sets\n",
+        "this attack’s power\n",
+        "and type.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_NORMAL",

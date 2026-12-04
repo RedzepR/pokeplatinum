@@ -3,9 +3,9 @@
     "description": [
         "The foe is given an\n",
         "intimidating leer with\n",
-        "sharp eyes.\n",
-        "The target’s Defense\n",
-        "stat is reduced."
+        "sharp eyes. The\n",
+        "target’s Defense stat\n",
+        "is reduced.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_NORMAL",

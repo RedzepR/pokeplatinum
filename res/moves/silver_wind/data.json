@@ -1,11 +1,10 @@
 {
     "name": "Silver Wind",
     "description": [
-        "The foe is attacked\n",
-        "with powdery scales\n",
-        "blown by wind.\n",
-        "It may also raise all\n",
-        "the user’s stats."
+        "Hits both foes. 10%\n",
+        "chance to raise all\n",
+        "five user battle\n",
+        "stats.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_BUG",
@@ -16,7 +15,7 @@
         "type": "BATTLE_EFFECT_RAISE_ALL_STATS_HIT",
         "chance": 10
     },
-    "range": "RANGE_SINGLE_TARGET",
+    "range": "RANGE_ADJACENT_OPPONENTS",
     "priority": 0,
     "flags": [
         "MOVE_FLAG_CAN_PROTECT",

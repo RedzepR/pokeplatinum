@@ -1,10 +1,9 @@
 {
     "name": "Peck",
     "description": [
-        "The foe is jabbed\n",
-        "with a sharply\n",
-        "pointed beak or\n",
-        "horn.\n"
+        "The foe is jabbed with\n",
+        "a sharply pointed\n",
+        "beak or horn.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_FLYING",

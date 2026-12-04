@@ -26,6 +26,11 @@ VeilstoneCityPrizeExchange_TryBuyPrize:
     GoToIfEq VAR_RESULT, MENU_CANCEL, VeilstoneCityPrizeExchange_DontBuyAPrize
     GoToIfEq VAR_RESULT, VAR_MAP_LOCAL_0x01, VeilstoneCityPrizeExchange_DontBuyAPrize
     GetGameCornerPrizeData VAR_RESULT, VAR_0x8000, VAR_0x8001
+    GoToIfLt VAR_0x8000, ITEM_TM01, VeilstoneCityPrizeExchange_ConfirmPrize
+    GoToIfGt VAR_0x8000, ITEM_TM92, VeilstoneCityPrizeExchange_ConfirmPrize
+    CheckItem VAR_0x8000, 1, VAR_RESULT
+    GoToIfEq VAR_RESULT, TRUE, VeilstoneCityPrizeExchange_AlreadyOwnTM
+VeilstoneCityPrizeExchange_ConfirmPrize:
     CallIfLt VAR_0x8000, ITEM_TM01, VeilstoneCityPrizeExchange_IsYourChoiceThisItem
     CallIfGe VAR_0x8000, ITEM_TM01, VeilstoneCityPrizeExchange_IsYourChoiceThisTM
     ShowYesNoMenu VAR_RESULT
@@ -48,6 +53,11 @@ VeilstoneCityPrizeExchange_DontBuyAPrize:
     CloseMessage
     HideCoins
     ReleaseAll
+    End
+
+VeilstoneCityPrizeExchange_AlreadyOwnTM:
+    Message VeilstoneCityPrizeExchange_Text_AlreadyOwnTM
+    GoTo VeilstoneCityPrizeExchange_TryBuyPrize
     End
 
 VeilstoneCityPrizeExchange_NoRoomAvailable:

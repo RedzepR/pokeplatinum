@@ -1,11 +1,10 @@
 {
     "name": "Spike Cannon",
     "description": [
-        "Sharp spikes are\n",
-        "fired at the foe to\n",
-        "strike two to five\n",
-        "times in rapid\n",
-        "succession."
+        "Sharp spikes are fired\n",
+        "at the foe to strike\n",
+        "two to five times in\n",
+        "rapid succession.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_NORMAL",

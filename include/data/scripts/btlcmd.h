@@ -229,6 +229,10 @@ ScriptCommand(BTLCMD_LOADARCHIVEDMONDATA,         BtlCmd_LoadArchivedMonData)
 ScriptCommand(BTLCMD_REFRESHMONDATA,              BtlCmd_RefreshMonData)
 ScriptCommand(BTLCMD_END,                         BtlCmd_End)
 
+ScriptCommand(BTLCMD_SELECTSIDEBOOSTTARGET, BtlCmd_SelectSideBoostTarget)
+
+ScriptCommand(BTLCMD_CLEARFIELDHAZARDS, BtlCmd_ClearFieldHazards)
+
 // clang-format on
 
 #endif // POKEPLATINUM_DATA_SCRIPTS_BTLCMD_H

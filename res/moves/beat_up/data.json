@@ -1,15 +1,13 @@
 {
     "name": "Beat Up",
     "description": [
-        "The user gets all the\n",
-        "party Pokémon to\n",
-        "attack the foe. The\n",
-        "more party Pokémon,\n",
-        "the more damage."
+        "Able party members\n",
+        "join in to attack the\n",
+        "target.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_DARK",
-    "power": 10,
+    "power": 0,
     "accuracy": 100,
     "pp": 10,
     "effect": {

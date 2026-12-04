@@ -1,10 +1,9 @@
 {
     "name": "Megahorn",
     "description": [
-        "Utilizing its tough\n",
-        "and impressive\n",
-        "horn, the user\n",
-        "rams into the foe \n",
+        "Utilizing its tough and\n",
+        "impressive horn, the\n",
+        "user rams into the foe\n",
         "with no letup.\n"
     ],
     "class": "CLASS_PHYSICAL",

@@ -3,13 +3,13 @@
     "description": [
         "The user launches\n",
         "razorlike wind to\n",
-        "slash the foe.\n",
-        "It has a high\n",
-        "critical-hit ratio."
+        "slash the foe. It has\n",
+        "a high critical-hit\n",
+        "ratio.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_FLYING",
-    "power": 55,
+    "power": 60,
     "accuracy": 95,
     "pp": 25,
     "effect": {

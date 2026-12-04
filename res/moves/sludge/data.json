@@ -1,19 +1,17 @@
 {
     "name": "Sludge",
     "description": [
-        "Unsanitary sludge is\n",
-        "hurled at the foe.\n",
-        "It may also poison\n",
-        "the target.\n"
+        "Hits the target. 50%\n",
+        "chance to poison.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_POISON",
-    "power": 65,
+    "power": 60,
     "accuracy": 100,
     "pp": 20,
     "effect": {
         "type": "BATTLE_EFFECT_POISON_HIT",
-        "chance": 30
+        "chance": 50
     },
     "range": "RANGE_SINGLE_TARGET",
     "priority": 0,

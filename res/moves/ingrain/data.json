@@ -3,9 +3,9 @@
     "description": [
         "The user lays roots\n",
         "that restore HP on\n",
-        "every turn.\n",
-        "Because it is rooted,\n",
-        "it can’t switch out."
+        "every turn. Because\n",
+        "it is rooted, it can’t\n",
+        "switch out.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_GRASS",

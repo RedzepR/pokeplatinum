@@ -2,10 +2,10 @@
     "name": "Night Shade",
     "description": [
         "The user makes the\n",
-        "foe see a mirage.\n",
-        "It inflicts damage\n",
+        "foe see a mirage. It\n",
+        "inflicts damage\n",
         "matching the user’s\n",
-        "level."
+        "level.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_GHOST",

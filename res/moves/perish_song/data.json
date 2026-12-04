@@ -2,10 +2,10 @@
     "name": "Perish Song",
     "description": [
         "Any Pokémon that\n",
-        "hears this song\n",
-        "faints in three turns\n",
-        "unless it switches\n",
-        "out of battle."
+        "hears this song faints\n",
+        "in three turns unless\n",
+        "it switches out of\n",
+        "battle.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_NORMAL",

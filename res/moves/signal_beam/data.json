@@ -1,10 +1,8 @@
 {
     "name": "Signal Beam",
     "description": [
-        "The user attacks with\n",
-        "a sinister beam of\n",
-        "light. It may also\n",
-        "confuse the target.\n"
+        "Hits the target. 20%\n",
+        "chance to confuse.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_BUG",
@@ -13,7 +11,7 @@
     "pp": 15,
     "effect": {
         "type": "BATTLE_EFFECT_CONFUSE_HIT",
-        "chance": 10
+        "chance": 20
     },
     "range": "RANGE_SINGLE_TARGET",
     "priority": 0,

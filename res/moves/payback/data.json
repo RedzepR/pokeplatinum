@@ -1,10 +1,10 @@
 {
     "name": "Payback",
     "description": [
-        "If the user can use\n",
-        "this attack after the\n",
-        "foe attacks, its\n",
-        "power is doubled.\n"
+        "Priority -1. Double\n",
+        "power if the target\n",
+        "has already moved\n",
+        "this turn.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_DARK",
@@ -16,7 +16,7 @@
         "chance": 0
     },
     "range": "RANGE_SINGLE_TARGET",
-    "priority": 0,
+    "priority": -1,
     "flags": [
         "MOVE_FLAG_MAKES_CONTACT",
         "MOVE_FLAG_CAN_PROTECT",

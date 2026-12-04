@@ -3,9 +3,9 @@
     "description": [
         "The user chomps hard\n",
         "on the foe with its\n",
-        "sharp front fangs.\n",
-        "It cuts the target’s\n",
-        "HP to half."
+        "sharp front fangs. It\n",
+        "cuts the target’s HP\n",
+        "to half.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_NORMAL",

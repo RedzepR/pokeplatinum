@@ -1,15 +1,14 @@
 {
     "name": "Razor Wind",
     "description": [
-        "A two-turn attack.\n",
-        "Blades of wind hit the\n",
-        "foe on the second\n",
-        "turn. It has a high\n",
-        "critical-hit ratio."
+        "Charges, then hits\n",
+        "both foes next turn.\n",
+        "High critical-hit\n",
+        "ratio.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_NORMAL",
-    "power": 80,
+    "power": 130,
     "accuracy": 100,
     "pp": 10,
     "effect": {

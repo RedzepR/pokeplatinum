@@ -3,14 +3,13 @@
     "description": [
         "The user generates\n",
         "odd sound waves from\n",
-        "its body.\n",
-        "It may confuse the\n",
-        "target."
+        "its body. It may\n",
+        "confuse the target.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_NORMAL",
     "power": 0,
-    "accuracy": 55,
+    "accuracy": 75,
     "pp": 20,
     "effect": {
         "type": "BATTLE_EFFECT_STATUS_CONFUSE",

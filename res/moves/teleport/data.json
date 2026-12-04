@@ -1,11 +1,10 @@
 {
     "name": "Teleport",
     "description": [
-        "Use it to flee from\n",
-        "any wild Pokémon.\n",
-        "It may also be used\n",
-        "to warp to the last\n",
-        "Poké Center visited."
+        "Priority -6. Switches\n",
+        "the user out of\n",
+        "trainer battles or\n",
+        "escapes wild battles.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_PSYCHIC",
@@ -17,7 +16,7 @@
         "chance": 0
     },
     "range": "RANGE_USER",
-    "priority": 0,
+    "priority": -6,
     "flags": [],
     "contest": {
         "effect": "CONTEST_EFFECT_FIRST_NEXT_TURN",

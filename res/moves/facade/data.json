@@ -5,7 +5,7 @@
         "doubles its power if\n",
         "the user is poisoned,\n",
         "paralyzed, or has a\n",
-        "burn."
+        "burn.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_NORMAL",

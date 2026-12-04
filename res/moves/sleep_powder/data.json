@@ -1,21 +1,19 @@
 {
     "name": "Sleep Powder",
     "description": [
-        "The user scatters a\n",
-        "big cloud of sleep-\n",
-        "inducing dust around\n",
-        "the foe.\n"
+        "Puts both foes to\n",
+        "sleep.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_GRASS",
     "power": 0,
-    "accuracy": 75,
+    "accuracy": 70,
     "pp": 15,
     "effect": {
         "type": "BATTLE_EFFECT_STATUS_SLEEP",
         "chance": 0
     },
-    "range": "RANGE_SINGLE_TARGET",
+    "range": "RANGE_ADJACENT_OPPONENTS",
     "priority": 0,
     "flags": [
         "MOVE_FLAG_CAN_PROTECT",

@@ -3,9 +3,9 @@
     "description": [
         "An attack that hits\n",
         "first and makes the\n",
-        "target flinch.\n",
-        "This move works only\n",
-        "on the first turn."
+        "target flinch. This\n",
+        "move works only on\n",
+        "the first turn.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_NORMAL",
@@ -17,7 +17,7 @@
         "chance": 100
     },
     "range": "RANGE_SINGLE_TARGET",
-    "priority": 1,
+    "priority": 3,
     "flags": [
         "MOVE_FLAG_MAKES_CONTACT",
         "MOVE_FLAG_CAN_PROTECT",

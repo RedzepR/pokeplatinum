@@ -3,8 +3,7 @@
     "description": [
         "Sand is hurled in the\n",
         "foe’s face, reducing\n",
-        "its accuracy.\n",
-        "\n"
+        "its accuracy.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_GROUND",

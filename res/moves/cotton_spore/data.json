@@ -3,14 +3,14 @@
     "description": [
         "The user releases\n",
         "cottonlike spores\n",
-        "that cling to the\n",
-        "foe, sharply reducing\n",
-        "its Speed stat."
+        "that cling to the foe,\n",
+        "sharply reducing its\n",
+        "Speed stat.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_GRASS",
     "power": 0,
-    "accuracy": 85,
+    "accuracy": 100,
     "pp": 40,
     "effect": {
         "type": "BATTLE_EFFECT_SPEED_DOWN_2",

@@ -2,10 +2,10 @@
     "name": "Mega Drain",
     "description": [
         "A nutrient-draining\n",
-        "attack. The user’s\n",
-        "HP is restored by\n",
-        "half the damage taken\n",
-        "by the target."
+        "attack. The user’s HP\n",
+        "is restored by half\n",
+        "the damage taken by\n",
+        "the target.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_GRASS",

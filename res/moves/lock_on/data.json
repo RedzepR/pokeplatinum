@@ -2,10 +2,10 @@
     "name": "Lock-On",
     "description": [
         "The user takes sure\n",
-        "aim at the foe.\n",
-        "It ensures the next\n",
+        "aim at the foe. It\n",
+        "ensures the next\n",
         "attack does not fail\n",
-        "to hit the target."
+        "to hit the target.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_NORMAL",

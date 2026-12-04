@@ -3,13 +3,13 @@
     "description": [
         "It swamps the entire\n",
         "battlefield with a\n",
-        "giant wave.\n",
-        "It can also be used\n",
-        "for crossing water."
+        "giant wave. It can\n",
+        "also be used for\n",
+        "crossing water.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_WATER",
-    "power": 95,
+    "power": 90,
     "accuracy": 100,
     "pp": 15,
     "effect": {

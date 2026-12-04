@@ -770,6 +770,7 @@ static BOOL Field_CheckCoordEvent(FieldSystem *fieldSystem)
 
     if (event != 0xffff) {
         ScriptManager_Set(fieldSystem, event, NULL);
+        FieldSystem_MarkFollowerCutscene(fieldSystem);
         return TRUE;
     }
 

@@ -1,11 +1,9 @@
 {
     "name": "Rock Wrecker",
     "description": [
-        "The user launches a\n",
-        "huge boulder at the\n",
-        "foe to attack.\n",
-        "It must rest on the\n",
-        "next turn, however."
+        "Hits both foes. The\n",
+        "user must recharge\n",
+        "next turn.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_ROCK",
@@ -16,7 +14,7 @@
         "type": "BATTLE_EFFECT_RECHARGE_AFTER",
         "chance": 0
     },
-    "range": "RANGE_SINGLE_TARGET",
+    "range": "RANGE_ADJACENT_OPPONENTS",
     "priority": 0,
     "flags": [
         "MOVE_FLAG_CAN_PROTECT",

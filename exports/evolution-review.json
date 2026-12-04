@@ -1,0 +1,190 @@
+{
+  "input": "exports/evolution-data.json",
+  "input_sha256": "bd3d35bfa53819e5f06958de078d54bb72b785a70aa5eb3479970fc713aeb33d",
+  "rom_changed": false,
+  "original_export_changed": false,
+  "corrections": [
+    {
+      "kind": "trailing_commas",
+      "lines": [
+        777,
+        1302,
+        1337,
+        1904,
+        2052,
+        2075,
+        2122,
+        2145
+      ]
+    },
+    {
+      "kind": "wrong_method",
+      "species": "SPECIES_RHYDON",
+      "from": "EVO_LEVEL_HAPPINESS_NIGHT",
+      "to": "EVO_LEVEL_WITH_HELD_ITEM_NIGHT",
+      "reason": "The item parameter and matching daytime rule imply level up holding Protector at night."
+    },
+    {
+      "kind": "wrong_target",
+      "species": "SPECIES_ROSELIA",
+      "from": "SPECIES_PORYGON_Z",
+      "to": "SPECIES_ROSERADE"
+    },
+    {
+      "kind": "wrong_target",
+      "species": "SPECIES_MUNCHLAX",
+      "from": "SPECIES_SUDOWOODO",
+      "to": "SPECIES_SNORLAX"
+    },
+    {
+      "kind": "wrong_target",
+      "species": "SPECIES_RIOLU",
+      "from": "SPECIES_SUDOWOODO",
+      "to": "SPECIES_LUCARIO"
+    },
+    {
+      "kind": "wrong_target",
+      "species": "SPECIES_MANTYKE",
+      "from": "SPECIES_SUDOWOODO",
+      "to": "SPECIES_MANTINE"
+    },
+    {
+      "kind": "quoted_numeric_parameters",
+      "count": 45
+    }
+  ],
+  "mechanical_findings": [
+    {
+      "severity": "high",
+      "species": "SPECIES_SLOWPOKE",
+      "issue": "The unconditional EVO_LEVEL 37 -> Slowbro rule precedes EVO_LEVEL_PID_HIGH 37 -> Slowking. The latter can never win. The King's Rock routes work below level 37, but are also shadowed at level 37+.",
+      "recommendation": "If the level-based branch is meant to be 50/50, change Slowbro to EVO_LEVEL_PID_LOW 37 and put both held-item routes before the PID rules. Not changed automatically."
+    },
+    {
+      "severity": "info",
+      "species": "SPECIES_GLOOM",
+      "issue": "PID_LOW/HIGH choose a fixed personality branch, not a player selection or a fresh coin flip. Approximately half of individuals get each level-based outcome.",
+      "recommendation": "Keep if intended. This also applies to Poliwhirl, Clamperl and the proposed Slowpoke split; stones/items offer another route."
+    },
+    {
+      "severity": "review",
+      "species": "SPECIES_CLAMPERL",
+      "issue": "Deep Sea Tooth works only during daytime; Deep Sea Scale only at night. Unlike most other edited held-item routes, these do not both work all day.",
+      "recommendation": "Keep if thematic; otherwise add the missing night Tooth and day Scale alternatives (six rules total)."
+    },
+    {
+      "severity": "info",
+      "species": "SPECIES_SNORUNT",
+      "issue": "Froslass now uses EVO_USE_ITEM instead of EVO_USE_ITEM_FEMALE, so male Snorunt can also evolve into Froslass.",
+      "recommendation": "Valid engine behavior. Keep if deliberate; restore the female-only method otherwise."
+    },
+    {
+      "severity": "info",
+      "species": "SPECIES_KIRLIA",
+      "issue": "Gallade remains male-only via Dawn Stone. Eevee removes friendship routes to Espeon/Umbreon and replaces them with Sun/Moon Stone.",
+      "recommendation": "Both are valid. Eevee already uses all seven rule slots."
+    },
+    {
+      "severity": "important",
+      "species": "ALL",
+      "issue": "Added level routes are fallback options, not minimum evolution levels: retained item, friendship, move or location rules can trigger sooner.",
+      "recommendation": "Item availability, friendship and encounter timing determine actual earliest access."
+    },
+    {
+      "severity": "important",
+      "species": "SPECIES_PILOSWINE",
+      "issue": "Ancient Power is a level-1 move and the free move reminder can teach it immediately. Swinub -> Piloswine at 24 can therefore yield Mamoswine around 25, before the level-35 fallback.",
+      "recommendation": "If 35 should be the earliest Mamoswine, remove/change the move-based route or change Ancient Power availability. Not changed."
+    },
+    {
+      "severity": "info",
+      "species": "SPECIES_TANGELA",
+      "issue": "Ancient Power at 33 allows Tangrowth around 33 before the fallback at 37. Lickitung learns Rollout at 33 before its fallback at 35. Bonsly learns Mimic at 17 before its fallback at 18.",
+      "recommendation": "Valid if levels are intended as fallbacks. Mr. Mime is already available at 18 via Mimic."
+    },
+    {
+      "severity": "info",
+      "species": "ALL",
+      "issue": "Trade-only barriers are removed or supplemented for the existing trade-evolution lines. No invalid identifiers, out-of-range parameters, duplicate rules, self-evolutions or evolution cycles remain in the reviewed copy.",
+      "recommendation": "The reviewed copy passes the existing export validator; all 493 species and the seven-rule limit are preserved."
+    }
+  ],
+  "balance_recommendations": [
+    {
+      "source": "SPECIES_FEEBAS",
+      "target": "SPECIES_MILOTIC",
+      "current_fallback_level": 20,
+      "suggested": "28-32",
+      "reason": "Most notable ordinary-Pokémon early spike: 560 BST, Water/Fairy, Multiscale and Recover at 21. 20 is defensible only if early Milotic is an intended reward or Feebas is rare/late. Beauty remains an alternative."
+    },
+    {
+      "source": "SPECIES_MIME_JR",
+      "target": "SPECIES_MR_MIME",
+      "current_fallback_level": 18,
+      "suggested": "24-26",
+      "reason": "540 BST with 80/75/120 bulk, 110 Sp. Atk, Technician/Filter and Psychic/Fairy is very strong at 18. Existing Mimic evolution also permits 18; changing only the fallback would not delay it."
+    },
+    {
+      "source": "SPECIES_CHERUBI",
+      "target": "SPECIES_CHERRIM",
+      "current_fallback_level": 20,
+      "suggested": "24-26, or retain 20 with limited early sun",
+      "reason": "Flower Gift now boosts all five battle stats by 50% in sun, beyond what 493 BST suggests. Sunny Day is learned at 22 and Drought partners can activate it earlier. This matters even with relatively weak current STAB moves."
+    },
+    {
+      "source": "SPECIES_PHIONE",
+      "target": "SPECIES_MANAPHY",
+      "current_fallback_level": 30,
+      "suggested": "40-45 if Phione is available early; 30 if deliberately an early legendary reward",
+      "reason": "600 BST, Swift Swim/Hydration and free access to level-1 Tail Glow create a large power jump. Strong legendary Pokémon fit the stated design; the concern is when this reward enters the campaign."
+    },
+    {
+      "source": "SPECIES_SEEL",
+      "target": "SPECIES_DEWGONG",
+      "current_fallback_level": 24,
+      "suggested": "26-28 optional",
+      "reason": "537 BST with 102/90/115 bulk and Thick Fat is strong at 24, plus the custom hail Defense boost. Low Speed and only moderate offenses keep 24 defensible."
+    },
+    {
+      "source": "SPECIES_MANKEY",
+      "target": "SPECIES_PRIMEAPE",
+      "current_fallback_level": 30,
+      "suggested": "26-28",
+      "reason": "Mankey is still frail while many similarly strong final evolutions arrive at 24-28. Keeping it until 30 runs against the goal of supporting weaker unevolved Pokémon."
+    },
+    {
+      "source": "SPECIES_TOGEPI",
+      "target": "SPECIES_TOGETIC",
+      "current_fallback_level": 20,
+      "suggested": "14-16",
+      "reason": "Togepi is only 248 BST; replacing friendship with a fixed 20 can prolong its weakest phase. Togetic at 14-16 and Togekiss at 35 create a smoother progression."
+    },
+    {
+      "source": "SPECIES_DUSKULL",
+      "target": "SPECIES_DUSCLOPS",
+      "current_fallback_level": 31,
+      "suggested": "26-28 optional",
+      "reason": "Duskull has only 23 base HP and low offenses. Dusclops remains slow and passive, so bringing this intermediate evolution forward is more helpful than threatening."
+    },
+    {
+      "source": "SPECIES_PILOSWINE",
+      "target": "SPECIES_MAMOSWINE",
+      "current_fallback_level": 35,
+      "suggested": "Keep 35 as the intended gate; review Ancient Power route",
+      "reason": "555 BST with 140 Attack, 115 HP and Thick Fat is a much stronger reward than most level-25 evolutions. The practical early route matters more than changing the fallback number."
+    }
+  ],
+  "counts": {
+    "species": 493,
+    "rules": 315,
+    "changed_species": 134,
+    "level_parameter_rules": 237
+  },
+  "balance_conclusion": "Most levels fit the increased average power goal. Recommendations are optional and conditional on encounters/items/moves. No balance levels or intentional branch/gender rules were changed in the reviewed copy.",
+  "accepted_examples": {
+    "late_powerhouses": "Dragonite 50, Tyranitar 50, Salamence 50, Metagross 45 and Garchomp 48 keep a meaningful late-game tier. Slaking 36 retains Truant.",
+    "strong_midgame": "Alakazam/Machamp/Golem 34; Magnezone 36; Flygon 38; Electivire/Magmortar 40; Kingdra/Rhyperior/Porygon-Z 42 are reasonable relative bands.",
+    "defensive_preferences": "Regenerator Chansey/Blissey remain acceptable under the stated preference for strong defensive player options; BST alone is not a reason to delay them. Friendship can make Blissey earlier than 40.",
+    "early_rewards": "Raticate/Fearow 20, the early bugs, Marill 10 -> Azumarill 18, and quicker middle stages remain useful early rewards; Huge Power and strong low-level moves are taken into account."
+  }
+}

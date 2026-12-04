@@ -5,12 +5,12 @@
         "foe into confusion.\n",
         "However, it also\n",
         "sharply raises the\n",
-        "foe’s Attack stat."
+        "foe’s Attack stat.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_NORMAL",
     "power": 0,
-    "accuracy": 90,
+    "accuracy": 100,
     "pp": 15,
     "effect": {
         "type": "BATTLE_EFFECT_ATK_UP_2_STATUS_CONFUSION",

@@ -1,11 +1,9 @@
 {
     "name": "Sheer Cold",
     "description": [
-        "The foe is attacked\n",
-        "with a blast of\n",
-        "absolute-zero cold.\n",
-        "The foe instantly\n",
-        "faints if it hits."
+        "An icy one-hit KO.\n",
+        "Fails on Ice types or\n",
+        "higher-level foes.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_ICE",

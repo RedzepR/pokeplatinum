@@ -1,11 +1,10 @@
 {
     "name": "Secret Power",
     "description": [
-        "The user attacks with\n",
-        "a secret power. Its\n",
-        "added effects vary\n",
-        "depending on the\n",
-        "user’s environment."
+        "Hits the target. 50%\n",
+        "chance of a\n",
+        "terrain-based added\n",
+        "effect.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_NORMAL",
@@ -14,7 +13,7 @@
     "pp": 20,
     "effect": {
         "type": "BATTLE_EFFECT_SECRET_POWER",
-        "chance": 30
+        "chance": 50
     },
     "range": "RANGE_SINGLE_TARGET",
     "priority": 0,

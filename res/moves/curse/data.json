@@ -1,13 +1,13 @@
 {
     "name": "Curse",
     "description": [
-        "A move that works\n",
-        "differently for the\n",
-        "Ghost type than for\n",
-        "all the other types.\n"
+        "Ghosts sacrifice HP to\n",
+        "curse a foe. Other\n",
+        "users boost Atk and\n",
+        "Def, but lose Speed.\n"
     ],
     "class": "CLASS_STATUS",
-    "type": "TYPE_MYSTERY",
+    "type": "TYPE_GHOST",
     "power": 0,
     "accuracy": 0,
     "pp": 10,

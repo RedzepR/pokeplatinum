@@ -1,0 +1,72 @@
+MOVE DATA REVIEW — REVIEW ONLY, NO ROM IMPORT
+
+Files:
+  moves-reviewed.tsv: corrected data, same columns as your sheet
+  moves-reviewed.csv: identical content in CSV format
+  moves-review-changes.csv: every edited cell with before/after and reason
+  moves-review.json: full validation, preserved choices and import requirements
+  moves-contest-review.csv: contest provenance and Platinum-compatible choices
+  moves-custom-effects.json: eight planned battle effects for later implementation
+
+519 unique rows: 468 existing slots and 51 new moves.
+Removed one identical duplicate Spore row. All existing IDs/keys remain intact.
+New IDs remain blank for later assignment. Added canonical MOVE_ keys.
+Corrected Fairy Wind trailing whitespace and Baby-Doll Eyes punctuation.
+Mega Punch: 30% flinch. Seed Bomb: 20% Defense drop.
+Scorching Sands: 30% burn. First Impression: first-turn-only, no built-in flinch.
+Flash is now damaging, so its leftover Magic Coat reflection flag was removed.
+189 descriptions rewritten to reflect the reviewed mechanics and priority.
+Rewritten descriptions fit 5 lines of 120 pixels using Platinum font metrics.
+All numeric values, boolean flags, categories, targets and templates validate.
+
+CONTESTS
+All 51 additions have an existing, valid Platinum contest effect and condition.
+24 conditions follow Bulbapedia; 27 conditions for later moves are invented.
+ORAS appeal/jamming effects cannot be copied directly into Platinum Voltage.
+Effects are therefore adapted/invented, except Boomburst's listed Super Contest
+max-Voltage bonus, which has an exact native match. Clever maps to Smart.
+Per-move source URLs and provenance are in moves-contest-review.csv.
+
+CUSTOM CHOICES PRESERVED
+No balance pass reset powers, accuracy, PP, types, categories or priority to canon.
+The following notable values remain as entered:
+  Secret Sword: physical Fury Cutter-style consecutive-use power doubling.
+  Victory Dance and Shift Gear: Attack +1 and Speed +1 only.
+  Meteor Beam: immediate attack with half-damage recoil, no charging/Sp. Atk boost.
+  Steel Beam: recoil based on damage dealt, not the user's maximum HP.
+  Nuzzle: user-corrected to guaranteed paralysis, no recoil.
+  Draining Kiss/Oblivion Wing: 50% draining.
+  Diamond Storm: Special damage and 50% chance of Defense +1.
+  Mortal Spin: native Rapid Spin clearing, no added poison or Speed boost.
+  Magical Torque: user-corrected to 10 PP, two hits, normal priority.
+  Solar Blade is_slicing=0; Double Iron Bash is_punch=0 (preserved, review if accidental).
+  Dual Chop is_slicing=1; Night Daze is_pulse=1 (preserved custom classifications).
+Unused secondary-chance cells (e.g. Supercell Slam's 15) are retained and annotated.
+
+PRIORITY BALANCE PASS
+Removed added priority from 26 stronger damaging moves:
+Razor Wind, Jump Kick, Rolling Kick, Petal Dance, Psywave, Flame Wheel, Flail, Bone Rush, Beat Up, Luster Purge, Mist Ball, Needle Arm, Sky Uppercut, Aerial Ace, Bounce, Shock Wave, Brine, Flare Blitz, Cross Poison, Shadow Force, Wild Charge, Zippy Zap, Draining Kiss, Magical Torque, Drill Run, Heart Stamp.
+Dedicated priority attacks retain their priority, including First Impression,
+Thunderclap, Accelerock, ExtremeSpeed and the original priority attacks.
+Rage, Powder Snow and Poison Tail retain their modest custom priority buffs.
+Status-move priority is unchanged. All other power, accuracy, PP and effects
+remain as reviewed. There are now 18 positive-priority damaging moves.
+
+LATER IMPLEMENTATION WORK
+Eight explicit planned effects cover First Impression, Flame Charge/Trailblaze,
+Hurricane, Matcha Gotcha, ally-wide Howl/Focus Energy, escalating three-hit moves,
+and fixed-power Triple Dive. These effects are NOT implemented yet.
+Changing target alone does not make a self-only boost affect an ally.
+Native Triple Kick hard-codes +10 power per hit; the new effect must use the row's
+power so edited Triple Kick and Triple Axel actually hit at 20/40/60 power.
+Edited spread moves need multi-hit, drain, recoil and self-boost handling audited.
+New animations reuse provisional existing moves and need visual testing on import.
+Retained GEN9 IMPORT REVIEW notes still require separate code changes.
+
+Appending 51 moves allocates IDs 468..518. IDs 512..518 exceed the native 9-bit
+level-up learnset move field. That encoding and related masks/tables must be
+expanded before those IDs are put in learnsets. Do not truncate or drop moves.
+The reviewed files are a complete data specification, not a drop-in ROM patch.
+
+Your original TSV, existing export CSV, game data, learnsets, saves and ROMs
+were not modified. Both built ROM SHA-256 hashes remain unchanged.

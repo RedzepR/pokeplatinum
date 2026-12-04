@@ -3,13 +3,12 @@
     "description": [
         "The foe is licked with\n",
         "a long tongue, causing\n",
-        "damage.\n",
-        "It may also paralyze\n",
-        "the target."
+        "damage. It may also\n",
+        "paralyze the target.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_GHOST",
-    "power": 20,
+    "power": 40,
     "accuracy": 100,
     "pp": 30,
     "effect": {

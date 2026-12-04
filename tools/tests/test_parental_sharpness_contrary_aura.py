@@ -151,7 +151,7 @@ BtlCmd_CompareVarToValue(0,&ctx);assert(ctx.scriptCursor==101);ctx.parentalBondR
 '''
 # Fixed, independently reviewed Champions membership. Test EVERY native move,
 # including non-contact Air Cutter/Air Slash/Razor Leaf/Psycho Cut and claw changes.
-sharp={'aerial_ace','air_cutter','air_slash','cross_poison','crush_claw','cut','dragon_claw','fury_cutter','leaf_blade','metal_claw','night_slash','psycho_cut','razor_leaf','shadow_claw','slash','x_scissor'}
+sharp={'dual_chop','secret_sword','bitter_blade','aerial_ace','air_cutter','air_slash','cross_poison','cut','fury_cutter','leaf_blade','night_slash','psycho_cut','razor_leaf','slash','x_scissor'}
 for p in sorted((ROOT/'res/moves').glob('*/data.json')):
     d=json.loads(p.read_text());name=p.parent.name;move='MOVE_'+name.upper()
     power=d['power'];expected=(power*3)//2 if name in sharp else power
@@ -166,7 +166,7 @@ change(&ctx,0,0,MOVE_SUBSCRIPT_PTR_DEFENSE_DOWN_1_STAGE,SIDE_EFFECT_TYPE_DIRECT)
 assert(ctx.battleMons[0].statBoosts[BATTLE_STAT_ATTACK]==7);
 assert(ctx.battleMons[0].statBoosts[BATTLE_STAT_DEFENSE]==7);
 assert(ctx.scriptTemp==BATTLE_ANIMATION_STAT_BOOST);
-ctx.attacker=0;ctx.defender=1;ctx.moveCur=MOVE_GROWL;
+ctx.attacker=0;ctx.defender=1;ctx.moveSelfEffectApplied=FALSE;ctx.moveCur=MOVE_GROWL;
 ctx.battleMons[1].ability=ABILITY_MAGIC_BOUNCE;
 BtlCmd_MagicCoat(0,&ctx);assert(ctx.attacker==1 && ctx.defender==0);
 change(&ctx,1,0,MOVE_SUBSCRIPT_PTR_ATTACK_DOWN_1_STAGE,SIDE_EFFECT_TYPE_DIRECT);
@@ -233,7 +233,7 @@ ctx.battleMons[0].statBoosts[BATTLE_STAT_DEFENSE]=11;ctx.scriptReadCursor=0;
 BtlCmd_UpdateMonDataFromVar(0,&ctx);assert(ctx.battleMons[0].statBoosts[BATTLE_STAT_DEFENSE]==12);
 // Real native two-hit loop: first is full, child is quarter, no duplicate PP/accuracy.
 ctx.attacker=0;ctx.defender=1;ctx.battleMons[0].ability=ABILITY_PARENTAL_BOND;
-ctx.moveCur=MOVE_TACKLE;ctx.multiHitCounter=ctx.multiHitNumHits=0;ctx.parentalBondActive=0;
+ctx.moveSelfEffectApplied=FALSE;ctx.moveCur=MOVE_TACKLE;ctx.multiHitCounter=ctx.multiHitNumHits=0;ctx.parentalBondActive=0;
 ctx.battleMons[1].ability=ABILITY_NONE;
 BattleSystem_TryParentalBond(0,&ctx);assert(ctx.parentalBondActive && ctx.multiHitCounter==2);
 assert(ctx.multiHitAccuracyCheck & SYSCTL_SKIP_PP_DECREMENT);
@@ -254,16 +254,16 @@ BattleControllerPlayer_LoopMultiHit(0,&ctx);assert(ctx.loadedScript==subscript_h
 ctx.battleMons[0].status=0;ctx.moveStatusFlags=MOVE_STATUS_MULTI_HIT_DISRUPTED;
 BattleControllerPlayer_LoopMultiHit(0,&ctx);assert(ctx.commandNext==BATTLE_CONTROL_LOOP_FAINTED);
 ctx.moveStatusFlags=0;ctx.parentalBondActive=0;ctx.multiHitNumHits=ctx.multiHitCounter=0;
-ctx.moveCur=MOVE_GROWL;BattleSystem_TryParentalBond(0,&ctx);assert(!ctx.parentalBondActive);
-ctx.moveCur=MOVE_TACKLE;ctx.multiHitNumHits=3;BattleSystem_TryParentalBond(0,&ctx);assert(!ctx.parentalBondActive);
+ctx.moveSelfEffectApplied=FALSE;ctx.moveCur=MOVE_GROWL;BattleSystem_TryParentalBond(0,&ctx);assert(!ctx.parentalBondActive);
+ctx.moveSelfEffectApplied=FALSE;ctx.moveCur=MOVE_TACKLE;ctx.multiHitNumHits=3;BattleSystem_TryParentalBond(0,&ctx);assert(!ctx.parentalBondActive);
 ctx.multiHitNumHits=0;ctx.battleMons[0].suppressed=1;
 BattleSystem_TryParentalBond(0,&ctx);assert(!ctx.parentalBondActive);ctx.battleMons[0].suppressed=0;
 '''
 for name in ('bounce','dig','dive','doom_desire','endeavor','explosion','fling','fly','future_sight','ice_ball','razor_wind','rollout','selfdestruct','shadow_force','skull_bash','sky_attack','solar_beam'):
-    code+=f'ctx.moveCur=MOVE_{name.upper()};BattleSystem_TryParentalBond(0,&ctx);assert(!ctx.parentalBondActive);\n'
+    code+=f'ctx.moveSelfEffectApplied=FALSE;ctx.moveCur=MOVE_{name.upper()};BattleSystem_TryParentalBond(0,&ctx);assert(!ctx.parentalBondActive);\n'
 code+=r'''
 // A first-hit KO still applies a deferred self drop once, and recoil uses total actual damage.
-ctx.moveCur=MOVE_SUPERPOWER;ctx.parentalBondActive=1;ctx.multiHitNumHits=ctx.multiHitCounter=2;
+ctx.moveSelfEffectApplied=FALSE;ctx.moveCur=MOVE_SUPERPOWER;ctx.parentalBondActive=1;ctx.multiHitNumHits=ctx.multiHitCounter=2;
 ctx.sideEffectIndirectFlags=MOVE_SIDE_EFFECT_ON_HIT|MOVE_SIDE_EFFECT_TO_ATTACKER|MOVE_SUBSCRIPT_PTR_USER_ATK_AND_DEF_DOWN_1_STAGE;
 int selfEffect;
 assert(!BattleSystem_TriggerSecondaryEffect(0,&ctx,&selfEffect));
@@ -279,7 +279,7 @@ assert(ctx.hitDamage==-125 && ctx.loadedScript==99 && ctx.parentalBondRecoilPend
 assert(!ctx.parentalBondActive && ctx.commandNext==BATTLE_CONTROL_LOOP_MULTI_HIT);
 ctx.multiHitNumHits=0;ctx.parentalBondDeferredSelfFlags=0;
 // Earthquake doubles only when it really has one living recipient.
-ctx.moveCur=MOVE_EARTHQUAKE;BattleSystem_TryParentalBond(0,&ctx);assert(!ctx.parentalBondActive);
+ctx.moveSelfEffectApplied=FALSE;ctx.moveCur=MOVE_EARTHQUAKE;BattleSystem_TryParentalBond(0,&ctx);assert(!ctx.parentalBondActive);
 ctx.battleMons[2].curHP=ctx.battleMons[3].curHP=0;
 BattleSystem_TryParentalBond(0,&ctx);assert(ctx.parentalBondActive);
 // Fixed damage retains full native damage; Aura Guard respects contact, suppression and Mold Breaker.
@@ -324,4 +324,4 @@ with tempfile.TemporaryDirectory(prefix='parental-sharpness-contrary-aura-') as 
     p=Path(work);(p/'test.c').write_text(code)
     subprocess.run(['gcc','-std=c99','-O2','-I',str(ROOT/'build'),'-I',str(ROOT/'include'),str(p/'test.c'),'-o',str(p/'test')],check=True)
     subprocess.run([str(p/'test')],check=True)
-print('Passed: all 468 native moves checked for Sharpness; live Contrary/Superpower/reflected Growl/limits/suppression/Mold Breaker; Parental Bond hit loop/quarter damage/exclusions/spread/fainting; Aura Guard contact/special/non-contact/fixed damage; rival Absol and Rayquaza exclusion.')
+print('Passed: all 519 imported moves checked for Sharpness; live Contrary/Superpower/reflected Growl/limits/suppression/Mold Breaker; Parental Bond hit loop/quarter damage/exclusions/spread/fainting; Aura Guard contact/special/non-contact/fixed damage; rival Absol and Rayquaza exclusion.')

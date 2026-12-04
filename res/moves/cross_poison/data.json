@@ -1,11 +1,9 @@
 {
     "name": "Cross Poison",
     "description": [
-        "A slashing attack\n",
-        "that may also leave\n",
-        "the target poisoned.\n",
-        "It has a high\n",
-        "critical-hit ratio."
+        "High critical-hit\n",
+        "ratio. 10% chance to\n",
+        "poison the target.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_POISON",

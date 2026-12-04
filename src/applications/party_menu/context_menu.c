@@ -38,6 +38,7 @@
 
 static void PartyMenu_SelectSwitch(PartyMenuApplication *application, int *partyMenuState);
 static void PartyMenu_SelectSummary(PartyMenuApplication *application, int *partyMenuState);
+static void PartyMenu_SelectRememberMove(PartyMenuApplication *application, int *partyMenuState);
 static void PartyMenu_SelectFieldMove(PartyMenuApplication *application, int *partyMenuState);
 static void PartyMenu_SelectCut(PartyMenuApplication *application, int *partyMenuState);
 static void PartyMenu_SelectRockSmash(PartyMenuApplication *application, int *partyMenuState);
@@ -83,42 +84,7 @@ union PartyMenuActionFunc {
     u32 raw;
 };
 
-enum {
-    ACTION_SWITCH = 0,
-    ACTION_SUMMARY,
-    ACTION_ITEM,
-    ACTION_ITEM_GIVE,
-    ACTION_ITEM_TAKE,
-    ACTION_MAIL,
-    ACTION_MAIL_READ,
-    ACTION_MAIL_TAKE,
-    ACTION_BALL_SEAL,
-    ACTION_CANCEL,
-    ACTION_CANCEL_2,
-    ACTION_CHOOSE,
-    ACTION_ELIGIBILITY,
-    ACTION_CLEANUP,
-    ACTION_SET_CAPSULE,
-    ACTION_CLEANUP_2,
-    ACTION_CUT,
-    ACTION_FLY,
-    ACTION_SURF,
-    ACTION_STRENGTH,
-    ACTION_DEFOG,
-    ACTION_ROCK_SMASH,
-    ACTION_WATERFALL,
-    ACTION_ROCK_CLIMB,
-    ACTION_FLASH,
-    ACTION_TELEPORT,
-    ACTION_DIG,
-    ACTION_SWEET_SCENT,
-    ACTION_CHATTER,
-    ACTION_MILK_DRINK,
-    ACTION_SOFTBOILED,
-    ACTION_CANCEL_3,
 
-    ACTION_MAX,
-};
 
 // clang-format off
 static const union PartyMenuActionFunc sPartyMenuActions[ACTION_MAX] = {
@@ -154,6 +120,7 @@ static const union PartyMenuActionFunc sPartyMenuActions[ACTION_MAX] = {
     [ACTION_MILK_DRINK] =  PartyMenu_SelectMilkDrink,
     [ACTION_SOFTBOILED] =  PartyMenu_SelectSoftboiled,
     [ACTION_CANCEL_3] =    { .raw = MENU_CANCEL },
+    [ACTION_REMEMBER_MOVE] = PartyMenu_SelectRememberMove,
 };
 // clang-format on
 
@@ -836,6 +803,16 @@ static void PartyMenu_CleanupContextMenu2(PartyMenuApplication *application, int
 static void PartyMenu_SelectSummary(PartyMenuApplication *application, int *partyMenuState)
 {
     application->partyMenu->menuSelectionResult = PARTY_MENU_EXIT_CODE_SUMMARY;
+
+    Menu_Free(application->contextMenu, NULL);
+    StringList_Free(application->contextMenuChoices);
+
+    *partyMenuState = PARTY_MENU_STATE_FADE_OUT;
+}
+
+static void PartyMenu_SelectRememberMove(PartyMenuApplication *application, int *partyMenuState)
+{
+    application->partyMenu->menuSelectionResult = PARTY_MENU_EXIT_CODE_REMEMBER_MOVE;
 
     Menu_Free(application->contextMenu, NULL);
     StringList_Free(application->contextMenuChoices);

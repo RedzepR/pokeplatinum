@@ -1,10 +1,10 @@
 {
     "name": "Spider Web",
     "description": [
-        "The user ensnares\n",
-        "the foe with a thin,\n",
-        "gooey silk so it can’t\n",
-        "flee from battle.\n"
+        "The user ensnares the\n",
+        "foe with a thin, gooey\n",
+        "silk so it can’t flee\n",
+        "from battle.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_BUG",

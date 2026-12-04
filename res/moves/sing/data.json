@@ -1,22 +1,19 @@
 {
     "name": "Sing",
     "description": [
-        "A soothing lullaby is\n",
-        "sung in a calming\n",
-        "voice that puts the\n",
-        "foe into a deep\n",
-        "slumber."
+        "Puts both foes to\n",
+        "sleep.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_NORMAL",
     "power": 0,
-    "accuracy": 55,
+    "accuracy": 65,
     "pp": 15,
     "effect": {
         "type": "BATTLE_EFFECT_STATUS_SLEEP",
         "chance": 0
     },
-    "range": "RANGE_SINGLE_TARGET",
+    "range": "RANGE_ADJACENT_OPPONENTS",
     "priority": 0,
     "flags": [
         "MOVE_FLAG_CAN_PROTECT",

@@ -3,9 +3,9 @@
     "description": [
         "The user focuses its\n",
         "mind before launching\n",
-        "a punch. It will fail\n",
-        "if the user is hit\n",
-        "before it is used."
+        "a punch. It will fail if\n",
+        "the user is hit before\n",
+        "it is used.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_FIGHTING",

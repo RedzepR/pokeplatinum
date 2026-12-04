@@ -3,9 +3,9 @@
     "description": [
         "The user affixes the\n",
         "foe with a dark,\n",
-        "arresting look.\n",
-        "The target becomes\n",
-        "unable to flee."
+        "arresting look. The\n",
+        "target becomes unable\n",
+        "to flee.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_NORMAL",
@@ -19,7 +19,6 @@
     "range": "RANGE_SINGLE_TARGET",
     "priority": 0,
     "flags": [
-        "MOVE_FLAG_CAN_PROTECT",
         "MOVE_FLAG_CAN_MAGIC_COAT",
         "MOVE_FLAG_CAN_MIRROR_MOVE"
     ],

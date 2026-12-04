@@ -2,10 +2,10 @@
     "name": "Spikes",
     "description": [
         "The user lays a trap\n",
-        "of spikes at the\n",
-        "foe’s feet. The trap\n",
-        "hurts foes that\n",
-        "switch into battle."
+        "of spikes at the foe’s\n",
+        "feet. The trap hurts\n",
+        "foes that switch into\n",
+        "battle.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_GROUND",

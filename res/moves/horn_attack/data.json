@@ -1,10 +1,9 @@
 {
     "name": "Horn Attack",
     "description": [
-        "The foe is jabbed\n",
-        "with a sharply\n",
-        "pointed horn to\n",
-        "inflict damage.\n"
+        "Hits the target. 20%\n",
+        "chance to raise user\n",
+        "Attack.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_NORMAL",
@@ -12,8 +11,8 @@
     "accuracy": 100,
     "pp": 25,
     "effect": {
-        "type": "BATTLE_EFFECT_HIT",
-        "chance": 0
+        "type": "BATTLE_EFFECT_RAISE_ATTACK_HIT",
+        "chance": 20
     },
     "range": "RANGE_SINGLE_TARGET",
     "priority": 0,

@@ -3,9 +3,9 @@
     "description": [
         "The user drops onto\n",
         "the foe with its full\n",
-        "body weight.\n",
-        "It may leave the foe\n",
-        "paralyzed."
+        "body weight. It may\n",
+        "leave the foe\n",
+        "paralyzed.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_NORMAL",

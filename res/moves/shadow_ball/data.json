@@ -3,9 +3,9 @@
     "description": [
         "The user hurls a\n",
         "shadowy blob at the\n",
-        "foe. It may also\n",
-        "lower the foe’s\n",
-        "Sp. Def stat."
+        "foe. It may also lower\n",
+        "the foe’s Sp. Def\n",
+        "stat.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_GHOST",

@@ -1,16 +1,13 @@
 {
     "name": "Hypnosis",
     "description": [
-        "The user employs\n",
-        "hypnotic suggestion\n",
-        "to make the target\n",
-        "fall into a deep\n",
-        "sleep."
+        "Puts the target to\n",
+        "sleep.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_PSYCHIC",
     "power": 0,
-    "accuracy": 60,
+    "accuracy": 65,
     "pp": 20,
     "effect": {
         "type": "BATTLE_EFFECT_STATUS_SLEEP",

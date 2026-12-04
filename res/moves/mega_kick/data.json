@@ -1,18 +1,17 @@
 {
     "name": "Mega Kick",
     "description": [
-        "The foe is attacked\n",
-        "by a kick launched\n",
-        "with muscle-packed\n",
-        "power.\n"
+        "Hits the target. User\n",
+        "takes crash damage on\n",
+        "a miss.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_NORMAL",
     "power": 120,
-    "accuracy": 75,
+    "accuracy": 95,
     "pp": 5,
     "effect": {
-        "type": "BATTLE_EFFECT_HIT",
+        "type": "BATTLE_EFFECT_CRASH_ON_MISS",
         "chance": 0
     },
     "range": "RANGE_SINGLE_TARGET",

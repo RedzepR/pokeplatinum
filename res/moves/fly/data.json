@@ -4,12 +4,12 @@
         "The user soars, then\n",
         "strikes on the second\n",
         "turn. It can also be\n",
-        "used for flying to\n",
-        "any familiar town."
+        "used for flying to any\n",
+        "familiar town.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_FLYING",
-    "power": 90,
+    "power": 100,
     "accuracy": 95,
     "pp": 15,
     "effect": {

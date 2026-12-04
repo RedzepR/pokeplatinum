@@ -5,7 +5,7 @@
         "of poison spikes at\n",
         "the foe’s feet. They\n",
         "poison foes that\n",
-        "switch into battle."
+        "switch into battle.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_POISON",
@@ -19,8 +19,8 @@
     "range": "RANGE_OPPONENT_SIDE",
     "priority": 0,
     "flags": [
-        "MOVE_FLAG_HIDES_HP_GAUGES",
-        "MOVE_FLAG_CAN_MAGIC_COAT"
+        "MOVE_FLAG_CAN_MAGIC_COAT",
+        "MOVE_FLAG_HIDES_HP_GAUGES"
     ],
     "contest": {
         "effect": "CONTEST_EFFECT_SUPPRESS_VOLTAGE",

@@ -3,9 +3,8 @@
     "description": [
         "The user scatters\n",
         "curious leaves that\n",
-        "chase the foe.\n",
-        "This attack will not\n",
-        "miss."
+        "chase the foe. This\n",
+        "attack will not miss.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_GRASS",

@@ -1,11 +1,10 @@
 {
     "name": "Aerial Ace",
     "description": [
-        "The user confounds\n",
-        "the foe with speed,\n",
-        "then slashes.\n",
-        "The attack lands\n",
-        "without fail."
+        "Priority +1. Hits the\n",
+        "target. Bypasses\n",
+        "accuracy and evasion\n",
+        "checks.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_FLYING",
@@ -17,7 +16,7 @@
         "chance": 0
     },
     "range": "RANGE_SINGLE_TARGET",
-    "priority": 0,
+    "priority": 1,
     "flags": [
         "MOVE_FLAG_MAKES_CONTACT",
         "MOVE_FLAG_CAN_PROTECT",

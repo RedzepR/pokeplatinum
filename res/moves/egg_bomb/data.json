@@ -1,21 +1,20 @@
 {
     "name": "Egg Bomb",
     "description": [
-        "A large egg is hurled\n",
-        "with maximum force at\n",
-        "the foe to inflict\n",
-        "damage.\n"
+        "Hits both foes and\n",
+        "scatters coins to\n",
+        "collect after battle.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_NORMAL",
     "power": 100,
-    "accuracy": 75,
+    "accuracy": 100,
     "pp": 10,
     "effect": {
-        "type": "BATTLE_EFFECT_HIT",
+        "type": "BATTLE_EFFECT_INCREASE_PRIZE_MONEY",
         "chance": 0
     },
-    "range": "RANGE_SINGLE_TARGET",
+    "range": "RANGE_ADJACENT_OPPONENTS",
     "priority": 0,
     "flags": [
         "MOVE_FLAG_CAN_PROTECT",

@@ -1,11 +1,11 @@
 {
     "name": "Mud Sport",
     "description": [
-        "The user covers\n",
-        "itself with mud. It\n",
-        "weakens Electric-\n",
-        "type moves while the\n",
-        "user is in the battle."
+        "The user covers itself\n",
+        "with mud. It weakens\n",
+        "Electric- type moves\n",
+        "while the user is in\n",
+        "the battle.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_GROUND",

@@ -1,20 +1,18 @@
 {
     "name": "Meteor Mash",
     "description": [
-        "The foe is hit with a\n",
-        "hard punch fired\n",
-        "like a meteor.\n",
-        "It may also raise\n",
-        "the user’s Attack."
+        "Hits the target. 50%\n",
+        "chance to raise user\n",
+        "Attack.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_STEEL",
-    "power": 100,
-    "accuracy": 85,
+    "power": 90,
+    "accuracy": 90,
     "pp": 10,
     "effect": {
         "type": "BATTLE_EFFECT_RAISE_ATTACK_HIT",
-        "chance": 20
+        "chance": 50
     },
     "range": "RANGE_SINGLE_TARGET",
     "priority": 0,

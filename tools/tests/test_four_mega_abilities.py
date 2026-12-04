@@ -37,13 +37,14 @@ typedef struct { int type, power, effect, effectChance, class, flags; } Move;
 typedef struct { int ability, suppressed, curHP, maxHP, type1, type2;
     int itemEffect, itemPower; u32 statusVolatile, moveEffectsMask;
     struct { int magnetRiseTurns; } moveEffectsData; } Mon;
-typedef struct { Move moveTable[512]; Mon battleMons[4];
+typedef struct { Move moveTable[MAX_MOVES]; Mon battleMons[4];
     u32 sideEffectIndirectFlags, sideEffectAbilityFlags, moveStatusFlags;
     u32 battleStatusMask, battleStatusMask2;
     int attacker, defender, moveCur, sideEffectMon, sideEffectType;
     int afterMoveHitCheckState, afterMoveHitCheckTemp, hpCalcTemp, msgBattlerTemp;
     int command, commandNext, loadedScript, parentalBondActive, multiHitCounter, parentalBondRecoilPending;
     u32 parentalBondDeferredSelfFlags;
+    BOOL moveSelfEffectApplied;
     struct { int shellBellDamageDealt; } selfTurnFlags[4]; } BattleContext;
 typedef int BattleSystem;
 #define MOVE_DATA(move) battleCtx->moveTable[move]
@@ -113,14 +114,14 @@ ctx.battleMons[0].curHP=ctx.battleMons[1].curHP=100;
 ctx.battleMons[0].ability=ABILITY_PARENTAL_BOND;ctx.parentalBondActive=1;
 int parentalEffect=0;
 for(int hit=2;hit>=1;hit--) {
- ctx.multiHitCounter=hit;ctx.moveCur=MOVE_SECRET_POWER;
+ ctx.multiHitCounter=hit;ctx.moveSelfEffectApplied=FALSE;ctx.moveCur=MOVE_SECRET_POWER;
  ctx.sideEffectIndirectFlags=MOVE_SIDE_EFFECT_TO_DEFENDER|MOVE_SUBSCRIPT_PTR_BURN;
  assert(BattleSystem_TriggerSecondaryEffect(0,&ctx,&parentalEffect)==(hit==1));
- ctx.moveCur=MOVE_FLAMETHROWER;
+ ctx.moveSelfEffectApplied=FALSE;ctx.moveCur=MOVE_FLAMETHROWER;
  ctx.sideEffectIndirectFlags=MOVE_SIDE_EFFECT_TO_DEFENDER|MOVE_SUBSCRIPT_PTR_BURN;
  assert(BattleSystem_TriggerSecondaryEffect(0,&ctx,&parentalEffect));
 }
-ctx.moveCur=MOVE_SUPERPOWER;ctx.multiHitCounter=2;
+ctx.moveSelfEffectApplied=FALSE;ctx.moveCur=MOVE_SUPERPOWER;ctx.multiHitCounter=2;
 ctx.sideEffectIndirectFlags=MOVE_SIDE_EFFECT_ON_HIT|MOVE_SIDE_EFFECT_TO_ATTACKER|MOVE_SUBSCRIPT_PTR_USER_ATK_AND_DEF_DOWN_1_STAGE;
 assert(!BattleSystem_TriggerSecondaryEffect(0,&ctx,&parentalEffect));
 assert(ctx.parentalBondDeferredSelfFlags && ctx.sideEffectIndirectFlags==0);
@@ -132,7 +133,7 @@ ctx.parentalBondActive=0;ctx.multiHitCounter=0;
 ctx.battleMons[0].curHP=80; ctx.battleMons[0].maxHP=100;
 ctx.battleMons[1].curHP=ctx.battleMons[1].maxHP=100;
 ctx.battleMons[0].ability=ABILITY_SHEER_FORCE;
-ctx.moveCur=MOVE_FLAMETHROWER;
+ctx.moveSelfEffectApplied=FALSE;ctx.moveCur=MOVE_FLAMETHROWER;
 assert(BattleSystem_SheerForceApplies(&ctx,0,ctx.moveCur));
 ctx.battleMons[0].suppressed=1;
 assert(!BattleSystem_SheerForceApplies(&ctx,0,ctx.moveCur));
@@ -141,13 +142,13 @@ int effect=0;
 ctx.sideEffectIndirectFlags=MOVE_SIDE_EFFECT_TO_DEFENDER|MOVE_SUBSCRIPT_PTR_BURN;
 assert(!BattleSystem_TriggerSecondaryEffect(0,&ctx,&effect));
 assert(ctx.sideEffectIndirectFlags==0);
-ctx.moveCur=MOVE_CHARGE_BEAM;
+ctx.moveSelfEffectApplied=FALSE;ctx.moveCur=MOVE_CHARGE_BEAM;
 ctx.sideEffectIndirectFlags=MOVE_SIDE_EFFECT_TO_ATTACKER|MOVE_SUBSCRIPT_PTR_SP_ATTACK_UP_1_STAGE;
 assert(!BattleSystem_TriggerSecondaryEffect(0,&ctx,&effect));
 // Combined recoil/status scripts must keep recoil, with no status roll.
 int recoilMoves[]={MOVE_FLARE_BLITZ,MOVE_VOLT_TACKLE};
 for(int i=0;i<2;i++) {
- ctx.moveCur=recoilMoves[i];
+ ctx.moveSelfEffectApplied=FALSE;ctx.moveCur=recoilMoves[i];
  ctx.sideEffectIndirectFlags=MOVE_SIDE_EFFECT_PROBABILISTIC|MOVE_SIDE_EFFECT_TO_DEFENDER|MOVE_SUBSCRIPT_PTR_RECOIL_1_3_CHANCE_TO_BURN;
  ctx.battleStatusMask=SYSCTL_APPLY_SECONDARY_EFFECT;
  assert(BattleSystem_TriggerSecondaryEffect(0,&ctx,&effect));
@@ -155,12 +156,12 @@ for(int i=0;i<2;i++) {
  assert(!(ctx.battleStatusMask & SYSCTL_APPLY_SECONDARY_EFFECT));
 }
 // Primary charge effects retain native dispatch and chance.
-ctx.moveCur=MOVE_SKULL_BASH;
+ctx.moveSelfEffectApplied=FALSE;ctx.moveCur=MOVE_SKULL_BASH;
 ctx.sideEffectIndirectFlags=MOVE_SIDE_EFFECT_TO_ATTACKER|MOVE_SUBSCRIPT_PTR_DEFENSE_UP_1_STAGE;
 assert(BattleSystem_TriggerSecondaryEffect(0,&ctx,&effect));
 assert(effect==MOVE_SUBSCRIPT_PTR_DEFENSE_UP_1_STAGE);
 // Suppression restores Flamethrower's chance; ability reactions survive.
-ctx.moveCur=MOVE_FLAMETHROWER;
+ctx.moveSelfEffectApplied=FALSE;ctx.moveCur=MOVE_FLAMETHROWER;
 ctx.battleMons[0].suppressed=1;
 ctx.sideEffectIndirectFlags=MOVE_SIDE_EFFECT_TO_DEFENDER|MOVE_SUBSCRIPT_PTR_BURN;
 assert(BattleSystem_TriggerSecondaryEffect(0,&ctx,&effect));
@@ -175,11 +176,11 @@ ctx.selfTurnFlags[0].shellBellDamageDealt=-80;
 int items[]={HOLD_EFFECT_HP_DRAIN_ON_ATK,HOLD_EFFECT_HP_RESTORE_ON_DMG};
 for(int i=0;i<2;i++) {
  ctx.battleMons[0].itemEffect=items[i]; ctx.battleMons[0].itemPower=8;
- ctx.afterMoveHitCheckState=0; ctx.moveCur=MOVE_FLAMETHROWER;
+ ctx.afterMoveHitCheckState=0; ctx.moveSelfEffectApplied=FALSE;ctx.moveCur=MOVE_FLAMETHROWER;
  assert(!BattleControllerPlayer_TriggerAfterMoveHitEffects(0,&ctx));
- ctx.moveCur=MOVE_HYDRO_PUMP;
+ ctx.moveSelfEffectApplied=FALSE;ctx.moveCur=MOVE_HYDRO_PUMP;
  assert(BattleControllerPlayer_TriggerAfterMoveHitEffects(0,&ctx));
- ctx.afterMoveHitCheckState=0; ctx.battleMons[0].suppressed=1; ctx.moveCur=MOVE_FLAMETHROWER;
+ ctx.afterMoveHitCheckState=0; ctx.battleMons[0].suppressed=1; ctx.moveSelfEffectApplied=FALSE;ctx.moveCur=MOVE_FLAMETHROWER;
  assert(BattleControllerPlayer_TriggerAfterMoveHitEffects(0,&ctx));
  ctx.battleMons[0].suppressed=0;
 }

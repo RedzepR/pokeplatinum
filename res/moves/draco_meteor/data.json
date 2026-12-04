@@ -5,11 +5,11 @@
         "down from the sky.\n",
         "The attack’s recoil\n",
         "sharply reduces the\n",
-        "user’s Sp. Atk stat."
+        "user’s Sp. Atk stat.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_DRAGON",
-    "power": 140,
+    "power": 130,
     "accuracy": 90,
     "pp": 5,
     "effect": {

@@ -3,9 +3,9 @@
     "description": [
         "The user creates a\n",
         "bizarre area in which\n",
-        "slower Pokémon get\n",
-        "to move first for five\n",
-        "turns."
+        "slower Pokémon get to\n",
+        "move first for five\n",
+        "turns.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_PSYCHIC",

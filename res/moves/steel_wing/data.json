@@ -1,10 +1,9 @@
 {
     "name": "Steel Wing",
     "description": [
-        "The foe is hit with\n",
-        "wings of steel.\n",
-        "It may also raise the\n",
-        "user’s Defense stat.\n"
+        "Hits the target. 25%\n",
+        "chance to raise user\n",
+        "Defense.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_STEEL",
@@ -13,7 +12,7 @@
     "pp": 25,
     "effect": {
         "type": "BATTLE_EFFECT_RAISE_DEF_HIT",
-        "chance": 10
+        "chance": 25
     },
     "range": "RANGE_SINGLE_TARGET",
     "priority": 0,

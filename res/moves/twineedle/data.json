@@ -3,13 +3,12 @@
     "description": [
         "The foe is stabbed\n",
         "twice by a pair of\n",
-        "stingers.\n",
-        "It may also poison\n",
-        "the target."
+        "stingers. It may also\n",
+        "poison the target.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_BUG",
-    "power": 25,
+    "power": 35,
     "accuracy": 100,
     "pp": 20,
     "effect": {

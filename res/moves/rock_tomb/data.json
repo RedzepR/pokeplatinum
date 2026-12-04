@@ -1,17 +1,15 @@
 {
     "name": "Rock Tomb",
     "description": [
-        "Boulders are hurled\n",
-        "at the foe. It also\n",
-        "lowers the foe’s\n",
-        "Speed by preventing\n",
-        "its movement."
+        "Hits the target.\n",
+        "Lowers Speed one\n",
+        "stage.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_ROCK",
-    "power": 50,
-    "accuracy": 80,
-    "pp": 10,
+    "power": 60,
+    "accuracy": 100,
+    "pp": 15,
     "effect": {
         "type": "BATTLE_EFFECT_LOWER_SPEED_HIT",
         "chance": 100

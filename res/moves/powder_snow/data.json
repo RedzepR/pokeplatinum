@@ -1,11 +1,9 @@
 {
     "name": "Powder Snow",
     "description": [
-        "The user attacks with\n",
-        "a chilling gust of\n",
-        "powdery snow.\n",
-        "It may also freeze\n",
-        "the target."
+        "Priority +1. Hits both\n",
+        "foes. 10% chance to\n",
+        "freeze.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_ICE",
@@ -17,7 +15,7 @@
         "chance": 10
     },
     "range": "RANGE_ADJACENT_OPPONENTS",
-    "priority": 0,
+    "priority": 1,
     "flags": [
         "MOVE_FLAG_CAN_PROTECT",
         "MOVE_FLAG_CAN_MIRROR_MOVE"

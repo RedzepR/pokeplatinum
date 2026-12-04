@@ -2,10 +2,10 @@
     "name": "Poison Jab",
     "description": [
         "The foe is stabbed\n",
-        "with a tentacle or\n",
-        "arm steeped in\n",
-        "poison. It may also\n",
-        "poison the foe."
+        "with a tentacle or arm\n",
+        "steeped in poison. It\n",
+        "may also poison the\n",
+        "foe.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_POISON",

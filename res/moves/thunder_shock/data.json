@@ -1,11 +1,9 @@
 {
     "name": "ThunderShock",
     "description": [
-        "A jolt of electricity\n",
-        "is hurled at the foe\n",
-        "to inflict damage.\n",
-        "It may also leave the\n",
-        "foe paralyzed."
+        "Priority +1. Hits both\n",
+        "foes. 30% chance to\n",
+        "paralyze.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_ELECTRIC",
@@ -14,10 +12,10 @@
     "pp": 30,
     "effect": {
         "type": "BATTLE_EFFECT_PARALYZE_HIT",
-        "chance": 10
+        "chance": 30
     },
-    "range": "RANGE_SINGLE_TARGET",
-    "priority": 0,
+    "range": "RANGE_ADJACENT_OPPONENTS",
+    "priority": 1,
     "flags": [
         "MOVE_FLAG_CAN_PROTECT",
         "MOVE_FLAG_CAN_MIRROR_MOVE"

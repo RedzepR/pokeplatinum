@@ -1,11 +1,10 @@
 {
     "name": "Poison Tail",
     "description": [
-        "An attack with a\n",
-        "high critical-hit\n",
-        "ratio. This tail \n",
-        "attack may also \n",
-        "poison the foe."
+        "Priority +1. High\n",
+        "critical-hit ratio. 10%\n",
+        "chance to poison the\n",
+        "target.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_POISON",
@@ -17,7 +16,7 @@
         "chance": 10
     },
     "range": "RANGE_SINGLE_TARGET",
-    "priority": 0,
+    "priority": 1,
     "flags": [
         "MOVE_FLAG_MAKES_CONTACT",
         "MOVE_FLAG_CAN_PROTECT",

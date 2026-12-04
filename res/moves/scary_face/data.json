@@ -1,22 +1,19 @@
 {
     "name": "Scary Face",
     "description": [
-        "The user frightens\n",
-        "the foe with a scary\n",
-        "face to sharply\n",
-        "reduce its Speed\n",
-        "stat."
+        "Lowers both foes’\n",
+        "Speed two stages.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_NORMAL",
     "power": 0,
-    "accuracy": 90,
+    "accuracy": 100,
     "pp": 10,
     "effect": {
         "type": "BATTLE_EFFECT_SPEED_DOWN_2",
         "chance": 0
     },
-    "range": "RANGE_SINGLE_TARGET",
+    "range": "RANGE_ADJACENT_OPPONENTS",
     "priority": 0,
     "flags": [
         "MOVE_FLAG_CAN_PROTECT",

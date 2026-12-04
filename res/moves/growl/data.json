@@ -3,9 +3,9 @@
     "description": [
         "The user growls in an\n",
         "endearing way, making\n",
-        "the foe less wary.\n",
-        "The target’s Attack\n",
-        "stat is lowered."
+        "the foe less wary. The\n",
+        "target’s Attack stat\n",
+        "is lowered.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_NORMAL",

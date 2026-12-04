@@ -1,0 +1,30 @@
+{
+    "name": "Scorching Sands",
+    "description": [
+        "Hits both foes. 30%\n",
+        "chance to burn each\n",
+        "target.\n"
+    ],
+    "class": "CLASS_SPECIAL",
+    "type": "TYPE_GROUND",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 10,
+    "effect": {
+        "type": "BATTLE_EFFECT_BURN_HIT",
+        "chance": 30
+    },
+    "range": "RANGE_ADJACENT_OPPONENTS",
+    "priority": 0,
+    "flags": [
+        "MOVE_FLAG_CAN_PROTECT",
+        "MOVE_FLAG_CAN_MIRROR_MOVE",
+        "MOVE_FLAG_TRIGGERS_KINGS_ROCK",
+        "MOVE_FLAG_HIDES_HP_GAUGES",
+        "MOVE_FLAG_HIDES_SHADOWS"
+    ],
+    "contest": {
+        "effect": "CONTEST_EFFECT_LOWERS_VOLTAGE",
+        "type": "CONTEST_TYPE_BEAUTY"
+    }
+}

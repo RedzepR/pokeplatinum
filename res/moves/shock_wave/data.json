@@ -1,11 +1,9 @@
 {
     "name": "Shock Wave",
     "description": [
-        "The user strikes the\n",
-        "foe with a quick jolt\n",
-        "of electricity.\n",
-        "This attack cannot be\n",
-        "evaded."
+        "Hits both foes.\n",
+        "Bypasses accuracy\n",
+        "and evasion checks.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_ELECTRIC",
@@ -16,7 +14,7 @@
         "type": "BATTLE_EFFECT_BYPASS_ACCURACY",
         "chance": 0
     },
-    "range": "RANGE_SINGLE_TARGET",
+    "range": "RANGE_ADJACENT_OPPONENTS",
     "priority": 0,
     "flags": [
         "MOVE_FLAG_CAN_PROTECT",

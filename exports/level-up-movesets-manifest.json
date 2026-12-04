@@ -1,0 +1,1505 @@
+{
+  "bulbasaur": [
+    "res/pokemon/bulbasaur/data.json"
+  ],
+  "ivysaur": [
+    "res/pokemon/ivysaur/data.json"
+  ],
+  "venusaur": [
+    "res/pokemon/venusaur/data.json"
+  ],
+  "charmander": [
+    "res/pokemon/charmander/data.json"
+  ],
+  "charmeleon": [
+    "res/pokemon/charmeleon/data.json"
+  ],
+  "charizard": [
+    "res/pokemon/charizard/data.json"
+  ],
+  "squirtle": [
+    "res/pokemon/squirtle/data.json"
+  ],
+  "wartortle": [
+    "res/pokemon/wartortle/data.json"
+  ],
+  "blastoise": [
+    "res/pokemon/blastoise/data.json"
+  ],
+  "caterpie": [
+    "res/pokemon/caterpie/data.json"
+  ],
+  "metapod": [
+    "res/pokemon/metapod/data.json"
+  ],
+  "butterfree": [
+    "res/pokemon/butterfree/data.json"
+  ],
+  "weedle": [
+    "res/pokemon/weedle/data.json"
+  ],
+  "kakuna": [
+    "res/pokemon/kakuna/data.json"
+  ],
+  "beedrill": [
+    "res/pokemon/beedrill/data.json"
+  ],
+  "pidgey": [
+    "res/pokemon/pidgey/data.json"
+  ],
+  "pidgeotto": [
+    "res/pokemon/pidgeotto/data.json"
+  ],
+  "pidgeot": [
+    "res/pokemon/pidgeot/data.json"
+  ],
+  "rattata": [
+    "res/pokemon/rattata/data.json"
+  ],
+  "raticate": [
+    "res/pokemon/raticate/data.json"
+  ],
+  "spearow": [
+    "res/pokemon/spearow/data.json"
+  ],
+  "fearow": [
+    "res/pokemon/fearow/data.json"
+  ],
+  "ekans": [
+    "res/pokemon/ekans/data.json"
+  ],
+  "arbok": [
+    "res/pokemon/arbok/data.json"
+  ],
+  "pikachu": [
+    "res/pokemon/pikachu/data.json"
+  ],
+  "raichu": [
+    "res/pokemon/raichu/data.json"
+  ],
+  "sandshrew": [
+    "res/pokemon/sandshrew/data.json"
+  ],
+  "sandslash": [
+    "res/pokemon/sandslash/data.json"
+  ],
+  "nidoran_f": [
+    "res/pokemon/nidoran_f/data.json"
+  ],
+  "nidorina": [
+    "res/pokemon/nidorina/data.json"
+  ],
+  "nidoqueen": [
+    "res/pokemon/nidoqueen/data.json"
+  ],
+  "nidoran_m": [
+    "res/pokemon/nidoran_m/data.json"
+  ],
+  "nidorino": [
+    "res/pokemon/nidorino/data.json"
+  ],
+  "nidoking": [
+    "res/pokemon/nidoking/data.json"
+  ],
+  "clefairy": [
+    "res/pokemon/clefairy/data.json"
+  ],
+  "clefable": [
+    "res/pokemon/clefable/data.json"
+  ],
+  "vulpix": [
+    "res/pokemon/vulpix/data.json"
+  ],
+  "ninetales": [
+    "res/pokemon/ninetales/data.json"
+  ],
+  "jigglypuff": [
+    "res/pokemon/jigglypuff/data.json"
+  ],
+  "wigglytuff": [
+    "res/pokemon/wigglytuff/data.json"
+  ],
+  "zubat": [
+    "res/pokemon/zubat/data.json"
+  ],
+  "golbat": [
+    "res/pokemon/golbat/data.json"
+  ],
+  "oddish": [
+    "res/pokemon/oddish/data.json"
+  ],
+  "gloom": [
+    "res/pokemon/gloom/data.json"
+  ],
+  "vileplume": [
+    "res/pokemon/vileplume/data.json"
+  ],
+  "paras": [
+    "res/pokemon/paras/data.json"
+  ],
+  "parasect": [
+    "res/pokemon/parasect/data.json"
+  ],
+  "venonat": [
+    "res/pokemon/venonat/data.json"
+  ],
+  "venomoth": [
+    "res/pokemon/venomoth/data.json"
+  ],
+  "diglett": [
+    "res/pokemon/diglett/data.json"
+  ],
+  "dugtrio": [
+    "res/pokemon/dugtrio/data.json"
+  ],
+  "meowth": [
+    "res/pokemon/meowth/data.json"
+  ],
+  "persian": [
+    "res/pokemon/persian/data.json"
+  ],
+  "psyduck": [
+    "res/pokemon/psyduck/data.json"
+  ],
+  "golduck": [
+    "res/pokemon/golduck/data.json"
+  ],
+  "mankey": [
+    "res/pokemon/mankey/data.json"
+  ],
+  "primeape": [
+    "res/pokemon/primeape/data.json"
+  ],
+  "growlithe": [
+    "res/pokemon/growlithe/data.json"
+  ],
+  "arcanine": [
+    "res/pokemon/arcanine/data.json"
+  ],
+  "poliwag": [
+    "res/pokemon/poliwag/data.json"
+  ],
+  "poliwhirl": [
+    "res/pokemon/poliwhirl/data.json"
+  ],
+  "poliwrath": [
+    "res/pokemon/poliwrath/data.json"
+  ],
+  "abra": [
+    "res/pokemon/abra/data.json"
+  ],
+  "kadabra": [
+    "res/pokemon/kadabra/data.json"
+  ],
+  "alakazam": [
+    "res/pokemon/alakazam/data.json"
+  ],
+  "machop": [
+    "res/pokemon/machop/data.json"
+  ],
+  "machoke": [
+    "res/pokemon/machoke/data.json"
+  ],
+  "machamp": [
+    "res/pokemon/machamp/data.json"
+  ],
+  "bellsprout": [
+    "res/pokemon/bellsprout/data.json"
+  ],
+  "weepinbell": [
+    "res/pokemon/weepinbell/data.json"
+  ],
+  "victreebel": [
+    "res/pokemon/victreebel/data.json"
+  ],
+  "tentacool": [
+    "res/pokemon/tentacool/data.json"
+  ],
+  "tentacruel": [
+    "res/pokemon/tentacruel/data.json"
+  ],
+  "geodude": [
+    "res/pokemon/geodude/data.json"
+  ],
+  "graveler": [
+    "res/pokemon/graveler/data.json"
+  ],
+  "golem": [
+    "res/pokemon/golem/data.json"
+  ],
+  "ponyta": [
+    "res/pokemon/ponyta/data.json"
+  ],
+  "rapidash": [
+    "res/pokemon/rapidash/data.json"
+  ],
+  "slowpoke": [
+    "res/pokemon/slowpoke/data.json"
+  ],
+  "slowbro": [
+    "res/pokemon/slowbro/data.json"
+  ],
+  "magnemite": [
+    "res/pokemon/magnemite/data.json"
+  ],
+  "magneton": [
+    "res/pokemon/magneton/data.json"
+  ],
+  "farfetchd": [
+    "res/pokemon/farfetchd/data.json"
+  ],
+  "doduo": [
+    "res/pokemon/doduo/data.json"
+  ],
+  "dodrio": [
+    "res/pokemon/dodrio/data.json"
+  ],
+  "seel": [
+    "res/pokemon/seel/data.json"
+  ],
+  "dewgong": [
+    "res/pokemon/dewgong/data.json"
+  ],
+  "grimer": [
+    "res/pokemon/grimer/data.json"
+  ],
+  "muk": [
+    "res/pokemon/muk/data.json"
+  ],
+  "shellder": [
+    "res/pokemon/shellder/data.json"
+  ],
+  "cloyster": [
+    "res/pokemon/cloyster/data.json"
+  ],
+  "gastly": [
+    "res/pokemon/gastly/data.json"
+  ],
+  "haunter": [
+    "res/pokemon/haunter/data.json"
+  ],
+  "gengar": [
+    "res/pokemon/gengar/data.json"
+  ],
+  "onix": [
+    "res/pokemon/onix/data.json"
+  ],
+  "drowzee": [
+    "res/pokemon/drowzee/data.json"
+  ],
+  "hypno": [
+    "res/pokemon/hypno/data.json"
+  ],
+  "krabby": [
+    "res/pokemon/krabby/data.json"
+  ],
+  "kingler": [
+    "res/pokemon/kingler/data.json"
+  ],
+  "voltorb": [
+    "res/pokemon/voltorb/data.json"
+  ],
+  "electrode": [
+    "res/pokemon/electrode/data.json"
+  ],
+  "exeggcute": [
+    "res/pokemon/exeggcute/data.json"
+  ],
+  "exeggutor": [
+    "res/pokemon/exeggutor/data.json"
+  ],
+  "cubone": [
+    "res/pokemon/cubone/data.json"
+  ],
+  "marowak": [
+    "res/pokemon/marowak/data.json"
+  ],
+  "hitmonlee": [
+    "res/pokemon/hitmonlee/data.json"
+  ],
+  "hitmonchan": [
+    "res/pokemon/hitmonchan/data.json"
+  ],
+  "lickitung": [
+    "res/pokemon/lickitung/data.json"
+  ],
+  "koffing": [
+    "res/pokemon/koffing/data.json"
+  ],
+  "weezing": [
+    "res/pokemon/weezing/data.json"
+  ],
+  "rhyhorn": [
+    "res/pokemon/rhyhorn/data.json"
+  ],
+  "rhydon": [
+    "res/pokemon/rhydon/data.json"
+  ],
+  "chansey": [
+    "res/pokemon/chansey/data.json"
+  ],
+  "tangela": [
+    "res/pokemon/tangela/data.json"
+  ],
+  "kangaskhan": [
+    "res/pokemon/kangaskhan/data.json"
+  ],
+  "horsea": [
+    "res/pokemon/horsea/data.json"
+  ],
+  "seadra": [
+    "res/pokemon/seadra/data.json"
+  ],
+  "goldeen": [
+    "res/pokemon/goldeen/data.json"
+  ],
+  "seaking": [
+    "res/pokemon/seaking/data.json"
+  ],
+  "staryu": [
+    "res/pokemon/staryu/data.json"
+  ],
+  "starmie": [
+    "res/pokemon/starmie/data.json"
+  ],
+  "mr_mime": [
+    "res/pokemon/mr_mime/data.json"
+  ],
+  "scyther": [
+    "res/pokemon/scyther/data.json"
+  ],
+  "jynx": [
+    "res/pokemon/jynx/data.json"
+  ],
+  "electabuzz": [
+    "res/pokemon/electabuzz/data.json"
+  ],
+  "magmar": [
+    "res/pokemon/magmar/data.json"
+  ],
+  "pinsir": [
+    "res/pokemon/pinsir/data.json"
+  ],
+  "tauros": [
+    "res/pokemon/tauros/data.json"
+  ],
+  "magikarp": [
+    "res/pokemon/magikarp/data.json"
+  ],
+  "gyarados": [
+    "res/pokemon/gyarados/data.json"
+  ],
+  "lapras": [
+    "res/pokemon/lapras/data.json"
+  ],
+  "ditto": [
+    "res/pokemon/ditto/data.json"
+  ],
+  "eevee": [
+    "res/pokemon/eevee/data.json"
+  ],
+  "vaporeon": [
+    "res/pokemon/vaporeon/data.json"
+  ],
+  "jolteon": [
+    "res/pokemon/jolteon/data.json"
+  ],
+  "flareon": [
+    "res/pokemon/flareon/data.json"
+  ],
+  "porygon": [
+    "res/pokemon/porygon/data.json"
+  ],
+  "omanyte": [
+    "res/pokemon/omanyte/data.json"
+  ],
+  "omastar": [
+    "res/pokemon/omastar/data.json"
+  ],
+  "kabuto": [
+    "res/pokemon/kabuto/data.json"
+  ],
+  "kabutops": [
+    "res/pokemon/kabutops/data.json"
+  ],
+  "aerodactyl": [
+    "res/pokemon/aerodactyl/data.json"
+  ],
+  "snorlax": [
+    "res/pokemon/snorlax/data.json"
+  ],
+  "articuno": [
+    "res/pokemon/articuno/data.json"
+  ],
+  "zapdos": [
+    "res/pokemon/zapdos/data.json"
+  ],
+  "moltres": [
+    "res/pokemon/moltres/data.json"
+  ],
+  "dratini": [
+    "res/pokemon/dratini/data.json"
+  ],
+  "dragonair": [
+    "res/pokemon/dragonair/data.json"
+  ],
+  "dragonite": [
+    "res/pokemon/dragonite/data.json"
+  ],
+  "mewtwo": [
+    "res/pokemon/mewtwo/data.json"
+  ],
+  "mew": [
+    "res/pokemon/mew/data.json"
+  ],
+  "chikorita": [
+    "res/pokemon/chikorita/data.json"
+  ],
+  "bayleef": [
+    "res/pokemon/bayleef/data.json"
+  ],
+  "meganium": [
+    "res/pokemon/meganium/data.json"
+  ],
+  "cyndaquil": [
+    "res/pokemon/cyndaquil/data.json"
+  ],
+  "quilava": [
+    "res/pokemon/quilava/data.json"
+  ],
+  "typhlosion": [
+    "res/pokemon/typhlosion/data.json"
+  ],
+  "totodile": [
+    "res/pokemon/totodile/data.json"
+  ],
+  "croconaw": [
+    "res/pokemon/croconaw/data.json"
+  ],
+  "feraligatr": [
+    "res/pokemon/feraligatr/data.json"
+  ],
+  "sentret": [
+    "res/pokemon/sentret/data.json"
+  ],
+  "furret": [
+    "res/pokemon/furret/data.json"
+  ],
+  "hoothoot": [
+    "res/pokemon/hoothoot/data.json"
+  ],
+  "noctowl": [
+    "res/pokemon/noctowl/data.json"
+  ],
+  "ledyba": [
+    "res/pokemon/ledyba/data.json"
+  ],
+  "ledian": [
+    "res/pokemon/ledian/data.json"
+  ],
+  "spinarak": [
+    "res/pokemon/spinarak/data.json"
+  ],
+  "ariados": [
+    "res/pokemon/ariados/data.json"
+  ],
+  "crobat": [
+    "res/pokemon/crobat/data.json"
+  ],
+  "chinchou": [
+    "res/pokemon/chinchou/data.json"
+  ],
+  "lanturn": [
+    "res/pokemon/lanturn/data.json"
+  ],
+  "pichu": [
+    "res/pokemon/pichu/data.json"
+  ],
+  "cleffa": [
+    "res/pokemon/cleffa/data.json"
+  ],
+  "igglybuff": [
+    "res/pokemon/igglybuff/data.json"
+  ],
+  "togepi": [
+    "res/pokemon/togepi/data.json"
+  ],
+  "togetic": [
+    "res/pokemon/togetic/data.json"
+  ],
+  "natu": [
+    "res/pokemon/natu/data.json"
+  ],
+  "xatu": [
+    "res/pokemon/xatu/data.json"
+  ],
+  "mareep": [
+    "res/pokemon/mareep/data.json"
+  ],
+  "flaaffy": [
+    "res/pokemon/flaaffy/data.json"
+  ],
+  "ampharos": [
+    "res/pokemon/ampharos/data.json"
+  ],
+  "bellossom": [
+    "res/pokemon/bellossom/data.json"
+  ],
+  "marill": [
+    "res/pokemon/marill/data.json"
+  ],
+  "azumarill": [
+    "res/pokemon/azumarill/data.json"
+  ],
+  "sudowoodo": [
+    "res/pokemon/sudowoodo/data.json"
+  ],
+  "politoed": [
+    "res/pokemon/politoed/data.json"
+  ],
+  "hoppip": [
+    "res/pokemon/hoppip/data.json"
+  ],
+  "skiploom": [
+    "res/pokemon/skiploom/data.json"
+  ],
+  "jumpluff": [
+    "res/pokemon/jumpluff/data.json"
+  ],
+  "aipom": [
+    "res/pokemon/aipom/data.json"
+  ],
+  "sunkern": [
+    "res/pokemon/sunkern/data.json"
+  ],
+  "sunflora": [
+    "res/pokemon/sunflora/data.json"
+  ],
+  "yanma": [
+    "res/pokemon/yanma/data.json"
+  ],
+  "wooper": [
+    "res/pokemon/wooper/data.json"
+  ],
+  "quagsire": [
+    "res/pokemon/quagsire/data.json"
+  ],
+  "espeon": [
+    "res/pokemon/espeon/data.json"
+  ],
+  "umbreon": [
+    "res/pokemon/umbreon/data.json"
+  ],
+  "murkrow": [
+    "res/pokemon/murkrow/data.json"
+  ],
+  "slowking": [
+    "res/pokemon/slowking/data.json"
+  ],
+  "misdreavus": [
+    "res/pokemon/misdreavus/data.json"
+  ],
+  "unown": [
+    "res/pokemon/unown/data.json"
+  ],
+  "wobbuffet": [
+    "res/pokemon/wobbuffet/data.json"
+  ],
+  "girafarig": [
+    "res/pokemon/girafarig/data.json"
+  ],
+  "pineco": [
+    "res/pokemon/pineco/data.json"
+  ],
+  "forretress": [
+    "res/pokemon/forretress/data.json"
+  ],
+  "dunsparce": [
+    "res/pokemon/dunsparce/data.json"
+  ],
+  "gligar": [
+    "res/pokemon/gligar/data.json"
+  ],
+  "steelix": [
+    "res/pokemon/steelix/data.json"
+  ],
+  "snubbull": [
+    "res/pokemon/snubbull/data.json"
+  ],
+  "granbull": [
+    "res/pokemon/granbull/data.json"
+  ],
+  "qwilfish": [
+    "res/pokemon/qwilfish/data.json"
+  ],
+  "scizor": [
+    "res/pokemon/scizor/data.json"
+  ],
+  "shuckle": [
+    "res/pokemon/shuckle/data.json"
+  ],
+  "heracross": [
+    "res/pokemon/heracross/data.json"
+  ],
+  "sneasel": [
+    "res/pokemon/sneasel/data.json"
+  ],
+  "teddiursa": [
+    "res/pokemon/teddiursa/data.json"
+  ],
+  "ursaring": [
+    "res/pokemon/ursaring/data.json"
+  ],
+  "slugma": [
+    "res/pokemon/slugma/data.json"
+  ],
+  "magcargo": [
+    "res/pokemon/magcargo/data.json"
+  ],
+  "swinub": [
+    "res/pokemon/swinub/data.json"
+  ],
+  "piloswine": [
+    "res/pokemon/piloswine/data.json"
+  ],
+  "corsola": [
+    "res/pokemon/corsola/data.json"
+  ],
+  "remoraid": [
+    "res/pokemon/remoraid/data.json"
+  ],
+  "octillery": [
+    "res/pokemon/octillery/data.json"
+  ],
+  "delibird": [
+    "res/pokemon/delibird/data.json"
+  ],
+  "mantine": [
+    "res/pokemon/mantine/data.json"
+  ],
+  "skarmory": [
+    "res/pokemon/skarmory/data.json"
+  ],
+  "houndour": [
+    "res/pokemon/houndour/data.json"
+  ],
+  "houndoom": [
+    "res/pokemon/houndoom/data.json"
+  ],
+  "kingdra": [
+    "res/pokemon/kingdra/data.json"
+  ],
+  "phanpy": [
+    "res/pokemon/phanpy/data.json"
+  ],
+  "donphan": [
+    "res/pokemon/donphan/data.json"
+  ],
+  "porygon2": [
+    "res/pokemon/porygon2/data.json"
+  ],
+  "stantler": [
+    "res/pokemon/stantler/data.json"
+  ],
+  "smeargle": [
+    "res/pokemon/smeargle/data.json"
+  ],
+  "tyrogue": [
+    "res/pokemon/tyrogue/data.json"
+  ],
+  "hitmontop": [
+    "res/pokemon/hitmontop/data.json"
+  ],
+  "smoochum": [
+    "res/pokemon/smoochum/data.json"
+  ],
+  "elekid": [
+    "res/pokemon/elekid/data.json"
+  ],
+  "magby": [
+    "res/pokemon/magby/data.json"
+  ],
+  "miltank": [
+    "res/pokemon/miltank/data.json"
+  ],
+  "blissey": [
+    "res/pokemon/blissey/data.json"
+  ],
+  "raikou": [
+    "res/pokemon/raikou/data.json"
+  ],
+  "entei": [
+    "res/pokemon/entei/data.json"
+  ],
+  "suicune": [
+    "res/pokemon/suicune/data.json"
+  ],
+  "larvitar": [
+    "res/pokemon/larvitar/data.json"
+  ],
+  "pupitar": [
+    "res/pokemon/pupitar/data.json"
+  ],
+  "tyranitar": [
+    "res/pokemon/tyranitar/data.json"
+  ],
+  "lugia": [
+    "res/pokemon/lugia/data.json"
+  ],
+  "ho_oh": [
+    "res/pokemon/ho_oh/data.json"
+  ],
+  "celebi": [
+    "res/pokemon/celebi/data.json"
+  ],
+  "treecko": [
+    "res/pokemon/treecko/data.json"
+  ],
+  "grovyle": [
+    "res/pokemon/grovyle/data.json"
+  ],
+  "sceptile": [
+    "res/pokemon/sceptile/data.json"
+  ],
+  "torchic": [
+    "res/pokemon/torchic/data.json"
+  ],
+  "combusken": [
+    "res/pokemon/combusken/data.json"
+  ],
+  "blaziken": [
+    "res/pokemon/blaziken/data.json"
+  ],
+  "mudkip": [
+    "res/pokemon/mudkip/data.json"
+  ],
+  "marshtomp": [
+    "res/pokemon/marshtomp/data.json"
+  ],
+  "swampert": [
+    "res/pokemon/swampert/data.json"
+  ],
+  "poochyena": [
+    "res/pokemon/poochyena/data.json"
+  ],
+  "mightyena": [
+    "res/pokemon/mightyena/data.json"
+  ],
+  "zigzagoon": [
+    "res/pokemon/zigzagoon/data.json"
+  ],
+  "linoone": [
+    "res/pokemon/linoone/data.json"
+  ],
+  "wurmple": [
+    "res/pokemon/wurmple/data.json"
+  ],
+  "silcoon": [
+    "res/pokemon/silcoon/data.json"
+  ],
+  "beautifly": [
+    "res/pokemon/beautifly/data.json"
+  ],
+  "cascoon": [
+    "res/pokemon/cascoon/data.json"
+  ],
+  "dustox": [
+    "res/pokemon/dustox/data.json"
+  ],
+  "lotad": [
+    "res/pokemon/lotad/data.json"
+  ],
+  "lombre": [
+    "res/pokemon/lombre/data.json"
+  ],
+  "ludicolo": [
+    "res/pokemon/ludicolo/data.json"
+  ],
+  "seedot": [
+    "res/pokemon/seedot/data.json"
+  ],
+  "nuzleaf": [
+    "res/pokemon/nuzleaf/data.json"
+  ],
+  "shiftry": [
+    "res/pokemon/shiftry/data.json"
+  ],
+  "taillow": [
+    "res/pokemon/taillow/data.json"
+  ],
+  "swellow": [
+    "res/pokemon/swellow/data.json"
+  ],
+  "wingull": [
+    "res/pokemon/wingull/data.json"
+  ],
+  "pelipper": [
+    "res/pokemon/pelipper/data.json"
+  ],
+  "ralts": [
+    "res/pokemon/ralts/data.json"
+  ],
+  "kirlia": [
+    "res/pokemon/kirlia/data.json"
+  ],
+  "gardevoir": [
+    "res/pokemon/gardevoir/data.json"
+  ],
+  "surskit": [
+    "res/pokemon/surskit/data.json"
+  ],
+  "masquerain": [
+    "res/pokemon/masquerain/data.json"
+  ],
+  "shroomish": [
+    "res/pokemon/shroomish/data.json"
+  ],
+  "breloom": [
+    "res/pokemon/breloom/data.json"
+  ],
+  "slakoth": [
+    "res/pokemon/slakoth/data.json"
+  ],
+  "vigoroth": [
+    "res/pokemon/vigoroth/data.json"
+  ],
+  "slaking": [
+    "res/pokemon/slaking/data.json"
+  ],
+  "nincada": [
+    "res/pokemon/nincada/data.json"
+  ],
+  "ninjask": [
+    "res/pokemon/ninjask/data.json"
+  ],
+  "shedinja": [
+    "res/pokemon/shedinja/data.json"
+  ],
+  "whismur": [
+    "res/pokemon/whismur/data.json"
+  ],
+  "loudred": [
+    "res/pokemon/loudred/data.json"
+  ],
+  "exploud": [
+    "res/pokemon/exploud/data.json"
+  ],
+  "makuhita": [
+    "res/pokemon/makuhita/data.json"
+  ],
+  "hariyama": [
+    "res/pokemon/hariyama/data.json"
+  ],
+  "azurill": [
+    "res/pokemon/azurill/data.json"
+  ],
+  "nosepass": [
+    "res/pokemon/nosepass/data.json"
+  ],
+  "skitty": [
+    "res/pokemon/skitty/data.json"
+  ],
+  "delcatty": [
+    "res/pokemon/delcatty/data.json"
+  ],
+  "sableye": [
+    "res/pokemon/sableye/data.json"
+  ],
+  "mawile": [
+    "res/pokemon/mawile/data.json"
+  ],
+  "aron": [
+    "res/pokemon/aron/data.json"
+  ],
+  "lairon": [
+    "res/pokemon/lairon/data.json"
+  ],
+  "aggron": [
+    "res/pokemon/aggron/data.json"
+  ],
+  "meditite": [
+    "res/pokemon/meditite/data.json"
+  ],
+  "medicham": [
+    "res/pokemon/medicham/data.json"
+  ],
+  "electrike": [
+    "res/pokemon/electrike/data.json"
+  ],
+  "manectric": [
+    "res/pokemon/manectric/data.json"
+  ],
+  "plusle": [
+    "res/pokemon/plusle/data.json"
+  ],
+  "minun": [
+    "res/pokemon/minun/data.json"
+  ],
+  "volbeat": [
+    "res/pokemon/volbeat/data.json"
+  ],
+  "illumise": [
+    "res/pokemon/illumise/data.json"
+  ],
+  "roselia": [
+    "res/pokemon/roselia/data.json"
+  ],
+  "gulpin": [
+    "res/pokemon/gulpin/data.json"
+  ],
+  "swalot": [
+    "res/pokemon/swalot/data.json"
+  ],
+  "carvanha": [
+    "res/pokemon/carvanha/data.json"
+  ],
+  "sharpedo": [
+    "res/pokemon/sharpedo/data.json"
+  ],
+  "wailmer": [
+    "res/pokemon/wailmer/data.json"
+  ],
+  "wailord": [
+    "res/pokemon/wailord/data.json"
+  ],
+  "numel": [
+    "res/pokemon/numel/data.json"
+  ],
+  "camerupt": [
+    "res/pokemon/camerupt/data.json"
+  ],
+  "torkoal": [
+    "res/pokemon/torkoal/data.json"
+  ],
+  "spoink": [
+    "res/pokemon/spoink/data.json"
+  ],
+  "grumpig": [
+    "res/pokemon/grumpig/data.json"
+  ],
+  "spinda": [
+    "res/pokemon/spinda/data.json"
+  ],
+  "trapinch": [
+    "res/pokemon/trapinch/data.json"
+  ],
+  "vibrava": [
+    "res/pokemon/vibrava/data.json"
+  ],
+  "flygon": [
+    "res/pokemon/flygon/data.json"
+  ],
+  "cacnea": [
+    "res/pokemon/cacnea/data.json"
+  ],
+  "cacturne": [
+    "res/pokemon/cacturne/data.json"
+  ],
+  "swablu": [
+    "res/pokemon/swablu/data.json"
+  ],
+  "altaria": [
+    "res/pokemon/altaria/data.json"
+  ],
+  "zangoose": [
+    "res/pokemon/zangoose/data.json"
+  ],
+  "seviper": [
+    "res/pokemon/seviper/data.json"
+  ],
+  "lunatone": [
+    "res/pokemon/lunatone/data.json"
+  ],
+  "solrock": [
+    "res/pokemon/solrock/data.json"
+  ],
+  "barboach": [
+    "res/pokemon/barboach/data.json"
+  ],
+  "whiscash": [
+    "res/pokemon/whiscash/data.json"
+  ],
+  "corphish": [
+    "res/pokemon/corphish/data.json"
+  ],
+  "crawdaunt": [
+    "res/pokemon/crawdaunt/data.json"
+  ],
+  "baltoy": [
+    "res/pokemon/baltoy/data.json"
+  ],
+  "claydol": [
+    "res/pokemon/claydol/data.json"
+  ],
+  "lileep": [
+    "res/pokemon/lileep/data.json"
+  ],
+  "cradily": [
+    "res/pokemon/cradily/data.json"
+  ],
+  "anorith": [
+    "res/pokemon/anorith/data.json"
+  ],
+  "armaldo": [
+    "res/pokemon/armaldo/data.json"
+  ],
+  "feebas": [
+    "res/pokemon/feebas/data.json"
+  ],
+  "milotic": [
+    "res/pokemon/milotic/data.json"
+  ],
+  "castform": [
+    "res/pokemon/castform/data.json"
+  ],
+  "kecleon": [
+    "res/pokemon/kecleon/data.json"
+  ],
+  "shuppet": [
+    "res/pokemon/shuppet/data.json"
+  ],
+  "banette": [
+    "res/pokemon/banette/data.json"
+  ],
+  "duskull": [
+    "res/pokemon/duskull/data.json"
+  ],
+  "dusclops": [
+    "res/pokemon/dusclops/data.json"
+  ],
+  "tropius": [
+    "res/pokemon/tropius/data.json"
+  ],
+  "chimecho": [
+    "res/pokemon/chimecho/data.json"
+  ],
+  "absol": [
+    "res/pokemon/absol/data.json"
+  ],
+  "wynaut": [
+    "res/pokemon/wynaut/data.json"
+  ],
+  "snorunt": [
+    "res/pokemon/snorunt/data.json"
+  ],
+  "glalie": [
+    "res/pokemon/glalie/data.json"
+  ],
+  "spheal": [
+    "res/pokemon/spheal/data.json"
+  ],
+  "sealeo": [
+    "res/pokemon/sealeo/data.json"
+  ],
+  "walrein": [
+    "res/pokemon/walrein/data.json"
+  ],
+  "clamperl": [
+    "res/pokemon/clamperl/data.json"
+  ],
+  "huntail": [
+    "res/pokemon/huntail/data.json"
+  ],
+  "gorebyss": [
+    "res/pokemon/gorebyss/data.json"
+  ],
+  "relicanth": [
+    "res/pokemon/relicanth/data.json"
+  ],
+  "luvdisc": [
+    "res/pokemon/luvdisc/data.json"
+  ],
+  "bagon": [
+    "res/pokemon/bagon/data.json"
+  ],
+  "shelgon": [
+    "res/pokemon/shelgon/data.json"
+  ],
+  "salamence": [
+    "res/pokemon/salamence/data.json"
+  ],
+  "beldum": [
+    "res/pokemon/beldum/data.json"
+  ],
+  "metang": [
+    "res/pokemon/metang/data.json"
+  ],
+  "metagross": [
+    "res/pokemon/metagross/data.json"
+  ],
+  "regirock": [
+    "res/pokemon/regirock/data.json"
+  ],
+  "regice": [
+    "res/pokemon/regice/data.json"
+  ],
+  "registeel": [
+    "res/pokemon/registeel/data.json"
+  ],
+  "latias": [
+    "res/pokemon/latias/data.json"
+  ],
+  "latios": [
+    "res/pokemon/latios/data.json"
+  ],
+  "kyogre": [
+    "res/pokemon/kyogre/data.json"
+  ],
+  "groudon": [
+    "res/pokemon/groudon/data.json"
+  ],
+  "rayquaza": [
+    "res/pokemon/rayquaza/data.json"
+  ],
+  "jirachi": [
+    "res/pokemon/jirachi/data.json"
+  ],
+  "deoxys": [
+    "res/pokemon/deoxys/data.json"
+  ],
+  "deoxys/attack": [
+    "res/pokemon/deoxys/forms/attack/data.json"
+  ],
+  "deoxys/defense": [
+    "res/pokemon/deoxys/forms/defense/data.json"
+  ],
+  "deoxys/speed": [
+    "res/pokemon/deoxys/forms/speed/data.json"
+  ],
+  "turtwig": [
+    "res/pokemon/turtwig/data.json"
+  ],
+  "grotle": [
+    "res/pokemon/grotle/data.json"
+  ],
+  "torterra": [
+    "res/pokemon/torterra/data.json"
+  ],
+  "chimchar": [
+    "res/pokemon/chimchar/data.json"
+  ],
+  "monferno": [
+    "res/pokemon/monferno/data.json"
+  ],
+  "infernape": [
+    "res/pokemon/infernape/data.json"
+  ],
+  "piplup": [
+    "res/pokemon/piplup/data.json"
+  ],
+  "prinplup": [
+    "res/pokemon/prinplup/data.json"
+  ],
+  "empoleon": [
+    "res/pokemon/empoleon/data.json"
+  ],
+  "starly": [
+    "res/pokemon/starly/data.json"
+  ],
+  "staravia": [
+    "res/pokemon/staravia/data.json"
+  ],
+  "staraptor": [
+    "res/pokemon/staraptor/data.json"
+  ],
+  "bidoof": [
+    "res/pokemon/bidoof/data.json"
+  ],
+  "bibarel": [
+    "res/pokemon/bibarel/data.json"
+  ],
+  "kricketot": [
+    "res/pokemon/kricketot/data.json"
+  ],
+  "kricketune": [
+    "res/pokemon/kricketune/data.json"
+  ],
+  "shinx": [
+    "res/pokemon/shinx/data.json"
+  ],
+  "luxio": [
+    "res/pokemon/luxio/data.json"
+  ],
+  "luxray": [
+    "res/pokemon/luxray/data.json"
+  ],
+  "budew": [
+    "res/pokemon/budew/data.json"
+  ],
+  "roserade": [
+    "res/pokemon/roserade/data.json"
+  ],
+  "cranidos": [
+    "res/pokemon/cranidos/data.json"
+  ],
+  "rampardos": [
+    "res/pokemon/rampardos/data.json"
+  ],
+  "shieldon": [
+    "res/pokemon/shieldon/data.json"
+  ],
+  "bastiodon": [
+    "res/pokemon/bastiodon/data.json"
+  ],
+  "burmy": [
+    "res/pokemon/burmy/data.json"
+  ],
+  "wormadam": [
+    "res/pokemon/wormadam/data.json"
+  ],
+  "wormadam/sandy": [
+    "res/pokemon/wormadam/forms/sandy/data.json"
+  ],
+  "wormadam/trash": [
+    "res/pokemon/wormadam/forms/trash/data.json"
+  ],
+  "mothim": [
+    "res/pokemon/mothim/data.json"
+  ],
+  "combee": [
+    "res/pokemon/combee/data.json"
+  ],
+  "vespiquen": [
+    "res/pokemon/vespiquen/data.json"
+  ],
+  "pachirisu": [
+    "res/pokemon/pachirisu/data.json"
+  ],
+  "buizel": [
+    "res/pokemon/buizel/data.json"
+  ],
+  "floatzel": [
+    "res/pokemon/floatzel/data.json"
+  ],
+  "cherubi": [
+    "res/pokemon/cherubi/data.json"
+  ],
+  "cherrim": [
+    "res/pokemon/cherrim/data.json"
+  ],
+  "shellos": [
+    "res/pokemon/shellos/data.json"
+  ],
+  "gastrodon": [
+    "res/pokemon/gastrodon/data.json"
+  ],
+  "ambipom": [
+    "res/pokemon/ambipom/data.json"
+  ],
+  "drifloon": [
+    "res/pokemon/drifloon/data.json"
+  ],
+  "drifblim": [
+    "res/pokemon/drifblim/data.json"
+  ],
+  "buneary": [
+    "res/pokemon/buneary/data.json"
+  ],
+  "lopunny": [
+    "res/pokemon/lopunny/data.json"
+  ],
+  "mismagius": [
+    "res/pokemon/mismagius/data.json"
+  ],
+  "honchkrow": [
+    "res/pokemon/honchkrow/data.json"
+  ],
+  "glameow": [
+    "res/pokemon/glameow/data.json"
+  ],
+  "purugly": [
+    "res/pokemon/purugly/data.json"
+  ],
+  "chingling": [
+    "res/pokemon/chingling/data.json"
+  ],
+  "stunky": [
+    "res/pokemon/stunky/data.json"
+  ],
+  "skuntank": [
+    "res/pokemon/skuntank/data.json"
+  ],
+  "bronzor": [
+    "res/pokemon/bronzor/data.json"
+  ],
+  "bronzong": [
+    "res/pokemon/bronzong/data.json"
+  ],
+  "bonsly": [
+    "res/pokemon/bonsly/data.json"
+  ],
+  "mime_jr": [
+    "res/pokemon/mime_jr/data.json"
+  ],
+  "happiny": [
+    "res/pokemon/happiny/data.json"
+  ],
+  "chatot": [
+    "res/pokemon/chatot/data.json"
+  ],
+  "spiritomb": [
+    "res/pokemon/spiritomb/data.json"
+  ],
+  "gible": [
+    "res/pokemon/gible/data.json"
+  ],
+  "gabite": [
+    "res/pokemon/gabite/data.json"
+  ],
+  "garchomp": [
+    "res/pokemon/garchomp/data.json"
+  ],
+  "munchlax": [
+    "res/pokemon/munchlax/data.json"
+  ],
+  "riolu": [
+    "res/pokemon/riolu/data.json"
+  ],
+  "lucario": [
+    "res/pokemon/lucario/data.json"
+  ],
+  "hippopotas": [
+    "res/pokemon/hippopotas/data.json"
+  ],
+  "hippowdon": [
+    "res/pokemon/hippowdon/data.json"
+  ],
+  "skorupi": [
+    "res/pokemon/skorupi/data.json"
+  ],
+  "drapion": [
+    "res/pokemon/drapion/data.json"
+  ],
+  "croagunk": [
+    "res/pokemon/croagunk/data.json"
+  ],
+  "toxicroak": [
+    "res/pokemon/toxicroak/data.json"
+  ],
+  "carnivine": [
+    "res/pokemon/carnivine/data.json"
+  ],
+  "finneon": [
+    "res/pokemon/finneon/data.json"
+  ],
+  "lumineon": [
+    "res/pokemon/lumineon/data.json"
+  ],
+  "mantyke": [
+    "res/pokemon/mantyke/data.json"
+  ],
+  "snover": [
+    "res/pokemon/snover/data.json"
+  ],
+  "abomasnow": [
+    "res/pokemon/abomasnow/data.json"
+  ],
+  "weavile": [
+    "res/pokemon/weavile/data.json"
+  ],
+  "magnezone": [
+    "res/pokemon/magnezone/data.json"
+  ],
+  "lickilicky": [
+    "res/pokemon/lickilicky/data.json"
+  ],
+  "rhyperior": [
+    "res/pokemon/rhyperior/data.json"
+  ],
+  "tangrowth": [
+    "res/pokemon/tangrowth/data.json"
+  ],
+  "electivire": [
+    "res/pokemon/electivire/data.json"
+  ],
+  "magmortar": [
+    "res/pokemon/magmortar/data.json"
+  ],
+  "togekiss": [
+    "res/pokemon/togekiss/data.json"
+  ],
+  "yanmega": [
+    "res/pokemon/yanmega/data.json"
+  ],
+  "leafeon": [
+    "res/pokemon/leafeon/data.json"
+  ],
+  "glaceon": [
+    "res/pokemon/glaceon/data.json"
+  ],
+  "gliscor": [
+    "res/pokemon/gliscor/data.json"
+  ],
+  "mamoswine": [
+    "res/pokemon/mamoswine/data.json"
+  ],
+  "porygon_z": [
+    "res/pokemon/porygon_z/data.json"
+  ],
+  "gallade": [
+    "res/pokemon/gallade/data.json"
+  ],
+  "probopass": [
+    "res/pokemon/probopass/data.json"
+  ],
+  "dusknoir": [
+    "res/pokemon/dusknoir/data.json"
+  ],
+  "froslass": [
+    "res/pokemon/froslass/data.json"
+  ],
+  "rotom": [
+    "res/pokemon/rotom/data.json",
+    "res/pokemon/rotom/forms/fan/data.json",
+    "res/pokemon/rotom/forms/frost/data.json",
+    "res/pokemon/rotom/forms/heat/data.json",
+    "res/pokemon/rotom/forms/mow/data.json",
+    "res/pokemon/rotom/forms/wash/data.json"
+  ],
+  "uxie": [
+    "res/pokemon/uxie/data.json"
+  ],
+  "mesprit": [
+    "res/pokemon/mesprit/data.json"
+  ],
+  "azelf": [
+    "res/pokemon/azelf/data.json"
+  ],
+  "dialga": [
+    "res/pokemon/dialga/data.json"
+  ],
+  "palkia": [
+    "res/pokemon/palkia/data.json"
+  ],
+  "heatran": [
+    "res/pokemon/heatran/data.json"
+  ],
+  "regigigas": [
+    "res/pokemon/regigigas/data.json"
+  ],
+  "giratina": [
+    "res/pokemon/giratina/data.json",
+    "res/pokemon/giratina/forms/origin/data.json"
+  ],
+  "cresselia": [
+    "res/pokemon/cresselia/data.json"
+  ],
+  "phione": [
+    "res/pokemon/phione/data.json"
+  ],
+  "manaphy": [
+    "res/pokemon/manaphy/data.json"
+  ],
+  "darkrai": [
+    "res/pokemon/darkrai/data.json"
+  ],
+  "shaymin": [
+    "res/pokemon/shaymin/data.json"
+  ],
+  "shaymin/sky": [
+    "res/pokemon/shaymin/forms/sky/data.json"
+  ],
+  "arceus": [
+    "res/pokemon/arceus/data.json"
+  ]
+}

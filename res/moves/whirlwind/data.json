@@ -3,14 +3,14 @@
     "description": [
         "The foe is blown away,\n",
         "to be replaced by\n",
-        "another Pokémon\n",
-        "in its party. In the\n",
-        "wild, the battle ends."
+        "another Pokémon in its\n",
+        "party. In the wild,\n",
+        "the battle ends.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_NORMAL",
     "power": 0,
-    "accuracy": 100,
+    "accuracy": 0,
     "pp": 20,
     "effect": {
         "type": "BATTLE_EFFECT_FORCE_SWITCH",
@@ -19,10 +19,9 @@
     "range": "RANGE_SINGLE_TARGET",
     "priority": -6,
     "flags": [
-        "MOVE_FLAG_CAN_PROTECT",
+        "MOVE_FLAG_CAN_MAGIC_COAT",
         "MOVE_FLAG_CAN_MIRROR_MOVE",
-        "MOVE_FLAG_HIDES_HP_GAUGES",
-        "MOVE_FLAG_CAN_MAGIC_COAT"
+        "MOVE_FLAG_HIDES_HP_GAUGES"
     ],
     "contest": {
         "effect": "CONTEST_EFFECT_ALL_SAME_JUDGE",

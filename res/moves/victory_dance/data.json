@@ -1,0 +1,26 @@
+{
+    "name": "Victory Dance",
+    "description": [
+        "Raises the user’s\n",
+        "Attack and Speed one\n",
+        "stage each.\n"
+    ],
+    "class": "CLASS_STATUS",
+    "type": "TYPE_FIGHTING",
+    "power": 0,
+    "accuracy": 0,
+    "pp": 20,
+    "effect": {
+        "type": "BATTLE_EFFECT_ATK_SPD_UP",
+        "chance": 0
+    },
+    "range": "RANGE_USER",
+    "priority": 0,
+    "flags": [
+        "MOVE_FLAG_CAN_SNATCH"
+    ],
+    "contest": {
+        "effect": "CONTEST_EFFECT_DOUBLE_NEXT_TURN",
+        "type": "CONTEST_TYPE_COOL"
+    }
+}

@@ -5,10 +5,10 @@
         "stares at the foe,\n",
         "making it less wary.\n",
         "The target’s Attack\n",
-        "is sharply lowered."
+        "is sharply lowered.\n"
     ],
     "class": "CLASS_STATUS",
-    "type": "TYPE_NORMAL",
+    "type": "TYPE_FAIRY",
     "power": 0,
     "accuracy": 100,
     "pp": 20,

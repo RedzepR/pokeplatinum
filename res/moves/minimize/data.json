@@ -1,17 +1,15 @@
 {
     "name": "Minimize",
     "description": [
-        "The user compresses\n",
-        "its body to make\n",
-        "itself look smaller.\n",
-        "The user’s evasion\n",
-        "stat is boosted."
+        "Raises the user’s\n",
+        "evasiveness two\n",
+        "stages.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_NORMAL",
     "power": 0,
     "accuracy": 0,
-    "pp": 20,
+    "pp": 10,
     "effect": {
         "type": "BATTLE_EFFECT_EVA_UP_2_MINIMIZE",
         "chance": 0

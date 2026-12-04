@@ -3,9 +3,9 @@
     "description": [
         "The user whirls its\n",
         "fists to send a wave\n",
-        "of pure vacuum at\n",
-        "the foe. This move\n",
-        "always goes first."
+        "of pure vacuum at the\n",
+        "foe. This move always\n",
+        "goes first.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_FIGHTING",

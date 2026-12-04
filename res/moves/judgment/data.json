@@ -1,11 +1,9 @@
 {
     "name": "Judgment",
     "description": [
-        "The user releases\n",
-        "countless shots of\n",
-        "light. Its type varies\n",
-        "with the kind of Plate\n",
-        "the user is holding."
+        "Hits both foes. Held\n",
+        "Plate determines the\n",
+        "move’s type.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_NORMAL",
@@ -16,7 +14,7 @@
         "type": "BATTLE_EFFECT_JUDGEMENT",
         "chance": 0
     },
-    "range": "RANGE_SINGLE_TARGET",
+    "range": "RANGE_ADJACENT_OPPONENTS",
     "priority": 0,
     "flags": [
         "MOVE_FLAG_CAN_PROTECT",

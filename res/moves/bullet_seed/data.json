@@ -3,13 +3,13 @@
     "description": [
         "The user forcefully\n",
         "shoots seeds at the\n",
-        "foe. Two to five\n",
-        "seeds are shot in\n",
-        "rapid succession."
+        "foe. Two to five seeds\n",
+        "are shot in rapid\n",
+        "succession.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_GRASS",
-    "power": 10,
+    "power": 25,
     "accuracy": 100,
     "pp": 30,
     "effect": {

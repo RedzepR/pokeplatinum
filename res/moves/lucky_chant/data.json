@@ -5,7 +5,7 @@
         "incantation toward\n",
         "the sky, preventing\n",
         "the foe from landing\n",
-        "critical hits."
+        "critical hits.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_NORMAL",
@@ -19,6 +19,7 @@
     "range": "RANGE_USER_SIDE",
     "priority": 0,
     "flags": [
+        "MOVE_FLAG_CAN_SNATCH",
         "MOVE_FLAG_HIDES_HP_GAUGES"
     ],
     "contest": {

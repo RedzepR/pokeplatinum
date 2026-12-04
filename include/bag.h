@@ -71,6 +71,8 @@ void Bag_Copy(const Bag *src, Bag *dst);
 u32 Bag_GetRegisteredItem(const Bag *bag);
 void Bag_RegisterItem(Bag *bag, u32 item);
 BOOL Bag_CanFitItem(Bag *bag, u16 item, u16 count, enum HeapID heapID);
+// Purchases must not charge for an already-owned reusable TM or a bulk TM order.
+BOOL Bag_CanBuyItem(Bag *bag, u16 item, u16 count, enum HeapID heapID);
 BOOL Bag_TryAddItem(Bag *bag, u16 item, u16 count, enum HeapID heapID);
 BOOL Bag_TryRemoveItem(Bag *bag, u16 item, u16 count, enum HeapID heapID);
 BOOL Pocket_TryRemoveItem(BagItem *pocket, u32 pocketSize, u16 item, u16 count, enum HeapID heapID);

@@ -2,10 +2,9 @@
     "name": "Lava Plume",
     "description": [
         "An inferno of scarlet\n",
-        "flames washes over\n",
-        "all Pokémon in battle.\n",
-        "It may also inflict\n",
-        "burns."
+        "flames washes over all\n",
+        "Pokémon in battle. It\n",
+        "may also inflict burns.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_FIRE",

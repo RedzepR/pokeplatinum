@@ -3,9 +3,9 @@
     "description": [
         "The user burrows,\n",
         "then attacks on the\n",
-        "second turn.\n",
-        "It can also be used\n",
-        "to exit dungeons."
+        "second turn. It can\n",
+        "also be used to exit\n",
+        "dungeons.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_GROUND",

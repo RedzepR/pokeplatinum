@@ -3,9 +3,9 @@
     "description": [
         "The foe is stabbed\n",
         "with a horn rotating\n",
-        "like a drill.\n",
-        "The foe instantly\n",
-        "faints if it hits."
+        "like a drill. The foe\n",
+        "instantly faints if it\n",
+        "hits.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_NORMAL",

@@ -1,11 +1,9 @@
 {
     "name": "Focus Energy",
     "description": [
-        "The user takes a\n",
-        "deep breath and\n",
-        "focuses to raise the\n",
-        "critical-hit ratio of\n",
-        "its attacks."
+        "Raises the critical-hit\n",
+        "ratio of the user and\n",
+        "its active ally.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_NORMAL",
@@ -13,10 +11,10 @@
     "accuracy": 0,
     "pp": 30,
     "effect": {
-        "type": "BATTLE_EFFECT_CRIT_UP_2",
+        "type": "BATTLE_EFFECT_SIDE_CRIT_UP_2",
         "chance": 0
     },
-    "range": "RANGE_USER",
+    "range": "RANGE_USER_SIDE",
     "priority": 0,
     "flags": [
         "MOVE_FLAG_CAN_SNATCH",

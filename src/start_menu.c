@@ -53,6 +53,7 @@
 #include "map_object.h"
 #include "menu.h"
 #include "message.h"
+#include "move_reminder_data.h"
 #include "narc.h"
 #include "party.h"
 #include "player_avatar.h"
@@ -173,6 +174,7 @@ static BOOL StartMenu_SelectSave(FieldTask *fieldTask);
 static void StartMenu_SaveWait(FieldTask *fieldTask);
 static void StartMenu_Save(FieldTask *fieldTask);
 static BOOL StartMenu_ExitSummary(FieldTask *fieldTask);
+static BOOL StartMenu_ExitMoveReminder(FieldTask *fieldTask);
 static void StartMenu_ShowBerryTag(FieldTask *fieldTask, u16 berryItemID);
 static BOOL StartMenu_ExitBerryTag(FieldTask *fieldTask);
 static void StartMenu_EvolveInit(FieldTask *fieldTask);
@@ -956,6 +958,19 @@ BOOL StartMenu_ExitPartyMenu(FieldTask *fieldTask)
     PokemonSummary *summary;
     MenuEvolutionData *evoData;
     switch (partyMenu->menuSelectionResult) {
+    case PARTY_MENU_EXIT_CODE_REMEMBER_MOVE: {
+        MoveReminderData *data = MoveReminderData_Alloc(HEAP_ID_FIELD2);
+        data->mon = Party_GetPokemonBySlotIndex(SaveData_GetParty(fieldSystem->saveData), partyMenu->selectedMonSlot);
+        data->trainerInfo = SaveData_GetTrainerInfo(fieldSystem->saveData);
+        data->options = SaveData_GetOptions(fieldSystem->saveData);
+        data->moves = MoveReminderData_GetMoves(data->mon, HEAP_ID_FIELD2);
+        data->isMoveTutor = TRUE;
+
+        FieldSystem_OpenMoveReminderMenu(fieldSystem, data);
+        menu->taskData = data;
+        StartMenu_SetCallback(menu, StartMenu_ExitMoveReminder);
+        break;
+    }
     case PARTY_MENU_EXIT_CODE_SUMMARY:
         summary = Heap_Alloc(HEAP_ID_FIELD2, sizeof(PokemonSummary));
 
@@ -1458,6 +1473,30 @@ static BOOL StartMenu_SelectRetire(FieldTask *fieldTask)
     }
 
     Heap_Free(menu);
+    return FALSE;
+}
+
+static BOOL StartMenu_ExitMoveReminder(FieldTask *fieldTask)
+{
+    FieldSystem *fieldSystem = FieldTask_GetFieldSystem(fieldTask);
+    StartMenu *menu = FieldTask_GetEnv(fieldTask);
+    MoveReminderData *data = menu->taskData;
+    int slot;
+    int count = Party_GetCurrentCount(SaveData_GetParty(fieldSystem->saveData));
+
+    // The party does not change while the reminder is open; keep its selection.
+    for (slot = 0; slot < count; slot++) {
+        if (Party_GetPokemonBySlotIndex(SaveData_GetParty(fieldSystem->saveData), slot) == data->mon) {
+            break;
+        }
+    }
+    GF_ASSERT(slot < count);
+
+    Heap_Free(data->moves);
+    MoveReminderData_Free(data);
+    menu->taskData = FieldSystem_OpenPartyMenu(fieldSystem, &menu->fieldMoveContext, slot);
+    StartMenu_SetCallback(menu, StartMenu_ExitPartyMenu);
+
     return FALSE;
 }
 

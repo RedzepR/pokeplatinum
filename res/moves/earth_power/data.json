@@ -3,9 +3,9 @@
     "description": [
         "The user makes the\n",
         "ground under the foe\n",
-        "erupt with power.\n",
-        "It may also lower the\n",
-        "target’s Sp. Def."
+        "erupt with power. It\n",
+        "may also lower the\n",
+        "target’s Sp. Def.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_GROUND",

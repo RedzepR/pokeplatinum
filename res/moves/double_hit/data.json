@@ -1,15 +1,13 @@
 {
     "name": "Double Hit",
     "description": [
-        "The user slams the\n",
-        "foe with a tail, etc.\n",
-        "The target is hit\n",
-        "twice in a row.\n"
+        "Hits the target.\n",
+        "Strikes twice.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_NORMAL",
-    "power": 35,
-    "accuracy": 90,
+    "power": 40,
+    "accuracy": 100,
     "pp": 10,
     "effect": {
         "type": "BATTLE_EFFECT_HIT_TWICE",

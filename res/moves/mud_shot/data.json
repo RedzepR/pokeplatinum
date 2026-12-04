@@ -1,11 +1,9 @@
 {
     "name": "Mud Shot",
     "description": [
-        "The user attacks by\n",
-        "hurling a blob of mud\n",
-        "at the foe.\n",
-        "It also reduces the\n",
-        "target’s Speed."
+        "Hits both foes.\n",
+        "Lowers Speed one\n",
+        "stage.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_GROUND",
@@ -16,7 +14,7 @@
         "type": "BATTLE_EFFECT_LOWER_SPEED_HIT",
         "chance": 100
     },
-    "range": "RANGE_SINGLE_TARGET",
+    "range": "RANGE_ADJACENT_OPPONENTS",
     "priority": 0,
     "flags": [
         "MOVE_FLAG_CAN_PROTECT",

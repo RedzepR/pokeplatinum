@@ -5,7 +5,7 @@
         "to evade all attacks.\n",
         "Its chance of failing\n",
         "rises if it is used in\n",
-        "succession."
+        "succession.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_FIGHTING",
@@ -17,7 +17,7 @@
         "chance": 0
     },
     "range": "RANGE_USER",
-    "priority": 3,
+    "priority": 4,
     "flags": [],
     "contest": {
         "effect": "CONTEST_EFFECT_LOW_VOLTAGE_ADVANTAGE",

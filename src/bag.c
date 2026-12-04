@@ -102,7 +102,7 @@ static BagItem *Pocket_FindSlotToAddItem(BagItem *pocket, u32 pocketSize, u16 it
 
     for (i = 0; i < pocketSize; i++) {
         if (pocket[i].item == item) {
-            if (pocket[i].quantity + count > max) {
+            if (!Item_IsTM(item) && pocket[i].quantity + count > max) {
                 return NULL;
             }
 
@@ -126,6 +126,9 @@ static BagItem *Bag_FindSlotToAddItem(Bag *bag, u16 item, u16 count, enum HeapID
 
     u32 pocket = Bag_GetPocketForItem(bag, item, &pocketItems, &pocketSize, heapID);
     if (pocket == POCKET_TMHMS) {
+        if (Item_IsTM(item) && count != 0) {
+            count = 1;
+        }
         return Pocket_FindSlotToAddItem(pocketItems, pocketSize, item, count, BAG_MAX_QUANTITY_TMHM);
     }
 
@@ -137,15 +140,34 @@ BOOL Bag_CanFitItem(Bag *bag, u16 item, u16 count, enum HeapID heapID)
     return Bag_FindSlotToAddItem(bag, item, count, heapID) != NULL;
 }
 
+BOOL Bag_CanBuyItem(Bag *bag, u16 item, u16 count, enum HeapID heapID)
+{
+    if (Item_IsTM(item)
+        && (count != 1 || Bag_GetItemQuantity(bag, item, heapID) != 0)) {
+        return FALSE;
+    }
+    return Bag_CanFitItem(bag, item, count, heapID);
+}
+
 BOOL Bag_TryAddItem(Bag *bag, u16 item, u16 count, enum HeapID heapID)
 {
+    if (Item_IsTM(item) && count == 0) {
+        return TRUE;
+    }
+
     BagItem *slot = Bag_FindSlotToAddItem(bag, item, count, heapID);
     if (slot == NULL) {
         return FALSE;
     }
 
     slot->item = item;
-    slot->quantity += count;
+    // Duplicate rewards still succeed so event scripts can finish normally.
+    // Randomizer/old-save stacks are collapsed without overflow or extra slots.
+    if (Item_IsTM(item)) {
+        slot->quantity = 1;
+    } else {
+        slot->quantity += count;
+    }
 
     u32 pocketSize;
     u32 pocket = Bag_GetPocketForItem(bag, item, &slot, &pocketSize, heapID);

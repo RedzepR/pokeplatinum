@@ -1,19 +1,16 @@
 {
     "name": "Attack Order",
     "description": [
-        "The user calls out\n",
-        "its underlings to\n",
-        "pummel the foe.\n",
-        "It has a high\n",
-        "critical-hit ratio."
+        "Hits the target.\n",
+        "Strikes twice.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_BUG",
-    "power": 90,
+    "power": 60,
     "accuracy": 100,
     "pp": 15,
     "effect": {
-        "type": "BATTLE_EFFECT_HIGH_CRITICAL",
+        "type": "BATTLE_EFFECT_HIT_TWICE",
         "chance": 0
     },
     "range": "RANGE_SINGLE_TARGET",

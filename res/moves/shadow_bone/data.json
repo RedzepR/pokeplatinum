@@ -1,0 +1,30 @@
+{
+    "name": "Shadow Bone",
+    "description": [
+        "Hits the target. 20%\n",
+        "chance to lower its\n",
+        "Defense one stage.\n"
+    ],
+    "class": "CLASS_PHYSICAL",
+    "type": "TYPE_GHOST",
+    "power": 85,
+    "accuracy": 100,
+    "pp": 10,
+    "effect": {
+        "type": "BATTLE_EFFECT_LOWER_DEFENSE_HIT",
+        "chance": 20
+    },
+    "range": "RANGE_SINGLE_TARGET",
+    "priority": 0,
+    "flags": [
+        "MOVE_FLAG_CAN_PROTECT",
+        "MOVE_FLAG_CAN_MIRROR_MOVE",
+        "MOVE_FLAG_TRIGGERS_KINGS_ROCK",
+        "MOVE_FLAG_HIDES_HP_GAUGES",
+        "MOVE_FLAG_HIDES_SHADOWS"
+    ],
+    "contest": {
+        "effect": "CONTEST_EFFECT_STEAL_VOLTAGE",
+        "type": "CONTEST_TYPE_TOUGH"
+    }
+}

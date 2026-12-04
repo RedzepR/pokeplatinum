@@ -3,9 +3,9 @@
     "description": [
         "The foe is slammed\n",
         "with an enormous\n",
-        "tree.\n",
-        "The user can’t move\n",
-        "on the next turn."
+        "tree. The user can’t\n",
+        "move on the next\n",
+        "turn.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_GRASS",

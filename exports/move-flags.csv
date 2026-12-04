@@ -1,0 +1,9 @@
+column,flag,meaning
+FLAG_CONTACT,MOVE_FLAG_MAKES_CONTACT,Makes contact; used by contact abilities including Tough Claws.
+FLAG_CAN_PROTECT,MOVE_FLAG_CAN_PROTECT,Can be blocked by Protect and Detect.
+FLAG_CAN_MAGIC_COAT,MOVE_FLAG_CAN_MAGIC_COAT,Can be reflected by Magic Coat and Magic Bounce.
+FLAG_CAN_SNATCH,MOVE_FLAG_CAN_SNATCH,Can be stolen by Snatch.
+FLAG_CAN_MIRROR_MOVE,MOVE_FLAG_CAN_MIRROR_MOVE,Can be copied by Mirror Move.
+FLAG_TRIGGERS_KINGS_ROCK,MOVE_FLAG_TRIGGERS_KINGS_ROCK,Eligible for the held-item King's Rock flinch effect.
+FLAG_HIDES_HP_GAUGES,MOVE_FLAG_HIDES_HP_GAUGES,Hides HP gauges during the move animation.
+FLAG_HIDES_SHADOWS,MOVE_FLAG_HIDES_SHADOWS,Hides shadows during the move animation.

@@ -1,0 +1,30 @@
+{
+    "name": "Meteor Beam",
+    "description": [
+        "Hits the target. User\n",
+        "takes recoil equal to\n",
+        "half damage dealt.\n"
+    ],
+    "class": "CLASS_SPECIAL",
+    "type": "TYPE_ROCK",
+    "power": 120,
+    "accuracy": 90,
+    "pp": 10,
+    "effect": {
+        "type": "BATTLE_EFFECT_RECOIL_HALF",
+        "chance": 0
+    },
+    "range": "RANGE_SINGLE_TARGET",
+    "priority": 0,
+    "flags": [
+        "MOVE_FLAG_CAN_PROTECT",
+        "MOVE_FLAG_CAN_MIRROR_MOVE",
+        "MOVE_FLAG_TRIGGERS_KINGS_ROCK",
+        "MOVE_FLAG_HIDES_HP_GAUGES",
+        "MOVE_FLAG_HIDES_SHADOWS"
+    ],
+    "contest": {
+        "effect": "CONTEST_EFFECT_FINAL_PERFORMANCE_ADVANTAGE",
+        "type": "CONTEST_TYPE_BEAUTY"
+    }
+}

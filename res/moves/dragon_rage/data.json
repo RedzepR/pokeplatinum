@@ -1,11 +1,10 @@
 {
     "name": "Dragon Rage",
     "description": [
-        "The foe is stricken\n",
-        "by a shock wave.\n",
-        "This attack always\n",
-        "inflicts 40 HP\n",
-        "damage."
+        "The foe is stricken by\n",
+        "a shock wave. This\n",
+        "attack always inflicts\n",
+        "40 HP damage.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_DRAGON",

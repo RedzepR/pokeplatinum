@@ -3,9 +3,9 @@
     "description": [
         "An attack move that\n",
         "inflicts double the\n",
-        "damage if the user\n",
-        "has been hurt by the\n",
-        "foe in the same turn."
+        "damage if the user has\n",
+        "been hurt by the foe\n",
+        "in the same turn.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_ICE",

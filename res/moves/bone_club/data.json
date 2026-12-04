@@ -1,19 +1,17 @@
 {
     "name": "Bone Club",
     "description": [
-        "The user clubs the\n",
-        "foe with a bone.\n",
-        "It may also make the\n",
-        "target flinch.\n"
+        "Hits the target. 20%\n",
+        "chance to flinch.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_GROUND",
-    "power": 65,
-    "accuracy": 85,
+    "power": 60,
+    "accuracy": 95,
     "pp": 20,
     "effect": {
         "type": "BATTLE_EFFECT_FLINCH_HIT",
-        "chance": 10
+        "chance": 20
     },
     "range": "RANGE_SINGLE_TARGET",
     "priority": 0,

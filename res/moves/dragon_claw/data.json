@@ -3,8 +3,7 @@
     "description": [
         "The user slashes the\n",
         "foe with huge, sharp\n",
-        "claws.\n",
-        "\n"
+        "claws.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_DRAGON",

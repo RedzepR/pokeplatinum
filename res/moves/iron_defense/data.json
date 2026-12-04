@@ -1,11 +1,10 @@
 {
     "name": "Iron Defense",
     "description": [
-        "The user hardens\n",
-        "its body’s surface\n",
-        "like iron, sharply\n",
-        "raising its Defense\n",
-        "stat."
+        "The user hardens its\n",
+        "body’s surface like\n",
+        "iron, sharply raising\n",
+        "its Defense stat.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_STEEL",

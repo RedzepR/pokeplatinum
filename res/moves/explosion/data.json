@@ -3,9 +3,9 @@
     "description": [
         "The user explodes to\n",
         "inflict damage on all\n",
-        "Pokémon in battle.\n",
-        "The user faints upon\n",
-        "using this move."
+        "Pokémon in battle. The\n",
+        "user faints upon using\n",
+        "this move.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_NORMAL",

@@ -1,10 +1,8 @@
 {
     "name": "Drill Peck",
     "description": [
-        "A corkscrewing\n",
-        "attack with the\n",
-        "sharp beak acting\n",
-        "as a drill.\n"
+        "Hits the target. High\n",
+        "critical-hit ratio.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_FLYING",
@@ -12,7 +10,7 @@
     "accuracy": 100,
     "pp": 20,
     "effect": {
-        "type": "BATTLE_EFFECT_HIT",
+        "type": "BATTLE_EFFECT_HIGH_CRITICAL",
         "chance": 0
     },
     "range": "RANGE_SINGLE_TARGET",

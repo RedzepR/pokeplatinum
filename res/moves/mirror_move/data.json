@@ -1,10 +1,10 @@
 {
     "name": "Mirror Move",
     "description": [
-        "The user counters\n",
-        "the foe by mimicking\n",
-        "the move last used\n",
-        "by the foe."
+        "The user counters the\n",
+        "foe by mimicking the\n",
+        "move last used by the\n",
+        "foe.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_FLYING",

@@ -5,7 +5,7 @@
         "foe to attack first.\n",
         "In return, this throw\n",
         "move is guaranteed\n",
-        "not to miss."
+        "not to miss.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_FIGHTING",

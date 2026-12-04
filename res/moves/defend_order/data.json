@@ -1,11 +1,11 @@
 {
     "name": "Defend Order",
     "description": [
-        "The user calls out\n",
-        "its underlings to\n",
-        "shield its body,\n",
-        "raising its Defense\n",
-        "and Sp. Def stats."
+        "The user calls out its\n",
+        "underlings to shield\n",
+        "its body, raising its\n",
+        "Defense and Sp. Def\n",
+        "stats.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_BUG",

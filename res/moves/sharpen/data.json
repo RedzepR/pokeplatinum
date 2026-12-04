@@ -2,10 +2,10 @@
     "name": "Sharpen",
     "description": [
         "The user reduces its\n",
-        "polygon count to\n",
-        "make itself more\n",
-        "jagged, raising the\n",
-        "Attack stat."
+        "polygon count to make\n",
+        "itself more jagged,\n",
+        "raising the Attack\n",
+        "stat.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_NORMAL",

@@ -1,17 +1,15 @@
 {
     "name": "Skull Bash",
     "description": [
-        "The user tucks in its\n",
-        "head to raise its\n",
-        "Defense in the first\n",
-        "turn, then rams the\n",
-        "foe on the next turn."
+        "Raises Defense while\n",
+        "charging, then\n",
+        "attacks next turn.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_NORMAL",
-    "power": 100,
+    "power": 130,
     "accuracy": 100,
-    "pp": 15,
+    "pp": 10,
     "effect": {
         "type": "BATTLE_EFFECT_CHARGE_TURN_DEF_UP",
         "chance": 100

@@ -1,15 +1,13 @@
 {
     "name": "Dark Void",
     "description": [
-        "The foe is dragged\n",
-        "into a world of total\n",
-        "darkness that puts it\n",
-        "to sleep.\n"
+        "Puts both foes to\n",
+        "sleep.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_DARK",
     "power": 0,
-    "accuracy": 80,
+    "accuracy": 100,
     "pp": 10,
     "effect": {
         "type": "BATTLE_EFFECT_STATUS_SLEEP",

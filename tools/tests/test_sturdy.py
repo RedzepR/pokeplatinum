@@ -31,8 +31,10 @@ typedef int BOOL;
 #include "generated/abilities.h"
 #include "generated/item_hold_effects.h"
 #include "generated/move_battle_effects.h"
+#include "generated/moves.h"
+#include "generated/pokemon_types.h"
 #include "battle/common.h"
-typedef struct { int curHP,maxHP,ability,level,itemEffect,itemPower;u32 statusVolatile,moveEffectsMask;
+typedef struct { int curHP,maxHP,ability,level,itemEffect,itemPower,type1,type2;u32 statusVolatile,moveEffectsMask;
  struct { int substituteHP,lockOnTarget; } moveEffectsData;
 } BattleMon;
 typedef struct { BattleMon battleMons[4];
@@ -43,6 +45,8 @@ typedef struct { BattleMon battleMons[4];
  int attacker,defender,msgAttacker,msgBattlerTemp,moveCur,damage,hpCalcTemp,hitDamage,lastHitByBattler[4];
  int command,commandNext,loadedScript,faintedMon,multiHitNumHits,multiHitCounter,scriptInput;
 } BattleContext;
+#undef MON_HAS_TYPE
+#define MON_HAS_TYPE(mon,type) (battleCtx->battleMons[mon].type1==(type) || battleCtx->battleMons[mon].type2==(type))
 typedef struct { int unused; } BattleSystem;
 #define subscript_hit_substitute 1
 #define subscript_move_followup_message 2

@@ -1,16 +1,16 @@
 {
     "name": "Tackle",
     "description": [
-        "A physical attack\n",
-        "in which the user\n",
+        "A physical attack in\n",
+        "which the user\n",
         "charges and slams\n",
-        "into the foe with\n",
-        "its whole body."
+        "into the foe with its\n",
+        "whole body.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_NORMAL",
-    "power": 35,
-    "accuracy": 95,
+    "power": 40,
+    "accuracy": 100,
     "pp": 35,
     "effect": {
         "type": "BATTLE_EFFECT_HIT",

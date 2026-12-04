@@ -3,9 +3,9 @@
     "description": [
         "Large boulders are\n",
         "hurled at the foe to\n",
-        "inflict damage.\n",
-        "It may also make the\n",
-        "target flinch."
+        "inflict damage. It may\n",
+        "also make the target\n",
+        "flinch.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_ROCK",

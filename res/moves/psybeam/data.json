@@ -8,7 +8,7 @@
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_PSYCHIC",
-    "power": 65,
+    "power": 60,
     "accuracy": 100,
     "pp": 20,
     "effect": {

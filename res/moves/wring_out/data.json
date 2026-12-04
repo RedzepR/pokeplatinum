@@ -2,10 +2,10 @@
     "name": "Wring Out",
     "description": [
         "The user powerfully\n",
-        "wrings the foe.\n",
-        "The more HP the foe\n",
-        "has, the greater this\n",
-        "attack’s power."
+        "wrings the foe. The\n",
+        "more HP the foe has,\n",
+        "the greater this\n",
+        "attack’s power.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_NORMAL",

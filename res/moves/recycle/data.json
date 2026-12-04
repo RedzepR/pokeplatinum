@@ -5,7 +5,7 @@
         "single-use item that\n",
         "has been used in\n",
         "battle so it can be\n",
-        "used again."
+        "used again.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_NORMAL",
@@ -19,6 +19,7 @@
     "range": "RANGE_USER",
     "priority": 0,
     "flags": [
+        "MOVE_FLAG_CAN_SNATCH",
         "MOVE_FLAG_HIDES_HP_GAUGES"
     ],
     "contest": {

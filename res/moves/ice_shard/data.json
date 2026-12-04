@@ -2,10 +2,10 @@
     "name": "Ice Shard",
     "description": [
         "The user flash\n",
-        "freezes chunks of\n",
-        "ice and hurls them.\n",
-        "This move always goes\n",
-        "first."
+        "freezes chunks of ice\n",
+        "and hurls them. This\n",
+        "move always goes\n",
+        "first.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_ICE",

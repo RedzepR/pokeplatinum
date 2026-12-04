@@ -2,9 +2,9 @@
     "name": "Leaf Blade",
     "description": [
         "The foe is slashed\n",
-        "with a sharp leaf.\n",
-        "It has a high\n",
-        "critical-hit ratio.\n"
+        "with a sharp leaf. It\n",
+        "has a high critical-hit\n",
+        "ratio.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_GRASS",

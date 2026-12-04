@@ -1,0 +1,84 @@
+{
+  "BATTLE_EFFECT_FIRST_TURN_ONLY_HIT": {
+    "start": "MOVE_FAKE_OUT",
+    "behavior": "Damage only on the first turn after entering battle. Reset eligibility on switching. No built-in flinch; normal priority comes from the priority column. User explicitly confirmed this interpretation.",
+    "moves": [
+      "MOVE_FIRST_IMPRESSION"
+    ],
+    "status": "Implemented in ROM",
+    "effect_id": 277,
+    "script": "res/battle/scripts/effects/effect_script_0277.s"
+  },
+  "BATTLE_EFFECT_RAISE_SPEED_HIT": {
+    "start": "MOVE_FLAME_WHEEL",
+    "behavior": "Deal damage, then raise the user Speed one stage on a successful hit, using effect_chance. For a spread move, grant this guaranteed boost once per move if at least one target was successfully hit, not once per target.",
+    "moves": [
+      "MOVE_FLAME_CHARGE",
+      "MOVE_TRAILBLAZE"
+    ],
+    "status": "Implemented in ROM",
+    "effect_id": 278,
+    "script": "res/battle/scripts/effects/effect_script_0278.s"
+  },
+  "BATTLE_EFFECT_HURRICANE": {
+    "start": "MOVE_THUNDER",
+    "behavior": "Deal damage with the row type/category/power. Apply confusion at effect_chance, not paralysis. Hit airborne Fly/Bounce targets. In effective rain bypass the normal accuracy check; in effective harsh sunlight use 50 accuracy like Thunder. Cloud Nine/Air Lock suppress the weather accuracy modifiers. Retain ordinary immunity, protection, and semi-invulnerability rules otherwise.",
+    "moves": [
+      "MOVE_HURRICANE"
+    ],
+    "status": "Implemented in ROM",
+    "effect_id": 279,
+    "script": "res/battle/scripts/effects/effect_script_0279.s"
+  },
+  "BATTLE_EFFECT_DRAIN_HALF_BURN_HIT": {
+    "start": "MOVE_GIGA_DRAIN",
+    "behavior": "Recover half the actual damage dealt, then apply burn at effect_chance to each successfully damaged target. Support spread targeting; preserve drain interactions such as Liquid Ooze and Big Root. This sheet requests half healing, not three-quarters.",
+    "moves": [
+      "MOVE_MATCHA_GOTCHA"
+    ],
+    "status": "Implemented in ROM",
+    "effect_id": 280,
+    "script": "res/battle/scripts/effects/effect_script_0280.s"
+  },
+  "BATTLE_EFFECT_SIDE_ATK_UP": {
+    "start": "MOVE_HOWL",
+    "behavior": "Raise Attack one stage for the user and its active adjacent ally. Respect stat limits and normal stat-change ability interactions. No boost to benched party members. RANGE_USER_SIDE alone does not make the native self-only boost affect allies.",
+    "moves": [
+      "MOVE_HOWL"
+    ],
+    "status": "Implemented in ROM",
+    "effect_id": 281,
+    "script": "res/battle/scripts/effects/effect_script_0281.s"
+  },
+  "BATTLE_EFFECT_SIDE_CRIT_UP_2": {
+    "start": "MOVE_FOCUS_ENERGY",
+    "behavior": "Apply the native Focus Energy critical-ratio increase to the user and its active adjacent ally. No effect on the bench. Preserve native non-stacking and failure handling. RANGE_USER_SIDE alone does not implement the ally effect.",
+    "moves": [
+      "MOVE_FOCUS_ENERGY"
+    ],
+    "status": "Implemented in ROM",
+    "effect_id": 282,
+    "script": "res/battle/scripts/effects/effect_script_0282.s"
+  },
+  "BATTLE_EFFECT_ESCALATING_THREE_HIT": {
+    "start": "MOVE_TRIPLE_KICK",
+    "behavior": "Up to three hits at base power, twice base power, and three times base power. Use each row power as the starting power. Check accuracy per strike and stop on a miss, using the native multi-hit interactions. Do not retain the script hard-coded +10 increment: that ignores the edited 20 base power.",
+    "moves": [
+      "MOVE_TRIPLE_KICK",
+      "MOVE_TRIPLE_AXEL"
+    ],
+    "status": "Implemented in ROM",
+    "effect_id": 283,
+    "script": "res/battle/scripts/effects/effect_script_0283.s"
+  },
+  "BATTLE_EFFECT_HIT_THREE_TIMES_FIXED": {
+    "start": "MOVE_DOUBLE_HIT",
+    "behavior": "Three hits with the row base power on each hit; one initial accuracy check. Stop on fainting or normal multi-hit interruptions. Do not reuse the native Triple Kick effect, which escalates power and checks each strike separately.",
+    "moves": [
+      "MOVE_TRIPLE_DIVE"
+    ],
+    "status": "Implemented in ROM",
+    "effect_id": 284,
+    "script": "res/battle/scripts/effects/effect_script_0284.s"
+  }
+}

@@ -2,10 +2,10 @@
     "name": "Aqua Ring",
     "description": [
         "The user envelops\n",
-        "itself in a veil made\n",
-        "of water. It regains\n",
+        "itself in a veil made of\n",
+        "water. It regains\n",
         "some HP on every\n",
-        "turn."
+        "turn.\n"
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_WATER",
@@ -18,7 +18,9 @@
     },
     "range": "RANGE_USER",
     "priority": 0,
-    "flags": [],
+    "flags": [
+        "MOVE_FLAG_CAN_SNATCH"
+    ],
     "contest": {
         "effect": "CONTEST_EFFECT_VOLTAGE",
         "type": "CONTEST_TYPE_BEAUTY"

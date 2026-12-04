@@ -3,13 +3,13 @@
     "description": [
         "This attack inflicts\n",
         "double damage on a\n",
-        "paralyzed foe. It\n",
-        "also cures the foe’s\n",
-        "paralysis, however."
+        "paralyzed foe. It also\n",
+        "cures the foe’s\n",
+        "paralysis, however.\n"
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_NORMAL",
-    "power": 60,
+    "power": 70,
     "accuracy": 100,
     "pp": 10,
     "effect": {

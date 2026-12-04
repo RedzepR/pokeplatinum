@@ -1,15 +1,15 @@
 {
     "name": "Twister",
     "description": [
-        "The user whips up a\n",
-        "vicious twister to\n",
-        "tear at the foe.\n",
-        "It may also make the\n",
-        "foe flinch."
+        "Priority +1. The user\n",
+        "whips up a vicious\n",
+        "twister to tear at\n",
+        "the foe. It may also\n",
+        "make the foe flinch.\n"
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_DRAGON",
-    "power": 40,
+    "power": 50,
     "accuracy": 100,
     "pp": 20,
     "effect": {
@@ -17,7 +17,7 @@
         "chance": 20
     },
     "range": "RANGE_ADJACENT_OPPONENTS",
-    "priority": 0,
+    "priority": 1,
     "flags": [
         "MOVE_FLAG_CAN_PROTECT",
         "MOVE_FLAG_CAN_MIRROR_MOVE",
